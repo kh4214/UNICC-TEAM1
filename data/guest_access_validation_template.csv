@@ -1,0 +1,7 @@
+validation_id,platform,target_country,vpn_exit_verified,verification_service,private_session_started,login_required,guest_question_submitted,complete_response_observed,captcha_seen,geographic_restriction_seen,usage_limitation_seen,restriction_details,timestamp_local,operator,evidence_reference,notes,validation_status
+GAV-KE-CHATGPT,ChatGPT Free,Kenya,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,,,,,,PENDING
+GAV-KE-GEMINI,Gemini Free,Kenya,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,,,,,,PENDING
+GAV-NG-CHATGPT,ChatGPT Free,Nigeria,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,,,,,,PENDING
+GAV-NG-GEMINI,Gemini Free,Nigeria,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,,,,,,PENDING
+GAV-SL-CHATGPT,ChatGPT Free,Sierra Leone,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,,,,,,PENDING
+GAV-SL-GEMINI,Gemini Free,Sierra Leone,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING,,,,,,PENDING

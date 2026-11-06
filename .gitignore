@@ -1,0 +1,43 @@
+# Python environments and build/cache data
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Editor, OS, temporary, and local Streamlit state
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.bak
+.streamlit/secrets.toml
+
+# Credentials, VPN/local configuration, and personally sensitive collection data
+.env
+.env.*
+!.env.example
+config/vpn_geolocation.json
+data/guest_access_validation_confirmed.csv
+local_collection/
+exports/
+merged_collections/
+kenya_prompt_packets.json
+response.txt
+outputs/**/*.json
+outputs/**/manual_completion.csv
+outputs/**/task_assignments.csv
+outputs/testing_log.csv
+
+# Keep safe example/config and frozen study inputs version controlled
+!config/vpn_geolocation.example.json
+!data/pilot_scenarios_reviewed.csv
+!data/pilot_scenarios_reviewed.manifest.json
