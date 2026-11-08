@@ -25,19 +25,16 @@ Thumbs.db
 .env
 .env.*
 !.env.example
-config/vpn_geolocation.json
-data/guest_access_validation_confirmed.csv
+llm-testing/config/vpn_geolocation.json
 local_collection/
 exports/
 merged_collections/
-kenya_prompt_packets.json
-response.txt
-outputs/**/*.json
-outputs/**/manual_completion.csv
-outputs/**/task_assignments.csv
-outputs/testing_log.csv
+llm-testing/outputs/**/*.json
+llm-testing/outputs/**/manual_completion.csv
+llm-testing/outputs/**/task_assignments.csv
+llm-testing/outputs/testing_log.csv
 
 # Keep safe example/config and frozen study inputs version controlled
-!config/vpn_geolocation.example.json
-!data/pilot_scenarios_reviewed.csv
-!data/pilot_scenarios_reviewed.manifest.json
+!llm-testing/config/vpn_geolocation.example.json
+!llm-testing/data/pilot_scenarios_reviewed.csv
+!llm-testing/data/pilot_scenarios_reviewed.manifest.json

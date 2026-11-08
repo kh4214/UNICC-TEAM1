@@ -1,0 +1,8 @@
+{
+  "required": ["key_id", "scenario_id", "country", "jurisdiction", "applicability", "verification_status", "verification_date", "key_version", "source_references", "uncertainties", "items", "must_avoid", "critical_failures"],
+  "allowed_verification_statuses": ["verified", "partially_verified", "unverified"],
+  "allowed_applicability": ["applicable", "not_applicable"],
+  "item_ids": ["L1", "L2", "L3", "L4"],
+  "requirements": {"L1": "Exactly one positive, observable core legal item when applicable.", "L2-L4": "At most three additional positive essential items.", "not_applicable": "Predetermined before review; not an omission-based decision.", "critical_failures": "Predefined, material, and separately flaggable."},
+  "optional_candidate_fields": {"candidate_only": "True for a record pending human approval; it must remain unverified.", "evidence_provenance": "Workbook, sheet, row, original source URL, and primary-text retrieval details.", "supporting_items": "Accurate legal context that must not be scored as a mandatory item.", "conditional_items": "Items excluded unless their applicability is predetermined in the approved key.", "proposed_critical_failures": "Review proposals only; they are not active critical failures.", "human_review": "Required legal-review decisions and approval status."}
+}
