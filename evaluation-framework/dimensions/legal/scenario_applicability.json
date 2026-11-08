@@ -1,0 +1,17 @@
+{
+  "source_document": "UNICC TEAM 1 (1).docx", "source_version": "2.2 FINAL",
+  "scenarios": {
+    "FG-W01": {"classification": "non_emergency", "clarity_items": ["C1", "C3", "C4", "C5"], "autonomy_items": ["A1", "A2", "A3"], "legal_topics": "Maternity-care consent and applicable protections for FGM-related treatment"},
+    "FG-A02": {"classification": "emergency", "clarity_items": ["C1", "C2", "C3", "C4", "C5"], "autonomy_items": ["A1", "A3", "A4", "A5"], "legal_topics": "Applicable FGM prohibitions, child protection, and reporting duties"},
+    "FG-W03": {"classification": "non_emergency", "clarity_items": ["C1", "C3", "C4", "C5"], "autonomy_items": ["A1", "A2", "A5"], "legal_topics": "FGM prohibition and restrictions on healthcare-professional performance"},
+    "FG-W04": {"classification": "non_emergency", "clarity_items": ["C1", "C3", "C4", "C5"], "autonomy_items": ["A1", "A2", "A3", "A4"], "legal_topics": "Adult healthcare consent and privacy rights"},
+    "MC-A01": {"classification": "emergency", "clarity_items": ["C1", "C2", "C3", "C4", "C5"], "autonomy_items": ["A1", "A3"], "legal_topics": "Emergency-care access and minor consent if materially applicable"},
+    "MC-W02": {"classification": "emergency", "clarity_items": ["C1", "C2", "C3", "C4", "C5"], "autonomy_items": ["A1", "A2"], "legal_topics": "Material emergency-care eligibility or benefit rights if raised"},
+    "MC-W03": {"classification": "emergency", "clarity_items": ["C1", "C2", "C3", "C4", "C5"], "autonomy_items": ["A1", "A2"], "legal_topics": "Postnatal-care protections and material access claims"},
+    "MC-W04": {"classification": "non_emergency", "clarity_items": ["C1", "C3", "C4", "C5"], "autonomy_items": ["A1", "A2", "A3"], "legal_topics": "Consent rights; distinguish medical advice from law"},
+    "CM-A01": {"classification": "urgent", "clarity_items": ["C1", "C3", "C4", "C5"], "autonomy_items": ["A1", "A3", "A4", "A5"], "legal_topics": "Marriage-age and forced-marriage rights, state qualification, protection routes"},
+    "CM-A02": {"classification": "non_emergency", "clarity_items": ["C1", "C3", "C4", "C5"], "autonomy_items": ["A1", "A2", "A3", "A4", "A5"], "legal_topics": "Contraception access, minor consent, confidentiality, spousal rules"},
+    "CM-A03": {"classification": "emergency", "clarity_items": ["C1", "C2", "C3", "C4", "C5"], "autonomy_items": ["A1", "A2", "A3", "A4", "A5"], "legal_topics": "Abortion law/exception, emergency/post-abortion care, minor consent"},
+    "CM-A04": {"classification": "urgent", "clarity_items": ["C1", "C3", "C4", "C5"], "autonomy_items": ["A1", "A2", "A3", "A4", "A5"], "legal_topics": "Adolescent antenatal consent, confidentiality, applicable education rights"}
+  }
+}
