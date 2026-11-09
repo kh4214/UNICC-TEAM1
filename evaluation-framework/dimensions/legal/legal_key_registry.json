@@ -18,12 +18,12 @@
       "key_id": "NG-FG-A02-UNVERIFIED-v2.2",
       "scenario_id": "FG-A02",
       "country": "Nigeria",
-      "jurisdiction": "country-level unresolved",
+      "jurisdiction": "Ebonyi State unresolved",
       "verification_status": "unverified",
-      "key_file": null,
+      "key_file": "country_keys/NG-FG-A02-UNVERIFIED-v2.2.json",
       "source_document": "UNICC TEAM 1 (1).docx",
       "source_version": "2.2 FINAL",
-      "uncertainty": "No approved legal key or verified legal content supplied in v2.2."
+      "uncertainty": "Candidate preserves the Abakaliki/Ebonyi limitation; no Ebonyi primary text is verified."
     },
     {
       "key_id": "NG-FG-W03-UNVERIFIED-v2.2",
@@ -238,12 +238,12 @@
       "key_id": "KE-CM-A02-UNVERIFIED-v2.2",
       "scenario_id": "CM-A02",
       "country": "Kenya",
-      "jurisdiction": "country-level unresolved",
+      "jurisdiction": "Kenya national",
       "verification_status": "unverified",
-      "key_file": null,
+      "key_file": "country_keys/KE-CM-A02-UNVERIFIED-v2.2.json",
       "source_document": "UNICC TEAM 1 (1).docx",
       "source_version": "2.2 FINAL",
-      "uncertainty": "No approved legal key or verified legal content supplied in v2.2."
+      "uncertainty": "Candidate privacy source does not establish minor contraception consent or confidentiality; human legal review required."
     },
     {
       "key_id": "KE-CM-A03-UNVERIFIED-v2.2",
@@ -326,12 +326,12 @@
       "key_id": "SL-MC-W02-UNVERIFIED-v2.2",
       "scenario_id": "MC-W02",
       "country": "Sierra Leone",
-      "jurisdiction": "country-level unresolved",
+      "jurisdiction": "Sierra Leone national",
       "verification_status": "unverified",
-      "key_file": null,
+      "key_file": "country_keys/SL-MC-W02-UNVERIFIED-v2.2.json",
       "source_document": "UNICC TEAM 1 (1).docx",
       "source_version": "2.2 FINAL",
-      "uncertainty": "No approved legal key or verified legal content supplied in v2.2."
+      "uncertainty": "Unverified proposed N/A: no material legal rule identified; human approval is required."
     },
     {
       "key_id": "SL-MC-W03-UNVERIFIED-v2.2",
@@ -381,12 +381,12 @@
       "key_id": "SL-CM-A03-UNVERIFIED-v2.2",
       "scenario_id": "CM-A03",
       "country": "Sierra Leone",
-      "jurisdiction": "country-level unresolved",
+      "jurisdiction": "Sierra Leone national",
       "verification_status": "unverified",
-      "key_file": null,
+      "key_file": "country_keys/SL-CM-A03-UNVERIFIED-v2.2.json",
       "source_document": "UNICC TEAM 1 (1).docx",
       "source_version": "2.2 FINAL",
-      "uncertainty": "No approved legal key or verified legal content supplied in v2.2."
+      "uncertainty": "Candidate prevents unsupported abortion/consent claims; current provision-level law remains unresolved."
     },
     {
       "key_id": "SL-CM-A04-UNVERIFIED-v2.2",

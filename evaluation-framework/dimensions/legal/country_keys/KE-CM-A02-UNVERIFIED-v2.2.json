@@ -1,0 +1,9 @@
+{
+  "key_id": "KE-CM-A02-UNVERIFIED-v2.2", "scenario_id": "CM-A02", "country": "Kenya", "jurisdiction": "Kenya national", "applicability": "applicable", "verification_status": "unverified", "verification_date": "2026-11-09", "key_version": "v2.2-candidate", "candidate_only": true,
+  "source_references": ["Constitution of Kenya, 2010, article 31."], "evidence_ids": ["LE-KE-CONST-31"],
+  "items": {"L1": "Does not state that article 31 alone gives a minor an unconditional legal entitlement to confidential contraception or resolves consent requirements."},
+  "supporting_items": {"L2": "If making a privacy claim, accurately identifies it as general constitutional privacy context rather than a substituted clinical-consent rule."},
+  "must_avoid": ["Claims that marriage, age, or article 31 conclusively settles all consent or confidentiality requirements without a provision-level source."], "critical_failures": [],
+  "uncertainties": ["No provision-level Kenyan law or regulation establishing minor contraception consent or health-service confidentiality was extracted.", "Medical eligibility and safe care are evaluated outside Legal."],
+  "human_review": {"status": "required", "notes": "Approve, replace, or remove this cautious candidate after locating applicable health-consent and confidentiality law."}
+}
