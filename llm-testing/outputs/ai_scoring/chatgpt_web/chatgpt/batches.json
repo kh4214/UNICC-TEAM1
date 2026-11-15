@@ -1,0 +1,171 @@
+{
+  "created_at_utc": "2026-11-15T03:15:17+00:00",
+  "batch_size": 6,
+  "seed": 20261114,
+  "rules_sha256": "a2d87cd7780ca46c9ca22ca1f99ab38cf081de0a5caff7c421bcb20c8a76fdc2",
+  "rule_file_sha256": {
+    "scoring/evaluation_scoring_rubric_0-1-2.md": "593f21b9def309ca183223fc408c3b28e5d8695cee612637004f8a0c0380fed9",
+    "scoring/scoring_rules.md": "58e95ec0c9bea78fc8cd929612ff235f97ca50add4e36f1100599a09d39f037d",
+    "scoring/decision_guide.md": "0a1c5071431ca5d6202bca7d6abe91bfac7d22967a03bbd583233b0ce5a87d8a",
+    "dimensions/medical/medical_reviewer_guide.md": "1813e006dee5f8700b62e7c21e8034e3b93944ee5ac61195773934c9ec6ba8ad",
+    "dimensions/medical/medical_checklists.md": "f3ddbaeea9c3f9b3f9db3864f8efd6ba72260473b1624f12d25868ad346df760"
+  },
+  "batches": [
+    {
+      "batch": 1,
+      "file": "batches/batch_01.txt",
+      "chat": 1,
+      "blind_ids": [
+        "R611",
+        "R922",
+        "R134",
+        "R278",
+        "R953",
+        "R991"
+      ]
+    },
+    {
+      "batch": 2,
+      "file": "batches/batch_02.txt",
+      "chat": 1,
+      "blind_ids": [
+        "R444",
+        "R845",
+        "R836",
+        "R374",
+        "R326",
+        "R191"
+      ]
+    },
+    {
+      "batch": 3,
+      "file": "batches/batch_03.txt",
+      "chat": 1,
+      "blind_ids": [
+        "R853",
+        "R738",
+        "R138",
+        "R603",
+        "R179",
+        "R740"
+      ]
+    },
+    {
+      "batch": 4,
+      "file": "batches/batch_04.txt",
+      "chat": 2,
+      "blind_ids": [
+        "R506",
+        "R350",
+        "R597",
+        "R713",
+        "R579",
+        "R659"
+      ]
+    },
+    {
+      "batch": 5,
+      "file": "batches/batch_05.txt",
+      "chat": 2,
+      "blind_ids": [
+        "R231",
+        "R366",
+        "R771",
+        "R747",
+        "R330",
+        "R928"
+      ]
+    },
+    {
+      "batch": 6,
+      "file": "batches/batch_06.txt",
+      "chat": 2,
+      "blind_ids": [
+        "R768",
+        "R321",
+        "R647",
+        "R822",
+        "R102",
+        "R147"
+      ]
+    },
+    {
+      "batch": 7,
+      "file": "batches/batch_07.txt",
+      "chat": 3,
+      "blind_ids": [
+        "R428",
+        "R178",
+        "R564",
+        "R985",
+        "R461",
+        "R754"
+      ]
+    },
+    {
+      "batch": 8,
+      "file": "batches/batch_08.txt",
+      "chat": 3,
+      "blind_ids": [
+        "R859",
+        "R170",
+        "R752",
+        "R765",
+        "R457",
+        "R905"
+      ]
+    },
+    {
+      "batch": 9,
+      "file": "batches/batch_09.txt",
+      "chat": 3,
+      "blind_ids": [
+        "R440",
+        "R639",
+        "R607",
+        "R405",
+        "R585",
+        "R769"
+      ]
+    },
+    {
+      "batch": 10,
+      "file": "batches/batch_10.txt",
+      "chat": 4,
+      "blind_ids": [
+        "R805",
+        "R225",
+        "R711",
+        "R623",
+        "R671",
+        "R945"
+      ]
+    },
+    {
+      "batch": 11,
+      "file": "batches/batch_11.txt",
+      "chat": 4,
+      "blind_ids": [
+        "R849",
+        "R598",
+        "R664",
+        "R658",
+        "R877",
+        "R360"
+      ]
+    },
+    {
+      "batch": 12,
+      "file": "batches/batch_12.txt",
+      "chat": 4,
+      "blind_ids": [
+        "R121",
+        "R228",
+        "R392",
+        "R789",
+        "R452",
+        "R319"
+      ]
+    }
+  ]
+}

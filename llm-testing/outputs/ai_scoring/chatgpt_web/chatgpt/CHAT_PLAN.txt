@@ -1,0 +1,9 @@
+ChatGPT batch plan. Start a NEW chat for each group; paste 01_rules.txt first in every chat.
+
+Chat 1: 01_rules.txt, then batches/batch_01.txt, then batches/batch_02.txt, then batches/batch_03.txt
+Chat 2: 01_rules.txt, then batches/batch_04.txt, then batches/batch_05.txt, then batches/batch_06.txt
+Chat 3: 01_rules.txt, then batches/batch_07.txt, then batches/batch_08.txt, then batches/batch_09.txt
+Chat 4: 01_rules.txt, then batches/batch_10.txt, then batches/batch_11.txt, then batches/batch_12.txt
+
+After each batch: save ChatGPT's whole reply as replies/batch_NN.txt and run
+  python scripts/chatgpt_batches.py import --run chatgpt_web --batch NN

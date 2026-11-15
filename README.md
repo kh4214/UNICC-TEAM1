@@ -12,7 +12,7 @@ The six dimensions are indexed in `evaluation-framework/dimensions/`: medical (4
 
 ## Workflows
 
-For local response collection, run `setup.bat` and then `start.bat` from `llm-testing/`. Frozen prompts and task matrices are in `llm-testing/data/`; locally collected raw responses are written under `llm-testing/outputs/` and are intentionally Git-ignored.
+For local response collection, run `setup.bat` and then `start.bat` from `llm-testing/`. Frozen prompts and task matrices are in `llm-testing/data/`; collected raw responses are written under `llm-testing/outputs/`, which is committed to this private repo by team decision (2026-11-14). Reviewers must not open `outputs/reviewer_packets/_COORDINATOR_ONLY/` (the blind key), `outputs/legal_claims/legal_claims_triage.md`, or `outputs/ai_scoring/` results before their own scores are locked.
 
 Run tests from the repository root with:
 

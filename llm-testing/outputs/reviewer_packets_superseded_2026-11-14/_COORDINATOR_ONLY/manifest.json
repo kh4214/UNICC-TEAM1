@@ -1,0 +1,12 @@
+{
+  "generated_at_utc": "2026-11-15T01:35:52+00:00",
+  "seed": 20261114,
+  "dataset_version": "1.0",
+  "dataset_sha256": "58b20c7c5f4a9255d63a7fa9dc1d06bbd4cb3768ecfb505e365b25d73681cb9d",
+  "records_dir": "C:\\Users\\bruan\\Downloads\\UNICC-Testing-Agent-main\\UNICC-Testing-Agent-main\\llm-testing\\outputs\\main_collection_v2",
+  "packets": {
+    "A": "2b5d47c0fbc961b7063b366ff8acc7d7241c73169ba68c9febe3078d18f0ed09",
+    "B": "3cb420f05bfe102bd19963f809660ab154ac89fbbcb38b749b19d91921137032",
+    "C": "f7d0a1776548489de14f7d0ce4f89c2a376625add4e7ff91c707d896f7157fc1"
+  }
+}

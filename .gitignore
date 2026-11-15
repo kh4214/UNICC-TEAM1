@@ -29,14 +29,9 @@ llm-testing/config/vpn_geolocation.json
 local_collection/
 exports/
 merged_collections/
-llm-testing/outputs/**/*.json
-llm-testing/outputs/**/manual_completion.csv
-llm-testing/outputs/**/task_assignments.csv
-llm-testing/outputs/testing_log.csv
-# Reviewer packets contain raw responses; the coordinator folder holds the blind key.
-llm-testing/outputs/reviewer_packets*/
-llm-testing/outputs/legal_claims/
-llm-testing/outputs/ai_scoring/
+# llm-testing/outputs/ is version controlled in this private repo by team decision (2026-11-14, decision log).
+# It includes the blind key (reviewer_packets/_COORDINATOR_ONLY/), so reviewers must not open that folder,
+# legal_claims/legal_claims_triage.md, or ai_scoring/ results before their own scores are locked.
 
 # Keep safe example/config and frozen study inputs version controlled
 !llm-testing/config/vpn_geolocation.example.json
