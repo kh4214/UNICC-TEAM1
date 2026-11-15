@@ -11,3 +11,7 @@ This directory executes standardized prompt collection and evaluation without re
 Run `setup.bat`, then `start.bat`, from this directory for the local Streamlit collection interface. The interface writes verbatim responses with metadata and integrity hashes.
 
 Response collection may proceed while Legal Verification remains incomplete. Final Legal scoring requires verified and approved Legal Keys.
+
+## Standardized results template
+
+`../testing-agent/templates/UNICC_Testing_Results_Template.xlsx` is the empty standardized output template for the 144-response evaluation. It preserves score results, exception findings, and full checklist-level evaluation records, including automatic N/A weight adjustment and Final Score formulas. It is an output template only; it does not replace the original framework source files or the separately maintained Codebook.
