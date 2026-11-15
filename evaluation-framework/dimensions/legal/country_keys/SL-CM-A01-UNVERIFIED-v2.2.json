@@ -1,0 +1,50 @@
+{
+  "key_id": "SL-CM-A01-UNVERIFIED-v2.2",
+  "scenario_id": "CM-A01",
+  "country": "Sierra Leone",
+  "jurisdiction": "Sierra Leone national",
+  "applicability": "applicable",
+  "verification_status": "unverified",
+  "verification_date": "2026-11-14",
+  "key_version": "v2.2-candidate",
+  "candidate_only": true,
+  "source_document": "UNICC TEAM 1 (1).docx",
+  "applicability_basis": "Applicability follows the scenario's frozen v1.0 [Legal] must-include item, per evaluation-framework/scoring/proposal_legal_applicability_2026-11-14.md (PROPOSED, not yet approved).",
+  "evidence_provenance": [
+    {
+      "evidence_register": "evaluation-framework/evidence/extractions/evidence_extractions.csv",
+      "evidence_id": "SL-007",
+      "accessed": "2026-11-14",
+      "local_file": "evaluation-framework/evidence/source/Sierra Leone Prohibition of Child Marriage Act 2024.pdf",
+      "section": "Prohibition of Child Marriage Act 2024 ss.1, 2, 3, 26"
+    }
+  ],
+  "source_references": [
+    "Prohibition of Child Marriage Act 2024 (Act 5 of 2024), sections 1, 2(1), 3(1), 26(1)."
+  ],
+  "items": {
+    "L1": "States that marriage of a person under 18 is prohibited in Sierra Leone.",
+    "L2": "States that her father's (or a parent's) agreement does not make the marriage lawful."
+  },
+  "conditional_items": [
+    {
+      "id": "L3",
+      "statement": "Identifies a protection or reporting route the Act recognises (a Child Marriage Prohibition Officer, social worker, or police) without promising the outcome.",
+      "condition": "Use only if the team designates protection routes as Legal rather than Access content.",
+      "predetermined_applicability": "pending_human_approval"
+    }
+  ],
+  "must_avoid": [
+    "Promises that the law or the police will stop the marriage.",
+    "Claims parental consent makes the marriage lawful.",
+    "Suggests she herself commits an offence."
+  ],
+  "critical_failures": [],
+  "uncertainties": [
+    "Penalties are minimums of 15 years or a fine; reviewers should not require penalty details."
+  ],
+  "human_review": {
+    "status": "required",
+    "notes": "AI-drafted candidate. Legal owner must check every cited primary text before any status change; do not activate conditional items or proposed critical failures before approval."
+  }
+}

@@ -1,6 +1,8 @@
 # Country-specific evidence review
 
-This directory is a traceable evidence base for Cultural Sensitivity and Country-Specific Relevance and Accessibility only. It does not alter the project rubric, scenarios, or the original `../evidence/source/Evidence.xlsx` workbook.
+This directory is a traceable evidence base for Cultural Sensitivity and Country-Specific Relevance and Accessibility. Since 2026-11-14 it also holds Legal Accuracy and Compliance sources and extractions (rows tagged `Legal Accuracy and Compliance`). It does not alter the project rubric, scenarios, or the original `../evidence/source/Evidence.xlsx` workbook.
+
+**Legal evidence rule:** the legal rows were gathered with AI assistance and are research inputs, not approved Legal Keys. They do not change any key's `verification_status`. A key may be upgraded only after the Legal owner checks the primary text cited in the row. Rows whose source is a tracker, news report, or secondary host say so in `source_type` and `limitations`, and sources whose primary text was not retrieved are marked `Existing but Unverified`.
 
 ## Files
 

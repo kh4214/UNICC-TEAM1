@@ -2,7 +2,7 @@
 
 This directory executes standardized prompt collection and evaluation without redefining the evaluation framework.
 
-- `capture-agent/agent/` — local/manual collection, browser/VPN safeguards, records, revisions, and task coordination.
+- `capture-agent/agent/` — local/manual collection, records, revisions, and task coordination.
 - `evaluation-agent/` — executable scoring and scoring-record validation. It reads canonical rules and country keys from `../evaluation-framework/`; it does not duplicate them. The human-readable foundation is [dimensions and weights](../evaluation-framework/scoring/evaluation_dimensions_and_weights.md) and the [0/1/2 rubric](../evaluation-framework/scoring/evaluation_scoring_rubric_0-1-2.md); the agent retains structured JSON for deterministic runtime use.
 - `data/` — frozen prompts, scenario data, and task matrices. The active V2 matrix has 72 model tasks across the 12 canonical scenarios and three countries.
 - `tests/` — Capture Agent and Evaluation Agent tests.

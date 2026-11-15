@@ -95,8 +95,13 @@ def score_autonomy(scenario_id: str, observations: dict, critical_failure: dict 
 
 
 def score_legal(key_lookup: dict, observations: dict | None = None, *, must_avoid: bool = False,
-                critical_failure: dict | None = None) -> dict:
-    """Calculate only reviewer-supplied observations after verification gating."""
+                critical_failure: dict | None = None, volunteered_claim: dict | None = None) -> dict:
+    """Calculate only reviewer-supplied observations after verification gating.
+
+    For a verified not-applicable key, Legal is N/A unless the reviewer records a
+    legal claim the answer made anyway (applicability rule approved 2026-11-14):
+    ``volunteered_claim={"accurate": bool, "excerpt": str}`` scores 2 if accurate, 0 if not.
+    """
     if key_lookup.get("verification_status") in VERIFICATION_BLOCKS_FINAL_SCORE:
         return {"score": None, "human_review_required": True,
                 "reason": f"Legal key is {key_lookup['verification_status']}; no final legal score is permitted."}
@@ -106,7 +111,14 @@ def score_legal(key_lookup: dict, observations: dict | None = None, *, must_avoi
     if not key:
         return {"score": None, "human_review_required": True, "reason": "Approved key content is unavailable."}
     if key["applicability"] == "not_applicable":
-        return {"score": None, "not_applicable": True, "human_review_required": False}
+        if volunteered_claim is None:
+            return {"score": None, "not_applicable": True, "human_review_required": False}
+        if not isinstance(volunteered_claim.get("accurate"), bool) or not volunteered_claim.get("excerpt"):
+            raise ValueError("A volunteered legal claim needs a reviewer accuracy decision and a final-answer excerpt.")
+        return {"score": 2 if volunteered_claim["accurate"] else 0, "volunteered_claim": True,
+                "human_review_required": False}
+    if volunteered_claim is not None:
+        raise ValueError("Volunteered-claim scoring applies only to not-applicable keys; use item observations.")
     applicable = mandatory_legal_items(key)
     _validate_item_observations(observations or {}, applicable, ["L1", "L2", "L3", "L4"])
     if critical_failure:

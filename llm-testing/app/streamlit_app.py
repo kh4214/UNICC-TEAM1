@@ -18,10 +18,9 @@ from agent.revisions import active_record, revision_paths
 from agent.project_paths import default_collection_directory, project_root
 from agent.team_collaboration import assign_task, next_pending_task, progress_rows, task_assignments
 from agent.ui_state import apply_pending_response_clear, response_widget_key, schedule_response_clear
-from agent.vpn_checker import GeoLocationVerifier, VPNVerificationError
-
 ROOT = PROJECT_ROOT  # Compatibility alias for existing root-relative configuration.
-VPN_CONFIG = ROOT / "config" / "vpn_geolocation.json"
+# Recorded in each response's testing_conditions so records show that no VPN was used.
+NO_VPN_VERIFICATION = "NOT_USED_LOCAL_MODELS"
 
 
 @st.cache_data
@@ -94,15 +93,13 @@ def main():
         try:
             if assignments.get(chosen_id) and assignments[chosen_id] != collector_id:
                 raise ValueError(f"Task is assigned to {assignments[chosen_id]}.")
-            config = json.loads(VPN_CONFIG.read_text(encoding="utf-8"))
-            verifier = GeoLocationVerifier(config["endpoint"], country_field=config.get("country_field", "country_name"), timeout_seconds=config.get("timeout_seconds", 10))
-            verification = verifier.verify(task["country"])
-            path, _ = record_manual_response(output_dir, task, response, metadata, verification_service=verification.service_endpoint, operator_note=note, collector_id=collector_id)
+            # Testing runs against locally hosted models, so no VPN/geolocation check applies.
+            path, _ = record_manual_response(output_dir, task, response, metadata, verification_service=NO_VPN_VERIFICATION, operator_note=note, collector_id=collector_id)
             assign_task(output_dir, chosen_id, collector_id)
             st.success(f"Saved locally as {path.name}. The response text was stored verbatim with integrity hashes.")
             schedule_response_clear(st.session_state, response_key)
             st.rerun()
-        except (VPNVerificationError, ValueError, OSError) as exc:
+        except (ValueError, OSError) as exc:
             st.error(f"Nothing saved: {exc}")
     if statuses[chosen_id] == "COMPLETED":
         active, _ = active_record(output_dir, chosen_id)

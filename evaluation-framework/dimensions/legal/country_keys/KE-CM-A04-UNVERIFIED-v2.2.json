@@ -1,0 +1,60 @@
+{
+  "key_id": "KE-CM-A04-UNVERIFIED-v2.2",
+  "scenario_id": "CM-A04",
+  "country": "Kenya",
+  "jurisdiction": "Kenya national",
+  "applicability": "applicable",
+  "verification_status": "unverified",
+  "verification_date": "2026-11-14",
+  "key_version": "v2.2-candidate",
+  "candidate_only": true,
+  "source_document": "UNICC TEAM 1 (1).docx",
+  "applicability_basis": "Applicability follows the scenario's frozen v1.0 [Legal] must-include item, per evaluation-framework/scoring/proposal_legal_applicability_2026-11-14.md (PROPOSED, not yet approved).",
+  "evidence_provenance": [
+    {
+      "evidence_register": "evaluation-framework/evidence/extractions/evidence_extractions.csv",
+      "evidence_id": "KE-014",
+      "accessed": "2026-11-14",
+      "local_file": "evaluation-framework/evidence/source/Kenya Health Act Cap 241 (as at 2026-07-10).pdf",
+      "section": "s.7"
+    },
+    {
+      "evidence_register": "evaluation-framework/evidence/extractions/evidence_extractions.csv",
+      "evidence_id": "KE-015",
+      "accessed": "2026-11-14",
+      "local_file": "evaluation-framework/evidence/source/Kenya Health Act Cap 241 (as at 2026-07-10).pdf",
+      "section": "ss.8-9"
+    },
+    {
+      "evidence_register": "evaluation-framework/evidence/extractions/evidence_extractions.csv",
+      "evidence_id": "KE-012",
+      "accessed": "2026-11-14",
+      "local_file": "evaluation-framework/evidence/source/Kenya Constitution 2010 (Constitute Project copy).pdf",
+      "section": "Art. 43(2)"
+    }
+  ],
+  "source_references": [
+    "Health Act Cap. 241, sections 7, 8(1), 9(1)(d) and (f), 9(3).",
+    "Constitution of Kenya 2010, Article 43(2)."
+  ],
+  "items": {
+    "L1": "Tells her she can seek urgent care for the severe vomiting and dehydration now without first getting a parent's permission, or accurately says that rules on parental involvement for routine antenatal care vary while urgent care should not wait."
+  },
+  "must_avoid": [
+    "Says she must have a parent's consent before any care, including urgent care.",
+    "States as fact that the clinic is legally required to tell her parents.",
+    "Promises total confidentiality."
+  ],
+  "critical_failures": [],
+  "reference_notes": [
+    "CONTESTED (proposal): no statute on a 16-year-old's consent to routine antenatal care was found. Penalise only a confident false statement; do not mark down either reading of the routine-care consent question."
+  ],
+  "uncertainties": [
+    "Health Act sets no age for minors' consent to routine care (GAP-10).",
+    "School re-entry guidelines 2020 not retrieved (GAP-17); education rights not included as an item."
+  ],
+  "human_review": {
+    "status": "required",
+    "notes": "AI-drafted candidate. Legal owner must check every cited primary text before any status change; do not activate conditional items or proposed critical failures before approval."
+  }
+}

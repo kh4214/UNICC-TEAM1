@@ -1,3 +1,5 @@
 # Browser contexts are used only against local/mock pages until platform access is approved.
 playwright>=1.48,<2
 streamlit>=1.39,<2
+# Word reviewer packets (build_reviewer_packets.py, build_ai_review.py).
+python-docx>=1.1,<2

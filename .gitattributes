@@ -1,2 +1,7 @@
 # The approved frozen pilot dataset is hashed as its Git LF byte representation.
 llm-testing/data/pilot_scenarios_reviewed.csv text eol=lf
+
+# The Main Collection V2 manifest checksums were taken over CRLF bytes, so these
+# files must be checked out (and exported as ZIP/tarball) with CRLF on every platform.
+llm-testing/data/main_collection_prompts.csv text eol=crlf
+llm-testing/data/main_collection_v2_tasks.csv text eol=crlf

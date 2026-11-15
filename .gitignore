@@ -33,6 +33,10 @@ llm-testing/outputs/**/*.json
 llm-testing/outputs/**/manual_completion.csv
 llm-testing/outputs/**/task_assignments.csv
 llm-testing/outputs/testing_log.csv
+# Reviewer packets contain raw responses; the coordinator folder holds the blind key.
+llm-testing/outputs/reviewer_packets*/
+llm-testing/outputs/legal_claims/
+llm-testing/outputs/ai_scoring/
 
 # Keep safe example/config and frozen study inputs version controlled
 !llm-testing/config/vpn_geolocation.example.json
