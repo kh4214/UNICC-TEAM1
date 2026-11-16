@@ -31,4 +31,16 @@ The full repository suite completed successfully: 48 tests passed. The suite was
 
 ## Merge recommendation
 
-Leave the integration pull request open while the 63 unresolved Checklist-to-topic mappings remain unresolved.
+This repository is a Development Baseline, not an autonomous final-scoring system. The limitations below are non-blocking for integration and must remain visible during Testing Agent development.
+
+| Limitation | Current status | Impact on scoring | Recommended next action |
+|---|---|---|---|
+| Scenario ID and Name consistency | Scenario identifiers are retained separately, but names are not yet fully standardized across source records. | Automatic checklist selection can choose an incorrect or incomplete set of checks. | Establish and approve one scenario registry with stable IDs and names before automated selection. |
+| Unmapped Codebook subcategories | 63 Checklist rows and 60 Evidence rows have no documented Codebook topic relationship. | Topic-level reporting and selection must not rely on these blank fields. | Approve source-backed mappings; leave blank values out of automated logic until then. |
+| R1/R2/O applicability | Some source records have incomplete or unresolved applicability detail. | The Testing Agent must not infer applicability for these records. | Require human review or an approved rule before applying the corresponding check. |
+| Medical and legal evidence validation | Existing unverified, partially verified, and review-only evidence remains unchanged. | Unsupported or uncertain criteria cannot support autonomous final scoring. | Preserve status gates and route source-dependent decisions to human review. |
+| Automated scoring readiness | The framework, Codebook, and workbooks provide structured inputs only. | Final scores need evidence-based justification and human review. | Build automation in stages with review gates; do not release autonomous final scores. |
+
+## Merge recommendation
+
+Merge PR #4 as the documented Development Baseline. The limitations above are non-blocking for repository integrity but must remain constraints on future Testing Agent development.
