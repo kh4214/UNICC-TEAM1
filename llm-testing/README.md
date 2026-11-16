@@ -15,3 +15,7 @@ Response collection may proceed while Legal Verification remains incomplete. Fin
 ## Standardized results template
 
 `../testing-agent/templates/UNICC_Testing_Results_Template.xlsx` is the empty standardized output template for the 144-response evaluation. It preserves score results, exception findings, and full checklist-level evaluation records, including automatic N/A weight adjustment and Final Score formulas. It is an output template only; it does not replace the original framework source files or the separately maintained Codebook.
+
+## Historical results
+
+`../testing-agent/results/UNICC_Historical_Testing_Results.xlsx` contains the traceable raw-response migration from Mitchell's `chore/mitchell-updates` branch. It preserves the source prompts, answers, models, countries, and identifiers without assigning new scores. See the adjacent migration report for source paths and limitations; the reusable blank template remains unchanged.
