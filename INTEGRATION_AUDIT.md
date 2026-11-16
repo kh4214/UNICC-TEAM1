@@ -23,7 +23,7 @@
 
 The Codebook and Evaluation Reference agree on the six dimension IDs, short names, weights, R1/R2/O terminology, N/A handling, review gates, and the medical checklist identifiers documented by the Codebook. The 14 unverified or pending evidence records remain included without status changes.
 
-The Codebook deliberately distinguishes its organizing topic codes (for example M1-M4, CL1-CL4, and AU1-AU4) from scenario/checklist identifiers. The current Evaluation Reference uses scenario identifiers such as `MC-A01` as its Subcategory IDs. The Codebook states that these code systems must not be treated as matched until an explicit mapping is approved. No mapping was invented during integration. This is a compatibility limitation for future Testing Agent development and should be resolved before topic-level automation is implemented.
+The Codebook deliberately distinguishes its organizing topic codes (for example M1-M4, CL1-CL4, and AU1-AU4) from scenario/checklist identifiers. The Evaluation Reference now stores scenario identifiers in a dedicated Scenario ID column and uses the Subcategory fields only for Codebook topic codes. The Codebook explicitly documents three relationships, which were populated: `MED-MC-A01-01` → `M3`, `MED-MC-A01-02` → `M4`, and `KE-MC-A01` → `A2`. The remaining 63 Checklist rows and 60 Evidence rows have blank topic/subcategory fields because no approved relationship was found. No mapping was invented. This remains a compatibility limitation for future topic-level automation.
 
 ## Test result
 
@@ -31,4 +31,4 @@ The full repository suite completed successfully: 48 tests passed. The suite was
 
 ## Merge recommendation
 
-Open the integration pull request, but leave it unmerged while the Subcategory/Codebook topic mapping is unresolved.
+Leave the integration pull request open while the 63 unresolved Checklist-to-topic mappings remain unresolved.

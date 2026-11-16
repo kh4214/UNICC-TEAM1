@@ -21,4 +21,4 @@ Legal keys retain their current status: one Bauchi key is partially verified and
 
 The concise migration and validation findings are recorded in `MIGRATION_VALIDATION_SUMMARY.md`.
 
-The latest Codebook is retained unchanged in `docs/codebook/UNICC_Codebook.docx`. Its organizing topic codes are not a replacement for the existing scenario-based Subcategory IDs in the consolidated Reference; their mapping remains an approved future task.
+The latest Codebook is retained unchanged in `docs/codebook/UNICC_Codebook.docx`. The consolidated Reference now keeps Scenario ID separately from the Codebook topic/subcategory fields. Only explicitly documented relationships are populated; remaining topic mappings are intentionally blank pending approval.

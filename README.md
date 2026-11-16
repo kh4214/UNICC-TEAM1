@@ -23,6 +23,6 @@ Run tests from the repository root with:
 
 Response collection may proceed while Legal Verification remains incomplete. Final Legal scoring requires verified and approved Legal Keys.
 
-The current Codebook is retained unchanged at `evaluation-framework/docs/codebook/UNICC_Codebook.docx`. The consolidated Evaluation Reference and historical-response migration are documented in `evaluation-framework/MIGRATION_VALIDATION_SUMMARY.md` and `testing-agent/results/historical_data_migration_report.md`. See `INTEGRATION_AUDIT.md` for the current compatibility limitation: topic codes in the Codebook have not yet been formally mapped to the Reference workbook's scenario-based Subcategory IDs.
+The current Codebook is retained unchanged at `evaluation-framework/docs/codebook/UNICC_Codebook.docx`. The consolidated Evaluation Reference stores scenario IDs separately from Codebook topic/subcategory IDs; only relationships explicitly documented by the Codebook are populated. The remaining mapping gap and the historical-response migration are documented in `INTEGRATION_AUDIT.md` and `testing-agent/results/historical_data_migration_report.md`.
 
 See `MIGRATION_REPORT.md` for the reorganization inventory, evidence consolidation, and validation results.
