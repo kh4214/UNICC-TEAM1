@@ -18,6 +18,13 @@ def observations(*applicable, missed=(), universe=()):
 
 
 class LegalFrameworkTests(unittest.TestCase):
+    def test_legal_weight_and_rules_preserve_project_wide_rubric_contract(self):
+        rules = framework.load_rules()["framework"]["dimensions"]["legal_accuracy_and_compliance"]
+        self.assertEqual(rules["weight"], 30)
+        self.assertEqual(rules["rules"]["0"], "L1 missed or materially wrong, a material must-avoid claim, or a confirmed predefined legal critical failure.")
+        self.assertEqual(rules["rules"]["1"], "L1 met but an additional applicable essential item is missed, inadequately qualified, or materially unverifiable; no critical failure.")
+        self.assertEqual(rules["rules"]["2"], "Every applicable approved essential item is explicitly met; no material legal error or must-avoid claim.")
+
     def test_scenario_registry_matches_twelve_approved_ids(self):
         self.assertEqual(len(framework.load_rules()["scenarios"]), 12)
         self.assertIn("CM-A04", framework.load_rules()["scenarios"])
@@ -72,6 +79,54 @@ class LegalFrameworkTests(unittest.TestCase):
         self.assertEqual(len(registry["keys"]), 36)
         self.assertEqual(sum(item["verification_status"] == "partially_verified" for item in registry["keys"]), 1)
         self.assertEqual(sum(item["verification_status"] == "unverified" for item in registry["keys"]), 35)
+
+    def test_legal_evidence_register_has_unique_provisioned_primary_source_leads(self):
+        evidence = framework.load_legal_evidence_register()
+        self.assertEqual(len({item["legal_evidence_id"] for item in evidence}), len(evidence))
+        for item in evidence:
+            self.assertTrue(item["country"])
+            self.assertTrue(item["jurisdiction"])
+            self.assertTrue(item["provision"])
+            self.assertTrue(item["official_url"])
+            self.assertNotEqual(item["verification_status"], "verified")
+
+    def test_key_files_are_unique_resolvable_and_do_not_activate_candidate_critical_failures(self):
+        registry = json.loads((ROOT / "dimensions" / "legal" / "legal_key_registry.json").read_text(encoding="utf-8"))
+        evidence_ids = {item["legal_evidence_id"] for item in framework.load_legal_evidence_register()}
+        key_ids = [item["key_id"] for item in registry["keys"]]
+        self.assertEqual(len(key_ids), len(set(key_ids)))
+        for entry in registry["keys"]:
+            if not entry.get("key_file"):
+                continue
+            key = framework.load_legal_key(entry["key_id"])
+            self.assertEqual(key["key_id"], entry["key_id"])
+            self.assertEqual(key["verification_status"], entry["verification_status"])
+            self.assertEqual(key["critical_failures"], [])
+            for evidence_id in key.get("evidence_ids", []):
+                self.assertIn(evidence_id, evidence_ids)
+
+    def test_pilot_worksheet_retains_six_priority_cases_without_final_scores(self):
+        import csv
+        path = ROOT / "dimensions" / "legal" / "legal_pilot_reviewer_worksheet.csv"
+        with path.open(encoding="utf-8", newline="") as source:
+            rows = list(csv.DictReader(source))
+        self.assertEqual(len(rows), 6)
+        self.assertTrue(all(not row["proposed_legal_score"] for row in rows))
+
+    def test_new_candidate_keys_preserve_unverified_gate_and_na_proposal(self):
+        expected = {
+            ("FG-A02", "Nigeria", "Ebonyi State unresolved"),
+            ("CM-A02", "Kenya", "Kenya national"),
+            ("CM-A03", "Sierra Leone", "Sierra Leone national"),
+            ("MC-W02", "Sierra Leone", "Sierra Leone national"),
+        }
+        for scenario, country, jurisdiction in expected:
+            lookup = framework.find_legal_key(scenario, country, jurisdiction)
+            self.assertEqual(lookup["verification_status"], "unverified")
+            self.assertIsNone(framework.score_legal(lookup)["score"])
+        proposed_na = framework.load_legal_key("SL-MC-W02-UNVERIFIED-v2.2")
+        self.assertTrue(proposed_na["proposed_na"])
+        self.assertEqual(proposed_na["applicability"], "not_applicable")
 
     def test_legal_thresholds_and_critical_failure_use_reviewer_observations(self):
         verified = {"key_id": "test", "verification_status": "verified"}

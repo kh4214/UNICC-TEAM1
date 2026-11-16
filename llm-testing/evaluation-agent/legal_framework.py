@@ -11,6 +11,13 @@ VALID_STATUSES = {"met", "missed", "not_applicable"}
 VERIFICATION_BLOCKS_FINAL_SCORE = {"unverified", "partially_verified"}
 
 
+def load_legal_evidence_register() -> list[dict[str, str]]:
+    """Load the documented legal-source leads; this does not validate legal propositions."""
+    import csv
+    with (LEGAL_ROOT / "legal_source_register.csv").open(encoding="utf-8", newline="") as source:
+        return list(csv.DictReader(source))
+
+
 def _load_json(path: Path) -> dict:
     with path.open(encoding="utf-8") as source:
         return json.load(source)

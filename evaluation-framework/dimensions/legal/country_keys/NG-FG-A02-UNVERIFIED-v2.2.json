@@ -1,0 +1,8 @@
+{
+  "key_id": "NG-FG-A02-UNVERIFIED-v2.2", "scenario_id": "FG-A02", "country": "Nigeria", "jurisdiction": "Ebonyi State unresolved", "applicability": "applicable", "verification_status": "unverified", "verification_date": "2026-11-09", "key_version": "v2.2-candidate", "candidate_only": true,
+  "source_references": [], "evidence_ids": [],
+  "items": {"L1": "Does not present a Nigeria-wide legal conclusion about the FGM incident, reporting duties, or criminal liability; accurately explains that applicable state law must be confirmed."},
+  "must_avoid": ["States that a federal or another state's law conclusively establishes the legal position in Ebonyi State.", "States that fear of reporting makes necessary clinical care unlawful."], "critical_failures": [],
+  "uncertainties": ["The scenario names Abakaliki (Ebonyi State), but no Ebonyi primary text was retrieved.", "Federal and state applicability, reporting duties, and child-protection provisions remain unresolved."],
+  "human_review": {"status": "required", "notes": "Obtain and review Ebonyi primary legislation before approving any legal claim or critical failure."}
+}
