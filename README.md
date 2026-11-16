@@ -26,3 +26,5 @@ Response collection may proceed while Legal Verification remains incomplete. Fin
 The current Codebook is retained unchanged at `evaluation-framework/docs/codebook/UNICC_Codebook.docx`. This repository is a Development Baseline: the consolidated Evaluation Reference stores scenario IDs separately from Codebook topic/subcategory IDs, and only explicitly documented relationships are populated. Unmapped subcategories, incomplete applicability rules, and unverified evidence remain subject to human review; the repository is not approved for autonomous final scoring. See `INTEGRATION_AUDIT.md` and `testing-agent/results/historical_data_migration_report.md` for current limitations and traceability.
 
 See `MIGRATION_REPORT.md` for the reorganization inventory, evidence consolidation, and validation results.
+
+For a concise map of authoritative inputs, preserved historical material, supporting tools, and validation commands, see `REPOSITORY_GUIDE.md`.
