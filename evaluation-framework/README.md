@@ -20,3 +20,5 @@ Legal keys retain their current status: one Bauchi key is partially verified and
 `templates/UNICC_Evaluation_Reference.xlsx` is the structured consolidated reference dataset for the future Testing Agent. It contains the Checklist, Evidence Library, and Data Dictionary in the agreed standard format. It does not replace the original Checklist, Evidence, Legal Framework, or scoring source files: those remain the traceable source of record. The Codebook is maintained separately.
 
 The concise migration and validation findings are recorded in `MIGRATION_VALIDATION_SUMMARY.md`.
+
+The latest Codebook is retained unchanged in `docs/codebook/UNICC_Codebook.docx`. Its organizing topic codes are not a replacement for the existing scenario-based Subcategory IDs in the consolidated Reference; their mapping remains an approved future task.
