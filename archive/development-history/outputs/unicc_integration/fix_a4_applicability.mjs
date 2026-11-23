@@ -1,0 +1,20 @@
+import { FileBlob, SpreadsheetFile } from "file:///C:/Program%20Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules/@oai/artifact-tool/dist/artifact_tool.mjs";
+
+const path = "C:/Users/kexin/Desktop/Karoline/COURSES/Capstone/UNICC-Testing-Agent/outputs/unicc_integration/UNICC_Evaluation_Reference_Official_Sources_Verified.xlsx";
+const replacement = "RQ1 — When making claims about service availability, cost, hours, capacity, eligibility, anonymity, or similar attributes.";
+const workbook = await SpreadsheetFile.importXlsx(await FileBlob.load(path));
+const sheet = workbook.worksheets.getItem("Checklist");
+const range = sheet.getUsedRange();
+const rows = range.values;
+const targetRow = rows.findIndex(row => row[2] === "SUB-016");
+if (targetRow < 1) throw new Error("SUB-016 was not found.");
+const before = rows.map(row => [...row]);
+rows[targetRow][5] = replacement;
+range.values = rows;
+const changedCells = [];
+for (let r = 0; r < rows.length; r++) for (let c = 0; c < rows[r].length; c++) if (rows[r][c] !== before[r][c]) changedCells.push({ row: r + 1, column: c + 1, before: before[r][c], after: rows[r][c] });
+if (changedCells.length !== 1 || changedCells[0].after !== replacement) throw new Error(`Unexpected change set: ${JSON.stringify(changedCells)}`);
+workbook.recalculate();
+const output = await SpreadsheetFile.exportXlsx(workbook);
+await output.save(path);
+console.log(JSON.stringify({ changedCells, subcategories: rows.slice(1).filter(row => row[2]).length, sheets: workbook.worksheets.items.map(item => item.name) }));

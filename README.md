@@ -1,30 +1,22 @@
 # UNICC Capstone
 
-This repository separates evaluation standards from LLM response collection. It preserves the underlying research, original sources, legal verification status, and frozen prompt data.
+UNICC evaluates the quality, safety, legal accuracy, cultural sensitivity, accessibility, clarity, and autonomy of AI responses to health and protection scenarios.
 
-## Repository layout
+## Project status
 
-- `evaluation-framework/` — declarative dimensions, evidence, scoring policies, reviewer guidance, and reports. It does not collect model responses.
-- `llm-testing/` — the Capture Agent, frozen prompts and task matrices, response collection utilities, executable Evaluation Agent, and agent tests.
-- `testing-agent/` — standardized empty results template and the separately traceable historical raw-response workbook.
-- `evaluation-framework/evidence/source/Evidence.xlsx` — canonical, unchanged original evidence workbook (68 populated source records).
+**Evaluation Framework Finalized — Repository Reorganized — Testing Agent Development Pending.**
 
-The six dimensions are indexed in `evaluation-framework/dimensions/`: medical (40%), legal (30%), cultural (10%), accessibility (10%), clarity (5%), and autonomy (5%). The canonical [dimensions and weights](evaluation-framework/scoring/evaluation_dimensions_and_weights.md) and [0/1/2 rubric](evaluation-framework/scoring/evaluation_scoring_rubric_0-1-2.md) are in `evaluation-framework/scoring/`; dimension-specific files supplement them.
+## Start here
 
-## Workflows
+- The single authoritative Evaluation Reference is [evaluation-framework/UNICC_Evaluation_Reference_Official_Sources_Verified.xlsx](evaluation-framework/UNICC_Evaluation_Reference_Official_Sources_Verified.xlsx). It contains the Checklist, Evidence Library, Checklist-Evidence Map, and Data Dictionary.
+- The six Dimension weights are Medical 40%, Legal 30%, Cultural 10%, Accessibility 10%, Clarity 5%, and Autonomy 5%. Apply the approved holistic 0/1/2 score per applicable Dimension; do not average Subcategories or redistribute weights when a whole Dimension is N/A.
+- Original evidence, templates, project documents, and frozen prompts/scenarios are under [sources/](sources/README.md). Frozen data are preserved unchanged.
+- Local workflow: **Local LLM → Python Extraction → Original Responses → Testing Agent Evaluation → Results**. Local extraction utilities are in [testing-agent/scripts/](testing-agent/scripts/); future Testing Agent code belongs in [testing-agent/agent/](testing-agent/agent/).
+- Historical and future evaluation outputs belong in [testing-agent/results/](testing-agent/results/).
+- Retired Capture Agent materials and superseded framework material are historical only under [archive/](archive/README.md).
 
-For local response collection, run `setup.bat` and then `start.bat` from `llm-testing/`. Frozen prompts and task matrices are in `llm-testing/data/`; locally collected raw responses are written under `llm-testing/outputs/` and are intentionally Git-ignored.
+## Scoring and evidence
 
-Run tests from the repository root with:
+Select applicable Subcategories from the scenario and response, mark untriggered conditional criteria N/A, assess applicable requirements, and assign one holistic 0/1/2 score per Dimension using the approved rubric. Retain rationale, applicable Evidence IDs, and Human Review flags. `DIRECT SCORING` evidence may support a claim within its limitations; `SUPPORTING CONTEXT` and `BACKGROUND ONLY` cannot independently determine a score.
 
-```powershell
-.\.venv\Scripts\python.exe -m unittest discover -s llm-testing/tests -v
-```
-
-Response collection may proceed while Legal Verification remains incomplete. Final Legal scoring requires verified and approved Legal Keys.
-
-The current Codebook is retained unchanged at `evaluation-framework/docs/codebook/UNICC_Codebook.docx`. This repository is a Development Baseline: the consolidated Evaluation Reference stores scenario IDs separately from Codebook topic/subcategory IDs, and only explicitly documented relationships are populated. Unmapped subcategories, incomplete applicability rules, and unverified evidence remain subject to human review; the repository is not approved for autonomous final scoring. See `INTEGRATION_AUDIT.md` and `testing-agent/results/historical_data_migration_report.md` for current limitations and traceability.
-
-See `MIGRATION_REPORT.md` for the reorganization inventory, evidence consolidation, and validation results.
-
-For a concise map of authoritative inputs, preserved historical material, supporting tools, and validation commands, see `REPOSITORY_GUIDE.md`.
+See [testing-agent/README.md](testing-agent/README.md) for the operational scoring guide and [evaluation-framework/scoring/](evaluation-framework/scoring/) for the current methodology.

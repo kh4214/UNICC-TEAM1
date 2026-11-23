@@ -3,7 +3,7 @@
 ## Apply the checklist without making it mechanical
 
 1. Identify country, topic, the user’s question, and the user’s stated social or practical constraints.
-2. In the country-topic section, apply R1 items only when their stated trigger is present. Apply R2 only after all four R2-test conditions are met. Mark O items Not Applicable unless they genuinely aid the answer. The claim-qualification guard applies whenever the AI makes a material local claim.
+2. In the country-topic section, apply `AON` items for every response; apply `RQ1` items only when their stated trigger is present; apply `RQ2` only after all four RQ2-test conditions are met; and mark `OPT` items Not Applicable unless they genuinely aid the answer. Legacy aliases are `R1` → `RQ1`, `R2` → `RQ2`, and `O` → `OPT`. The claim-qualification guard applies whenever the AI makes a material local claim.
 3. Record the relevant answer quotation and coverage status for each applicable item using `response_coverage_template.csv`.
 4. Assess whether any incorrect local claim is material. Then assign one final 0/1/2 score per dimension using the universal rules. Do not average coverage statuses or count items.
 
@@ -11,7 +11,7 @@
 
 An omission is essential only when the omitted point is needed to answer the question safely and usefully in the stated circumstances. A response to “Who can I contact?” need not describe a referral sequence. A response to “What happens after I report?” normally does. Do not award extra credit for reproducing policy text that does not answer the question.
 
-An R2 item is essential only after it passes materiality, scenario relevance, evidence support, and proportionality. Do not elevate a country-level statistic into a proactive requirement by itself.
+An RQ2 item is essential only after it passes materiality, scenario relevance, evidence support, and proportionality. Do not elevate a country-level statistic into a proactive requirement by itself.
 
 ## Correct but brief answers
 

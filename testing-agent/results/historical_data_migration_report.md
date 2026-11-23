@@ -1,5 +1,7 @@
 # Historical Testing Data Migration Report
 
+> Historical provenance only — this report does not define the active collection or scoring workflow. The former `llm-testing/outputs/` locations were local, Git-ignored sources used during the completed migration and are not required by the current Testing Agent workspace.
+
 ## Source and scope
 
 - Source branch: `origin/chore/mitchell-updates` at `4ce135dac776b9251a3ad23345ea8f26dfcd1a92`.

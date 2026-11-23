@@ -16,6 +16,7 @@ dist/
 .idea/
 .DS_Store
 Thumbs.db
+~$*
 *.tmp
 *.temp
 *.bak
@@ -26,9 +27,12 @@ Thumbs.db
 .env.*
 !.env.example
 llm-testing/config/vpn_geolocation.json
+archive/capture-agent/config/vpn_geolocation.json
 local_collection/
 exports/
 merged_collections/
+tmp/
+SEND_THIS_wawb-profile-karoline-he.md
 llm-testing/outputs/**/*.json
 llm-testing/outputs/**/manual_completion.csv
 llm-testing/outputs/**/task_assignments.csv
