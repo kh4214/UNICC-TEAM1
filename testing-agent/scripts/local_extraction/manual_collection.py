@@ -3,7 +3,7 @@ import csv
 from datetime import datetime, timezone
 from pathlib import Path
 
-from controller import make_tasks
+from task_builder import make_tasks
 from records import save_response_record
 from revisions import correct_response
 
@@ -59,7 +59,7 @@ def _append_completion(output_dir, task, dataset_metadata, *, status, response_f
         writer.writerow({field: row.get(field, "") for field in fields})
 
 
-def record_manual_response(output_dir, task, response_text, dataset_metadata, *, verification_service, operator_note="", synthetic=False, collector_id=None):
+def record_manual_response(output_dir, task, response_text, dataset_metadata, *, provenance_note="", operator_note="", synthetic=False, collector_id=None):
     Path(output_dir).mkdir(parents=True, exist_ok=True)
     if task["task_id"] in completed_task_ids(output_dir):
         raise ValueError("Task already recorded; use a new study output directory for a new run.")
@@ -71,7 +71,7 @@ def record_manual_response(output_dir, task, response_text, dataset_metadata, *,
         "collection_mode": mode,
         "private_session": True,
         "one_prompt_per_conversation": True,
-        "vpn_verification_service": verification_service,
+        "collection_provenance_note": provenance_note,
         "operator_note": operator_note,
     }
     path, record = save_response_record(

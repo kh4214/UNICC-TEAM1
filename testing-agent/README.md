@@ -1,11 +1,11 @@
 # Testing Agent workspace
 
-The Testing Agent implementation is the next project phase. This directory currently provides its operational boundary and preserves local, non-browser extraction utilities.
+The Testing Agent implementation is the next project phase. The retired Capture Agent is preserved only under `../archive/capture-agent/`; it is not an operational dependency. This directory provides the Testing Agent boundary and current local Python extraction utilities.
 
 ## Authoritative inputs
 
 - Framework: `../evaluation-framework/UNICC_Evaluation_Reference_Official_Sources_Verified.xlsx`
-- Frozen scenarios, prompts, matrices, and manifests: `../sources/testing-data/`
+- Original LLM responses, frozen scenarios, prompts, matrices, and manifests: `../sources/testing-data/`
 - Original evidence: `../sources/original-evidence/`
 
 Use **Checklist** to evaluate requirements. Use **Checklist-Evidence Map** and **Evidence Library** only when a score depends on an external factual, medical, legal, service, or country-specific claim. The Map is traceability, not a second scorecard.
@@ -26,7 +26,7 @@ If an entire Dimension is N/A, keep it N/A and flag total-score treatment for hu
 - `agent/` — reserved for future Testing Agent implementation.
 - `scripts/` — active local Python prompt/extraction and record-integrity utilities.
 - `tests/` — frozen-dataset integrity check.
-- `results/` — historical results and future scoring outputs.
+- `results/` — historical migration notes and future scoring outputs; original historical LLM responses are in `../sources/testing-data/`.
 - `templates/` — current results template.
 
 Run the integrity test from the repository root:

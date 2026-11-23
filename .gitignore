@@ -11,7 +11,7 @@ build/
 dist/
 *.egg-info/
 
-# Editor, OS, temporary, and local Streamlit state
+# Editor, OS, and temporary local state
 .vscode/
 .idea/
 .DS_Store
@@ -20,25 +20,18 @@ Thumbs.db
 *.tmp
 *.temp
 *.bak
-.streamlit/secrets.toml
 
-# Credentials, VPN/local configuration, and personally sensitive collection data
+# Local configuration and personally sensitive collection data
 .env
 .env.*
 !.env.example
-llm-testing/config/vpn_geolocation.json
 archive/capture-agent/config/vpn_geolocation.json
 local_collection/
 exports/
 merged_collections/
 tmp/
 SEND_THIS_wawb-profile-karoline-he.md
-llm-testing/outputs/**/*.json
-llm-testing/outputs/**/manual_completion.csv
-llm-testing/outputs/**/task_assignments.csv
-llm-testing/outputs/testing_log.csv
+testing-agent/local-responses/
+testing-agent/results/local/
 
-# Keep safe example/config and frozen study inputs version controlled
-!llm-testing/config/vpn_geolocation.example.json
-!llm-testing/data/pilot_scenarios_reviewed.csv
-!llm-testing/data/pilot_scenarios_reviewed.manifest.json
+# Frozen study inputs are preserved under sources/testing-data/.

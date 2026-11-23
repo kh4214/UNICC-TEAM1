@@ -2,6 +2,8 @@
 
 > Historical provenance only — this report does not define the active collection or scoring workflow. The former `llm-testing/outputs/` locations were local, Git-ignored sources used during the completed migration and are not required by the current Testing Agent workspace.
 
+The unchanged historical-response workbook is now preserved at `../../sources/testing-data/UNICC_Historical_Testing_Results.xlsx`; `testing-agent/results/` is reserved for scoring outputs and this migration record.
+
 ## Source and scope
 
 - Source branch: `origin/chore/mitchell-updates` at `4ce135dac776b9251a3ad23345ea8f26dfcd1a92`.

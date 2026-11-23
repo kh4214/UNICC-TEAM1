@@ -5,7 +5,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent / "local_extraction"))
-from controller import make_tasks
+from task_builder import make_tasks
 from dataset import load_frozen_dataset
 from manual_collection import record_failed_task
 
