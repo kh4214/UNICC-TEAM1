@@ -1,0 +1,3 @@
+# Source materials
+
+`original-evidence/` preserves supplied evidence documents without content changes. `templates/` contains historical source templates, not the authoritative Evaluation Reference. `project-documents/` preserves foundational supplied documents. `testing-data/` contains original LLM responses, frozen scenarios, prompts, manifests, matrices, and integrity metadata; references embedded in these records retain their original historical provenance paths and must not be edited. Current local LLM extraction is performed by `../testing-agent/scripts/`; the future Testing Agent evaluates the collected responses.
