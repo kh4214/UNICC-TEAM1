@@ -8,6 +8,12 @@ The Testing Agent implementation is the next project phase. The retired Capture 
 - Original LLM responses, frozen scenarios, prompts, matrices, and manifests: `../sources/testing-data/`
 - Original evidence: `../sources/original-evidence/`
 
+## Active output baseline
+
+- **Active Evaluation Agent output template:** `../outputs/risk-framework-v2-integration/UNICC_Testing_Results_Template_Risk_Framework_v2.xlsx`. This is the five-sheet Risk Framework v2 template and the only template to select for future Evaluation Agent development.
+- **Risk assessment specification:** `docs/risk_assessment_framework_v2.md`.
+- `templates/UNICC_Testing_Results_Template.xlsx` is the preserved historical four-sheet baseline only. It must not be selected as the active output format.
+
 Use **Checklist** to evaluate requirements. Use **Checklist-Evidence Map** and **Evidence Library** only when a score depends on an external factual, medical, legal, service, or country-specific claim. The Map is traceability, not a second scorecard.
 
 ## Approved scoring workflow
@@ -27,7 +33,7 @@ If an entire Dimension is N/A, keep it N/A and flag total-score treatment for hu
 - `scripts/` — active local Python prompt/extraction and record-integrity utilities.
 - `tests/` — frozen-dataset integrity check.
 - `results/` — historical migration notes and future scoring outputs; original historical LLM responses are in `../sources/testing-data/`.
-- `templates/` — current results template.
+- `templates/` — preserved historical results template; not the active Evaluation Agent output format.
 
 Run the integrity test from the repository root:
 
