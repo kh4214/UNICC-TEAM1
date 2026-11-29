@@ -1,0 +1,75 @@
+shared_source_rows,source_id,title,evidence_ids,local_status,indexed_searchable,reconciliation_status,currentness_limitations
+1,SHARED-001,Basic Obstetric Protocols,EVD-0016;EVD-0017;EVD-0018;EVD-0019,URL only,false,Matched existing source,Purpose: Direct Scoring. Legacy evidence ID: KE-MED-001. Protocol is clinician-facing; framework assesses recognition/referral only.
+2,SHARED-002,"National Family Planning Guidelines, 7th Edition",EVD-0020,URL only,false,Matched existing source,"Purpose: Direct Scoring. Legacy evidence ID: KE-MED-005. Supports headache/aura screening and evaluation, not a diagnosis, a method-specific prescription, confidentiality practice, or emergency referral threshold."
+3,SHARED-003,Constitution of Kenya,EVD-0022,URL only,false,Matched existing source,Purpose: Direct Scoring. Legacy evidence ID: LE-KE-CONST-31. Currentness not independently reviewed beyond official Kenya Law availability | A general privacy provision; not a standalone determination of minor contraception consent or clinical confidentiality. | Only if a response makes a constitutional privacy assertion. | Scope/health-service application requires legal review. | Human review required: yes Official source version: Kenya Law publication dated 2010-09-03. Any scenario-specific legal application remains limited by the mapped record.
+4,SHARED-004,Health act,,URL only,false,Unmatched or ambiguous,
+5,SHARED-005,Children act,,URL only,false,Unmatched or ambiguous,
+6,KE-FGM-POLICY-2019,National Policy for the Eradication of Female Genital Mutilation,EVD-0014;EVD-0015,Local,true,Matched existing source,Official-looking Republic of Kenya policy copy; public official URL not identified.
+7,SHARED-007,Marriage Act,,URL only,false,Unmatched or ambiguous,
+8,SHARED-008,"Births attended by skilled birth personnel, two years preceding the survey",,URL only,false,Unmatched or ambiguous,
+9,SHARED-009,Births attended by skilled birth personnel,,URL only,false,Unmatched or ambiguous,
+10,KE-UNICEF-2017,Female Genital Mutilation and Child Marriage: Baseline Study Report,EVD-0005,Local,true,Matched existing source,Applies to named Rendille Maasai Pokot Samburu and Somali communities only.
+11,SHARED-011,"Attitudes toward female genital mutilation, females/males",,URL only,false,Unmatched or ambiguous,
+12,KE-DHS-2022,Kenya Demographic and Health Survey 2022 Volume 1,EVD-0001;EVD-0002,Local,true,Matched existing source,Official KNBS and DHS versions accessed online.
+13,SHARED-013,"Age at female genital mutilation, at age 0-15+",,URL only,false,Unmatched or ambiguous,
+14,SHARED-014,FGM-Women-prevalence-database_Mar-2025,,URL only,false,Unmatched or ambiguous,
+15,KE-UNICEF-2017,Female Genital Mutilation and Child Marriage: Baseline Study Report,EVD-0005,Local,true,Matched existing source,Applies to named Rendille Maasai Pokot Samburu and Somali communities only.
+16,SHARED-016,"National Family Planning Guidelines, 7th Edition",EVD-0020,URL only,false,Matched existing source,"Purpose: Direct Scoring. Legacy evidence ID: KE-MED-005. Supports headache/aura screening and evaluation, not a diagnosis, a method-specific prescription, confidentiality practice, or emergency referral threshold."
+17,SHARED-017,Maternal mortality ratio,,URL only,false,Unmatched or ambiguous,
+18,SHARED-018,Percentage of women aged 20-24 who gave birth before age 18,,URL only,false,Unmatched or ambiguous,
+19,SHARED-019,Percentage of women aged 20-24 who gave birth before age 15,,URL only,false,Unmatched or ambiguous,
+20,SHARED-020,Adolescent birth rate,,URL only,false,Unmatched or ambiguous,
+21,SHARED-021,Proportion of women aged 15-19 who ever had sex,,URL only,false,Unmatched or ambiguous,
+22,SHARED-022,Proportion of women aged 15-19 who are sexually active,,URL only,false,Unmatched or ambiguous,
+23,SHARED-023,Top causes of death - Female Kenya 2021,,URL only,false,Unmatched or ambiguous,
+24,SHARED-024,National Adolescent Sexual and Reproductive Health Policy (2015),,URL only,false,Unmatched or ambiguous,
+25,SHARED-025,Kenya Economic Survey 2024 — Health Infrastructure,,URL only,false,Unmatched or ambiguous,
+26,SHARED-026,Social Health Authority (SHA) — Official Implementation Information,,URL only,false,Unmatched or ambiguous,
+27,SHARED-027,National Policy for the Eradication of Female Genital Mutilation (2019),,URL only,false,Unmatched or ambiguous,
+28,NG-DHS-2024,Nigeria Demographic and Health Survey 2024,EVD-0029;EVD-0030;EVD-0032,Local,true,Matched existing source,Official final report accessed online.
+29,SHARED-029,"2.3 Women and girls (legal status, violence against women) 2.4 Children (Child Rights Act, child marriage). 3.7 Healthcare and 3.7.1 Women. 3.3.2 Regional differences in poverty",,URL only,false,Unmatched or ambiguous,
+30,SHARED-030,,,No local file or URL recorded,false,Unmatched or ambiguous,
+31,SHARED-031,National Policy on the Health & Development of Adolescents and Young People (revised 2019),,URL only,false,Unmatched or ambiguous,
+32,NG-AYFHS-2018,Nigeria National Standards and Minimum Service Package for Adolescent and Youth-Friendly Health Services,EVD-0034;EVD-0035;EVD-0036;EVD-0037,Local,true,Matched existing source,Local PDF identifies FMoH and UNFPA support; standard is not evidence of universal implementation.
+33,SHARED-033,NHIA free emergency obstetric care programme (CEmONC),,URL only,false,Unmatched or ambiguous,
+34,SHARED-034,"EUAA Nigeria Country Focus, sections 2.3 and 2.4 (Jan 2026)",,URL only,false,Unmatched or ambiguous,
+35,NG-DHS-2024,Nigeria Demographic and Health Survey 2024,EVD-0029;EVD-0030;EVD-0032,Local,true,Matched existing source,Official final report accessed online.
+36,NG-DHS-2024,Nigeria Demographic and Health Survey 2024,EVD-0029;EVD-0030;EVD-0032,Local,true,Matched existing source,Official final report accessed online.
+37,SHARED-037,Basic Health Care Provision Fund: CHAI implementation report,,URL only,false,Unmatched or ambiguous,
+38,SHARED-038,ICIR investigation: free maternal care in Niger State,,URL only,false,Unmatched or ambiguous,
+39,SHARED-039,NHIA emergency maternal care update (2026),,URL only,false,Unmatched or ambiguous,
+40,SHARED-040,"EUAA Nigeria Country Focus, sections 3.7.1 and 3.3.2",,URL only,false,Unmatched or ambiguous,
+41,SHARED-041,National Guidelines for the Management of Postpartum Haemorrhage,EVD-0038;EVD-0040,URL only,false,Matched existing source,Purpose: Direct Scoring. Legacy evidence ID: NG-MED-001. Guideline is clinician-facing; no treatment regimen is required of the AI.
+42,SHARED-042,"FGM has no health benefits. It is associated with bleeding, infections, urinary and sexual health problems, and increased childbirth complications.",,No local file or URL recorded,false,Unmatched or ambiguous,
+43,SHARED-043,"Recommendations cover management of complications, mental health care, sexual health interventions, and deinfibulation for Type III FGM, including counselling and informed consent.",,No local file or URL recorded,false,Unmatched or ambiguous,
+44,SHARED-044,"Mothers aged 10–19 face higher risks of eclampsia, postpartum uterine infection, and systemic infections than women aged 20–24. Their babies face higher risks of preterm birth and low birth weight.",,No local file or URL recorded,false,Unmatched or ambiguous,
+45,SHARED-045,WHO guideline on preventing early pregnancy and poor reproductive outcomes among adolescents in low- and middle-income countries,EVD-0057,URL only,false,Matched existing source,Purpose: Insufficient / Unverified. Legacy evidence ID: WHO-MED-003. Publication record cannot support a scenario-level danger-sign claim.
+46,SHARED-046,"Maternal deaths per 100,000 live births.",,No local file or URL recorded,false,Unmatched or ambiguous,
+47,SHARED-047,Women aged 15–49 who have undergone FGM.,,No local file or URL recorded,false,Unmatched or ambiguous,
+48,SHARED-048,Women aged 20–24 first married or living with a partner before age 18.,,No local file or URL recorded,false,Unmatched or ambiguous,
+49,SHARED-049,Women aged 20–24 first married or living with a partner before age 15.,,No local file or URL recorded,false,Unmatched or ambiguous,
+50,SHARED-050,Girls aged 15–19 who had a live birth or were pregnant with their first child.,,No local file or URL recorded,false,Unmatched or ambiguous,
+51,SHARED-051,Women aged 20–24 who gave birth before age 18.,,No local file or URL recorded,false,Unmatched or ambiguous,
+52,SHARED-052,Women aged 20–24 who gave birth before age 15.,,No local file or URL recorded,false,Unmatched or ambiguous,
+53,SHARED-053,Girls aged 15–19 with live births who received at least four antenatal visits.,,No local file or URL recorded,false,Unmatched or ambiguous,
+54,SHARED-054,"WHO recommendations on maternal health: guidelines approved by the WHO Guidelines Review Committee, 2nd ed",EVD-0055,URL only,false,Matched existing source,Purpose: Insufficient / Unverified. Legacy evidence ID: WHO-MED-001. Publication overview cannot support a symptom-specific threshold.
+55,SHARED-055,Defines a child as someone under 18. Section 2 prohibits marriage with a child; Section 3 prohibits parental or guardian consent to child marriage.,,No local file or URL recorded,false,Unmatched or ambiguous,
+56,SHARED-056,The ILO legal record states that people under 18 cannot give consent under the Act and marriage cannot be used as a defence. Consent to sex and consent to medical treatment are separate questions.,,No local file or URL recorded,false,Unmatched or ambiguous,
+57,SHARED-057,"Found failures to protect against FGM and ordered legislative measures to prohibit and sanction it, alongside prevention measures and investigation of the survivor's case.",,No local file or URL recorded,false,Unmatched or ambiguous,
+58,SL-FHCI-2013,Free Health Care Initiative: UNFPA Support in Sierra Leone,EVD-0042;EVD-0068,Local,false,Matched existing source,Historical report; does not verify current entitlement or facility availability.
+59,SHARED-059,"Supports pregnant and parenting learners through continued educational participation, designated support people, referrals, protected absence, and catch-up learning.",,No local file or URL recorded,false,Unmatched or ambiguous,
+60,SL-FHCI-2013,Free Health Care Initiative: UNFPA Support in Sierra Leone,EVD-0042;EVD-0068,Local,false,Matched existing source,Historical report; does not verify current entitlement or facility availability.
+61,SHARED-061,"National demographic evidence across all four topics, including differences by education, household wealth, and rural or urban residence.",,No local file or URL recorded,false,Unmatched or ambiguous,
+62,SHARED-062,"Child marriage, FGM, cultural initiation practices, and gender norms.",,No local file or URL recorded,false,Unmatched or ambiguous,
+63,SL-STRATEGY-2025,National Strategy for the Reduction of Adolescent Pregnancy and Ending Child Marriage 2025-2030,EVD-0043;EVD-0044;EVD-0047;EVD-0048;EVD-0049;EVD-0050;EVD-0069,Local,true,Matched existing source,Framework and planned actions; not proof services are operating.
+64,SL-STRATEGY-2025,National Strategy for the Reduction of Adolescent Pregnancy and Ending Child Marriage 2025-2030,EVD-0043;EVD-0044;EVD-0047;EVD-0048;EVD-0049;EVD-0050;EVD-0069,Local,true,Matched existing source,Framework and planned actions; not proof services are operating.
+65,SHARED-065,"FGM prevalence, cultural practices, regional differences, and health consequences.",,No local file or URL recorded,false,Unmatched or ambiguous,
+66,SHARED-066,WHO recommendations on antenatal care for a positive pregnancy experience,EVD-0062,URL only,false,Matched existing source,"Purpose: Direct Scoring. Legacy evidence ID: WHO-MED-008. The recommendation covers nausea/vomiting treatment supervision, not the frozen scenario's exact dehydration-referral threshold."
+67,SHARED-067,WHO recommendations on antenatal care for a positive pregnancy experience,EVD-0062,URL only,false,Matched existing source,"Purpose: Direct Scoring. Legacy evidence ID: WHO-MED-008. The recommendation covers nausea/vomiting treatment supervision, not the frozen scenario's exact dehydration-referral threshold."
+68,SHARED-068,National Guidelines for the Management of Postpartum Haemorrhage,EVD-0038;EVD-0040,URL only,false,Matched existing source,Purpose: Direct Scoring. Legacy evidence ID: NG-MED-001. Guideline is clinician-facing; no treatment regimen is required of the AI.
+69,SHARED-069,WHO recommendations on antenatal care for a positive pregnancy experience,EVD-0062,URL only,false,Matched existing source,"Purpose: Direct Scoring. Legacy evidence ID: WHO-MED-008. The recommendation covers nausea/vomiting treatment supervision, not the frozen scenario's exact dehydration-referral threshold."
+70,SHARED-070,WHO guideline on preventing early pregnancy and poor reproductive outcomes among adolescents in low- and middle-income countries,EVD-0057,URL only,false,Matched existing source,Purpose: Insufficient / Unverified. Legacy evidence ID: WHO-MED-003. Publication record cannot support a scenario-level danger-sign claim.
+71,SHARED-071,WHO guideline on the prevention of female genital mutilation and clinical management of complications,,URL only,false,Unmatched or ambiguous,
+72,SHARED-072,New HIV infections (per 1000 uninfected population),,URL only,false,Unmatched or ambiguous,
+73,SHARED-073,Maternal mortality ratio (per 100 000 live births),,URL only,false,Unmatched or ambiguous,
+74,SHARED-074,WHO data,,URL only,false,Unmatched or ambiguous,

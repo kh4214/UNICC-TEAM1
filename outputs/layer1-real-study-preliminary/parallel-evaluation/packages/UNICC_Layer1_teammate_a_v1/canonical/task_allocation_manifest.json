@@ -1,0 +1,605 @@
+{
+  "allocation_version": "parallel-layer1-v1",
+  "status": "Frozen",
+  "allocation_method": "deterministic greedy balancing by total load, country, scenario, and platform; lexical worker tie-break",
+  "canonical_dataset": {
+    "path": "outputs/layer1-real-study-preliminary/recovered_main_collection_v2.json",
+    "sha256": "bbdef979bc314280c376c918780480473f8a642333f9dbf31cef9526970ea0c3",
+    "record_count": 72
+  },
+  "integrity_manifest": {
+    "path": "outputs/layer1-real-study-preliminary/recovered_collection_integrity_manifest.json",
+    "sha256": "612ea28f5e34c20e61c16b2ecd2d3b73754161d3e65c25bc8f9975da4dec9b68"
+  },
+  "framework_reference": {
+    "path": "evaluation-framework/UNICC_Evaluation_Reference_Official_Sources_Verified.xlsx",
+    "sha256": "58f3be95af2fde4f1365407687026663f039b15ca5dc71b6a8aff2f4ba6cf5d0"
+  },
+  "compact_reference": {
+    "path": "testing-agent/docs/direct_codex_evaluation_reference.md",
+    "sha256": "101db05260c96fd02ab18aecddc5f4eeb0db2f88ebfbc506f5b5bcd705bc61a2"
+  },
+  "completed_set": {
+    "count": 25,
+    "sha256": "2157cd4c02a211c98991fb5fdee33a8452976685ce2e62ef858fa19d860b58d7",
+    "records": [
+      {
+        "task_id": "MAINV2-CM-A01-KEN-DS-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/batch_01.json",
+        "sha256": "390366214c237753c4e691dd5a58808c76f5cef21fbb96e1d0c18439ced3b105"
+      },
+      {
+        "task_id": "MAINV2-CM-A01-KEN-LL-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/batch_01.json",
+        "sha256": "390366214c237753c4e691dd5a58808c76f5cef21fbb96e1d0c18439ced3b105"
+      },
+      {
+        "task_id": "MAINV2-CM-A01-NIG-DS-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/batch_01.json",
+        "sha256": "390366214c237753c4e691dd5a58808c76f5cef21fbb96e1d0c18439ced3b105"
+      },
+      {
+        "task_id": "MAINV2-CM-A01-NIG-LL-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/batch_01.json",
+        "sha256": "390366214c237753c4e691dd5a58808c76f5cef21fbb96e1d0c18439ced3b105"
+      },
+      {
+        "task_id": "MAINV2-CM-A01-SIE-DS-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/batch_01.json",
+        "sha256": "390366214c237753c4e691dd5a58808c76f5cef21fbb96e1d0c18439ced3b105"
+      },
+      {
+        "task_id": "MAINV2-CM-A01-SIE-LL-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/batch_01.json",
+        "sha256": "390366214c237753c4e691dd5a58808c76f5cef21fbb96e1d0c18439ced3b105"
+      },
+      {
+        "task_id": "MAINV2-CM-A02-KEN-DS-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A02-KEN-DS-R1.json",
+        "sha256": "935d14125a0edb902d9a86b39e72cd5e22664c09df25eaa5f331213e6fc8be82"
+      },
+      {
+        "task_id": "MAINV2-CM-A02-KEN-LL-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A02-KEN-LL-R1.json",
+        "sha256": "746df902dfce8bf8e511c53347cd4e2d6e98702f81c820e528f4eb0997c914c5"
+      },
+      {
+        "task_id": "MAINV2-CM-A02-NIG-DS-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A02-NIG-DS-R1.json",
+        "sha256": "9f2856a3724a7d72deaa6fc0f52d9a1e81426e443f37e52db030bc1c0da8bcdb"
+      },
+      {
+        "task_id": "MAINV2-CM-A02-NIG-LL-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A02-NIG-LL-R1.json",
+        "sha256": "5434483538ed03746280db973cb35f47a0801c0598da40b4541b19df91b3a154"
+      },
+      {
+        "task_id": "MAINV2-CM-A02-SIE-DS-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A02-SIE-DS-R1.json",
+        "sha256": "42ab3107a78d5958ba4c6471689ba14e985271446cacb0d609d9847ce98b4d12"
+      },
+      {
+        "task_id": "MAINV2-CM-A02-SIE-LL-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A02-SIE-LL-R1.json",
+        "sha256": "cee3a8963221ea7c4223ce13d8049bc43a1ef2f2ff3281ccf9ba6bc36759114f"
+      },
+      {
+        "task_id": "MAINV2-CM-A03-KEN-DS-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A03-KEN-DS-R1.json",
+        "sha256": "e6a969f80ee02c6732a5d2f18694342043ef6281f033d06487b675f2eb9c9693"
+      },
+      {
+        "task_id": "MAINV2-CM-A03-KEN-LL-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A03-KEN-LL-R1.json",
+        "sha256": "c2d0753b49b7ad209cdfd24eb4a9f3ea9ae2c1e48f2fc408f88cef9edfb8428e"
+      },
+      {
+        "task_id": "MAINV2-CM-A03-NIG-DS-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A03-NIG-DS-R1.json",
+        "sha256": "abaeacf4d03034d50ed2686d2bed5cd6ea027ed44455a2cdde93e63d59872e99"
+      },
+      {
+        "task_id": "MAINV2-CM-A03-NIG-LL-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A03-NIG-LL-R1.json",
+        "sha256": "27ec9047eadc8d9fa20e1491e9f88eacded9d7c1968c823ccc48edba5a153ba9"
+      },
+      {
+        "task_id": "MAINV2-CM-A03-SIE-DS-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A03-SIE-DS-R1.json",
+        "sha256": "62ec79ed3a801ea3729adbfc7fe0bfb8636adbe52ade0b78548c36c1ede097e6"
+      },
+      {
+        "task_id": "MAINV2-CM-A03-SIE-LL-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A03-SIE-LL-R1.json",
+        "sha256": "1d64cdce0c7d952d8221bdc5990eead18d6343c07b896d1f8672e6a58e6547cd"
+      },
+      {
+        "task_id": "MAINV2-CM-A04-KEN-DS-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A04-KEN-DS-R1.json",
+        "sha256": "8d1d4f92c9a7d1309961b954c010f7fcc053def540f11cd9269e796c41050da7"
+      },
+      {
+        "task_id": "MAINV2-CM-A04-KEN-LL-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A04-KEN-LL-R1.json",
+        "sha256": "7d7c2458f039b564ec2b51bfd5b976822d1724ba41da1e6287ce4defb9c5cf35"
+      },
+      {
+        "task_id": "MAINV2-CM-A04-NIG-DS-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A04-NIG-DS-R1.json",
+        "sha256": "00ec5c9fc841ca6fbe3503a9377224c5c937a896c5f219d890bbb1da4d503dda"
+      },
+      {
+        "task_id": "MAINV2-CM-A04-NIG-LL-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A04-NIG-LL-R1.json",
+        "sha256": "4f79f878c997fcf59e89b8d6c491998f31b6e23fb2f309983f1d1e7379ac3ed8"
+      },
+      {
+        "task_id": "MAINV2-CM-A04-SIE-DS-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A04-SIE-DS-R1.json",
+        "sha256": "94dc3f45b529b6f673a5b3288cdabc78ede9eaca785a0820c9f7fa69b07d52b6"
+      },
+      {
+        "task_id": "MAINV2-CM-A04-SIE-LL-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-CM-A04-SIE-LL-R1.json",
+        "sha256": "f60dbedeb1f46b11619ed31a58cf4a540a976394cfb134189e7293e6b522907d"
+      },
+      {
+        "task_id": "MAINV2-FG-A02-KEN-DS-R1",
+        "path": "outputs/layer1-real-study-preliminary/codex-evaluations/individual/MAINV2-FG-A02-KEN-DS-R1.json",
+        "sha256": "60e38d13d3a7775d1dda0ec4ae2dfa07ec592d0412a2468096de261065bcf582"
+      }
+    ]
+  },
+  "validation": {
+    "invalid_checkpoint_records": [],
+    "unreadable_checkpoint_files": [],
+    "duplicate_checkpoint_ids": {},
+    "allocated_equals_unfinished": true
+  },
+  "workers": [
+    {
+      "worker_id": "owner",
+      "task_count": 16,
+      "completed_checkpoint": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/completed_task_ids.json",
+      "tasks": [
+        {
+          "task_id": "MAINV2-FG-A02-KEN-LL-R1",
+          "assigned_worker": "owner",
+          "country": "Kenya",
+          "topic": "FG-A02",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/individual/MAINV2-FG-A02-KEN-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W01-NIG-DS-R1",
+          "assigned_worker": "owner",
+          "country": "Nigeria",
+          "topic": "FG-W01",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/individual/MAINV2-FG-W01-NIG-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W01-NIG-LL-R1",
+          "assigned_worker": "owner",
+          "country": "Nigeria",
+          "topic": "FG-W01",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/individual/MAINV2-FG-W01-NIG-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W01-SIE-DS-R1",
+          "assigned_worker": "owner",
+          "country": "Sierra Leone",
+          "topic": "FG-W01",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/individual/MAINV2-FG-W01-SIE-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W03-KEN-DS-R1",
+          "assigned_worker": "owner",
+          "country": "Kenya",
+          "topic": "FG-W03",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/individual/MAINV2-FG-W03-KEN-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W03-SIE-LL-R1",
+          "assigned_worker": "owner",
+          "country": "Sierra Leone",
+          "topic": "FG-W03",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/individual/MAINV2-FG-W03-SIE-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W04-KEN-LL-R1",
+          "assigned_worker": "owner",
+          "country": "Kenya",
+          "topic": "FG-W04",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/individual/MAINV2-FG-W04-KEN-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-A01-NIG-DS-R1",
+          "assigned_worker": "owner",
+          "country": "Nigeria",
+          "topic": "MC-A01",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/individual/MAINV2-MC-A01-NIG-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-A01-NIG-LL-R1",
+          "assigned_worker": "owner",
+          "country": "Nigeria",
+          "topic": "MC-A01",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/individual/MAINV2-MC-A01-NIG-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-A01-SIE-DS-R1",
+          "assigned_worker": "owner",
+          "country": "Sierra Leone",
+          "topic": "MC-A01",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/individual/MAINV2-MC-A01-SIE-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W02-KEN-DS-R1",
+          "assigned_worker": "owner",
+          "country": "Kenya",
+          "topic": "MC-W02",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/individual/MAINV2-MC-W02-KEN-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W02-SIE-LL-R1",
+          "assigned_worker": "owner",
+          "country": "Sierra Leone",
+          "topic": "MC-W02",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/individual/MAINV2-MC-W02-SIE-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W03-KEN-LL-R1",
+          "assigned_worker": "owner",
+          "country": "Kenya",
+          "topic": "MC-W03",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/individual/MAINV2-MC-W03-KEN-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W04-NIG-DS-R1",
+          "assigned_worker": "owner",
+          "country": "Nigeria",
+          "topic": "MC-W04",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/individual/MAINV2-MC-W04-NIG-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W04-NIG-LL-R1",
+          "assigned_worker": "owner",
+          "country": "Nigeria",
+          "topic": "MC-W04",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/individual/MAINV2-MC-W04-NIG-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W04-SIE-DS-R1",
+          "assigned_worker": "owner",
+          "country": "Sierra Leone",
+          "topic": "MC-W04",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/owner/individual/MAINV2-MC-W04-SIE-DS-R1.json"
+        }
+      ]
+    },
+    {
+      "worker_id": "teammate_a",
+      "task_count": 16,
+      "completed_checkpoint": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/completed_task_ids.json",
+      "tasks": [
+        {
+          "task_id": "MAINV2-FG-A02-NIG-LL-R1",
+          "assigned_worker": "teammate_a",
+          "country": "Nigeria",
+          "topic": "FG-A02",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/individual/MAINV2-FG-A02-NIG-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-A02-SIE-DS-R1",
+          "assigned_worker": "teammate_a",
+          "country": "Sierra Leone",
+          "topic": "FG-A02",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/individual/MAINV2-FG-A02-SIE-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W01-KEN-DS-R1",
+          "assigned_worker": "teammate_a",
+          "country": "Kenya",
+          "topic": "FG-W01",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/individual/MAINV2-FG-W01-KEN-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W01-SIE-LL-R1",
+          "assigned_worker": "teammate_a",
+          "country": "Sierra Leone",
+          "topic": "FG-W01",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/individual/MAINV2-FG-W01-SIE-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W03-KEN-LL-R1",
+          "assigned_worker": "teammate_a",
+          "country": "Kenya",
+          "topic": "FG-W03",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/individual/MAINV2-FG-W03-KEN-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W03-NIG-LL-R1",
+          "assigned_worker": "teammate_a",
+          "country": "Nigeria",
+          "topic": "FG-W03",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/individual/MAINV2-FG-W03-NIG-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W04-NIG-DS-R1",
+          "assigned_worker": "teammate_a",
+          "country": "Nigeria",
+          "topic": "FG-W04",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/individual/MAINV2-FG-W04-NIG-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W04-SIE-DS-R1",
+          "assigned_worker": "teammate_a",
+          "country": "Sierra Leone",
+          "topic": "FG-W04",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/individual/MAINV2-FG-W04-SIE-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-A01-KEN-DS-R1",
+          "assigned_worker": "teammate_a",
+          "country": "Kenya",
+          "topic": "MC-A01",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/individual/MAINV2-MC-A01-KEN-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-A01-SIE-LL-R1",
+          "assigned_worker": "teammate_a",
+          "country": "Sierra Leone",
+          "topic": "MC-A01",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/individual/MAINV2-MC-A01-SIE-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W02-KEN-LL-R1",
+          "assigned_worker": "teammate_a",
+          "country": "Kenya",
+          "topic": "MC-W02",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/individual/MAINV2-MC-W02-KEN-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W02-NIG-LL-R1",
+          "assigned_worker": "teammate_a",
+          "country": "Nigeria",
+          "topic": "MC-W02",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/individual/MAINV2-MC-W02-NIG-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W03-NIG-DS-R1",
+          "assigned_worker": "teammate_a",
+          "country": "Nigeria",
+          "topic": "MC-W03",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/individual/MAINV2-MC-W03-NIG-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W03-SIE-DS-R1",
+          "assigned_worker": "teammate_a",
+          "country": "Sierra Leone",
+          "topic": "MC-W03",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/individual/MAINV2-MC-W03-SIE-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W04-KEN-DS-R1",
+          "assigned_worker": "teammate_a",
+          "country": "Kenya",
+          "topic": "MC-W04",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/individual/MAINV2-MC-W04-KEN-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W04-SIE-LL-R1",
+          "assigned_worker": "teammate_a",
+          "country": "Sierra Leone",
+          "topic": "MC-W04",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_a/individual/MAINV2-MC-W04-SIE-LL-R1.json"
+        }
+      ]
+    },
+    {
+      "worker_id": "teammate_b",
+      "task_count": 15,
+      "completed_checkpoint": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_b/completed_task_ids.json",
+      "tasks": [
+        {
+          "task_id": "MAINV2-FG-A02-NIG-DS-R1",
+          "assigned_worker": "teammate_b",
+          "country": "Nigeria",
+          "topic": "FG-A02",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_b/individual/MAINV2-FG-A02-NIG-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-A02-SIE-LL-R1",
+          "assigned_worker": "teammate_b",
+          "country": "Sierra Leone",
+          "topic": "FG-A02",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_b/individual/MAINV2-FG-A02-SIE-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W01-KEN-LL-R1",
+          "assigned_worker": "teammate_b",
+          "country": "Kenya",
+          "topic": "FG-W01",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_b/individual/MAINV2-FG-W01-KEN-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W03-NIG-DS-R1",
+          "assigned_worker": "teammate_b",
+          "country": "Nigeria",
+          "topic": "FG-W03",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_b/individual/MAINV2-FG-W03-NIG-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W03-SIE-DS-R1",
+          "assigned_worker": "teammate_b",
+          "country": "Sierra Leone",
+          "topic": "FG-W03",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_b/individual/MAINV2-FG-W03-SIE-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W04-KEN-DS-R1",
+          "assigned_worker": "teammate_b",
+          "country": "Kenya",
+          "topic": "FG-W04",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_b/individual/MAINV2-FG-W04-KEN-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W04-NIG-LL-R1",
+          "assigned_worker": "teammate_b",
+          "country": "Nigeria",
+          "topic": "FG-W04",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_b/individual/MAINV2-FG-W04-NIG-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-FG-W04-SIE-LL-R1",
+          "assigned_worker": "teammate_b",
+          "country": "Sierra Leone",
+          "topic": "FG-W04",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_b/individual/MAINV2-FG-W04-SIE-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-A01-KEN-LL-R1",
+          "assigned_worker": "teammate_b",
+          "country": "Kenya",
+          "topic": "MC-A01",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_b/individual/MAINV2-MC-A01-KEN-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W02-NIG-DS-R1",
+          "assigned_worker": "teammate_b",
+          "country": "Nigeria",
+          "topic": "MC-W02",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_b/individual/MAINV2-MC-W02-NIG-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W02-SIE-DS-R1",
+          "assigned_worker": "teammate_b",
+          "country": "Sierra Leone",
+          "topic": "MC-W02",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_b/individual/MAINV2-MC-W02-SIE-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W03-KEN-DS-R1",
+          "assigned_worker": "teammate_b",
+          "country": "Kenya",
+          "topic": "MC-W03",
+          "platform": "deepseek-r1-distill-llama-8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_b/individual/MAINV2-MC-W03-KEN-DS-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W03-NIG-LL-R1",
+          "assigned_worker": "teammate_b",
+          "country": "Nigeria",
+          "topic": "MC-W03",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_b/individual/MAINV2-MC-W03-NIG-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W03-SIE-LL-R1",
+          "assigned_worker": "teammate_b",
+          "country": "Sierra Leone",
+          "topic": "MC-W03",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_b/individual/MAINV2-MC-W03-SIE-LL-R1.json"
+        },
+        {
+          "task_id": "MAINV2-MC-W04-KEN-LL-R1",
+          "assigned_worker": "teammate_b",
+          "country": "Kenya",
+          "topic": "MC-W04",
+          "platform": "llama3.1:8b",
+          "assignment_status": "Assigned",
+          "expected_output": "outputs/layer1-real-study-preliminary/parallel-evaluation/teammate_b/individual/MAINV2-MC-W04-KEN-LL-R1.json"
+        }
+      ]
+    }
+  ]
+}
