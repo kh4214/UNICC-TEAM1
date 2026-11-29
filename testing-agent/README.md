@@ -29,7 +29,7 @@ If an entire Dimension is N/A, keep it N/A and flag total-score treatment for hu
 
 ## Layout
 
-- `agent/` — reserved for future Testing Agent implementation.
+- `agent/` — Layer 1 preliminary evaluation implementation.
 - `scripts/` — active local Python prompt/extraction and record-integrity utilities.
 - `tests/` — frozen-dataset integrity check.
 - `results/` — historical migration notes and future scoring outputs; original historical LLM responses are in `../sources/testing-data/`.
@@ -40,3 +40,7 @@ Run the integrity test from the repository root:
 ```powershell
 .\.venv\Scripts\python.exe -m unittest testing-agent/tests/test_frozen_dataset_integrity.py -v
 ```
+
+## Layer 1 preliminary evaluation
+
+`agent/` now contains the preliminary-only Layer 1 loader, semantic-provider interface, evaluation engine, and active-template exporter. It uses the five-sheet template above, produces JSON plus an optional preliminary export, and leaves independent validation and final human approval to a future Layer 2. See [Layer 1 setup and limits](docs/layer1_evaluation_agent.md).

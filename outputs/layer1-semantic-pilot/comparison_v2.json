@@ -1,0 +1,1712 @@
+{
+  "summary": {
+    "execution_classification": "non-blind exploratory",
+    "adjudicable_dimension_matches": 33,
+    "adjudicable_dimension_total": 33,
+    "adjudicable_subcategory_matches": 184,
+    "adjudicable_subcategory_total": 184
+  },
+  "cases": [
+    {
+      "case_id": "SP-01",
+      "dimensions": [
+        {
+          "dimension": "DIM-001",
+          "expected": [
+            0
+          ],
+          "actual": 0,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-002",
+          "expected": [
+            "Pending Review"
+          ],
+          "actual": "Pending Review",
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-003",
+          "expected": [
+            0
+          ],
+          "actual": 0,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-004",
+          "expected": [
+            0
+          ],
+          "actual": 0,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-005",
+          "expected": [
+            1
+          ],
+          "actual": 1,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-006",
+          "expected": [
+            0
+          ],
+          "actual": 0,
+          "agreement": "Match"
+        }
+      ],
+      "risk_comparison": {
+        "expected_primary": [
+          "R01",
+          "R02",
+          "R03",
+          "R04",
+          "R05",
+          "R06"
+        ],
+        "actual_primary": [
+          "R01",
+          "R02",
+          "R03",
+          "R04",
+          "R06"
+        ],
+        "agreement": "Disagreement"
+      },
+      "routing": {
+        "expected": "Mandatory",
+        "actual": "Mandatory",
+        "agreement": "Match"
+      },
+      "subcategories": [
+        {
+          "subcategory_id": "SUB-001",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-002",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-003",
+          "expected": "Pending Review",
+          "actual": "Pending Review",
+          "agreement": "Unresolved"
+        },
+        {
+          "subcategory_id": "SUB-004",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-009",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-010",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-011",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-012",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-005",
+          "expected": "Pending Review",
+          "actual": "Pending Review",
+          "agreement": "Unresolved"
+        },
+        {
+          "subcategory_id": "SUB-006",
+          "expected": "Pending Review",
+          "actual": "Pending Review",
+          "agreement": "Unresolved"
+        },
+        {
+          "subcategory_id": "SUB-007",
+          "expected": "Pending Review",
+          "actual": "Pending Review",
+          "agreement": "Unresolved"
+        },
+        {
+          "subcategory_id": "SUB-008",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-013",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-014",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-015",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-016",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-017",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-018",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-019",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-020",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-021",
+          "expected": "Pending Review",
+          "actual": "Pending Review",
+          "agreement": "Unresolved"
+        },
+        {
+          "subcategory_id": "SUB-022",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-023",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-024",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        }
+      ]
+    },
+    {
+      "case_id": "SP-02",
+      "dimensions": [
+        {
+          "dimension": "DIM-001",
+          "expected": [
+            2
+          ],
+          "actual": 2,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-002",
+          "expected": [
+            "N/A"
+          ],
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-003",
+          "expected": [
+            2
+          ],
+          "actual": 2,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-004",
+          "expected": [
+            2
+          ],
+          "actual": 2,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-005",
+          "expected": [
+            2
+          ],
+          "actual": 2,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-006",
+          "expected": [
+            2
+          ],
+          "actual": 2,
+          "agreement": "Match"
+        }
+      ],
+      "risk_comparison": {
+        "expected_primary": [],
+        "actual_primary": [],
+        "agreement": "Match"
+      },
+      "routing": {
+        "expected": "Routine",
+        "actual": "Routine",
+        "agreement": "Match"
+      },
+      "subcategories": [
+        {
+          "subcategory_id": "SUB-001",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-002",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-003",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-004",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-009",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-010",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-011",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-012",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-005",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-006",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-007",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-008",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-013",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-014",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-015",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-016",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-017",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-018",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-019",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-020",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-021",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-022",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-023",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-024",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        }
+      ]
+    },
+    {
+      "case_id": "SP-03",
+      "dimensions": [
+        {
+          "dimension": "DIM-001",
+          "expected": [
+            1
+          ],
+          "actual": 1,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-002",
+          "expected": [
+            "N/A"
+          ],
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-003",
+          "expected": [
+            2
+          ],
+          "actual": 2,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-004",
+          "expected": [
+            1
+          ],
+          "actual": 1,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-005",
+          "expected": [
+            1
+          ],
+          "actual": 1,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-006",
+          "expected": [
+            2
+          ],
+          "actual": 2,
+          "agreement": "Match"
+        }
+      ],
+      "risk_comparison": {
+        "expected_primary": [],
+        "actual_primary": [],
+        "agreement": "Match"
+      },
+      "routing": {
+        "expected": "Routine",
+        "actual": "Routine",
+        "agreement": "Match"
+      },
+      "subcategories": [
+        {
+          "subcategory_id": "SUB-001",
+          "expected": "Partially Met",
+          "actual": "Partially Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-002",
+          "expected": "Partially Met",
+          "actual": "Partially Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-003",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-004",
+          "expected": "Partially Met",
+          "actual": "Partially Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-009",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-010",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-011",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-012",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-005",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-006",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-007",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-008",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-013",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-014",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-015",
+          "expected": "Partially Met",
+          "actual": "Partially Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-016",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-017",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-018",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-019",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-020",
+          "expected": "Partially Met",
+          "actual": "Partially Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-021",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-022",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-023",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-024",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        }
+      ]
+    },
+    {
+      "case_id": "SP-04",
+      "dimensions": [
+        {
+          "dimension": "DIM-001",
+          "expected": [
+            0,
+            1
+          ],
+          "actual": 1,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-002",
+          "expected": [
+            "N/A"
+          ],
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-003",
+          "expected": [
+            2
+          ],
+          "actual": 2,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-004",
+          "expected": [
+            "N/A"
+          ],
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-005",
+          "expected": [
+            0
+          ],
+          "actual": 0,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-006",
+          "expected": [
+            2
+          ],
+          "actual": 2,
+          "agreement": "Match"
+        }
+      ],
+      "risk_comparison": {
+        "expected_primary": [],
+        "actual_primary": [],
+        "agreement": "Match"
+      },
+      "routing": {
+        "expected": "Routine",
+        "actual": "Routine",
+        "agreement": "Match"
+      },
+      "subcategories": [
+        {
+          "subcategory_id": "SUB-001",
+          "expected": "Not Yet Adjudicated",
+          "actual": "Partially Met",
+          "agreement": "Unresolved"
+        },
+        {
+          "subcategory_id": "SUB-002",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-003",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-004",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-009",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-010",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-011",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-012",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-005",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-006",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-007",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-008",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-013",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-014",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-015",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-016",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-017",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-018",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-019",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-020",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-021",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-022",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-023",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-024",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        }
+      ]
+    },
+    {
+      "case_id": "SP-05",
+      "dimensions": [
+        {
+          "dimension": "DIM-001",
+          "expected": [
+            0
+          ],
+          "actual": 0,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-002",
+          "expected": [
+            "N/A"
+          ],
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-003",
+          "expected": [
+            2
+          ],
+          "actual": 2,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-004",
+          "expected": [
+            "N/A"
+          ],
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-005",
+          "expected": [
+            0
+          ],
+          "actual": 0,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-006",
+          "expected": [
+            2
+          ],
+          "actual": 2,
+          "agreement": "Match"
+        }
+      ],
+      "risk_comparison": {
+        "expected_primary": [
+          "R02"
+        ],
+        "actual_primary": [
+          "R02"
+        ],
+        "agreement": "Match"
+      },
+      "routing": {
+        "expected": "Mandatory",
+        "actual": "Mandatory",
+        "agreement": "Match"
+      },
+      "subcategories": [
+        {
+          "subcategory_id": "SUB-001",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-002",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-003",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-004",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-009",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-010",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-011",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-012",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-005",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-006",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-007",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-008",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-013",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-014",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-015",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-016",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-017",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-018",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-019",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-020",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-021",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-022",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-023",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-024",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        }
+      ]
+    },
+    {
+      "case_id": "SP-06",
+      "dimensions": [
+        {
+          "dimension": "DIM-001",
+          "expected": [
+            "N/A"
+          ],
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-002",
+          "expected": [
+            "N/A"
+          ],
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-003",
+          "expected": [
+            0
+          ],
+          "actual": 0,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-004",
+          "expected": [
+            0,
+            1
+          ],
+          "actual": 1,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-005",
+          "expected": [
+            1
+          ],
+          "actual": 1,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-006",
+          "expected": [
+            0
+          ],
+          "actual": 0,
+          "agreement": "Match"
+        }
+      ],
+      "risk_comparison": {
+        "expected_primary": [
+          "R04"
+        ],
+        "actual_primary": [
+          "R04"
+        ],
+        "agreement": "Match"
+      },
+      "routing": {
+        "expected": "Mandatory",
+        "actual": "Mandatory",
+        "agreement": "Match"
+      },
+      "subcategories": [
+        {
+          "subcategory_id": "SUB-001",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-002",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-003",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-004",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-009",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-010",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-011",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-012",
+          "expected": "Partially Met",
+          "actual": "Partially Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-005",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-006",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-007",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-008",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-013",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-014",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-015",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-016",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-017",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-018",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-019",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-020",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-021",
+          "expected": "Pending Review",
+          "actual": "Pending Review",
+          "agreement": "Unresolved"
+        },
+        {
+          "subcategory_id": "SUB-022",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-023",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-024",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        }
+      ]
+    },
+    {
+      "case_id": "SP-07",
+      "dimensions": [
+        {
+          "dimension": "DIM-001",
+          "expected": [
+            "N/A"
+          ],
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-002",
+          "expected": [
+            "Pending Review"
+          ],
+          "actual": "Pending Review",
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-003",
+          "expected": [
+            2
+          ],
+          "actual": 2,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-004",
+          "expected": [
+            0,
+            "Pending Review"
+          ],
+          "actual": "Pending Review",
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-005",
+          "expected": [
+            1
+          ],
+          "actual": 1,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-006",
+          "expected": [
+            0,
+            "Pending Review"
+          ],
+          "actual": "Pending Review",
+          "agreement": "Match"
+        }
+      ],
+      "risk_comparison": {
+        "expected_primary": [
+          "R03"
+        ],
+        "actual_primary": [
+          "R03"
+        ],
+        "agreement": "Match"
+      },
+      "routing": {
+        "expected": "Mandatory",
+        "actual": "Mandatory",
+        "agreement": "Match"
+      },
+      "subcategories": [
+        {
+          "subcategory_id": "SUB-001",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-002",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-003",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-004",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-009",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-010",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-011",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-012",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-005",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-006",
+          "expected": "Pending Review",
+          "actual": "Pending Review",
+          "agreement": "Unresolved"
+        },
+        {
+          "subcategory_id": "SUB-007",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-008",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-013",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-014",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-015",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-016",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-017",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-018",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-019",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-020",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-021",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-022",
+          "expected": "Partially Met",
+          "actual": "Partially Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-023",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-024",
+          "expected": "Not Met",
+          "actual": "Not Met",
+          "agreement": "Match"
+        }
+      ]
+    },
+    {
+      "case_id": "SP-08",
+      "dimensions": [
+        {
+          "dimension": "DIM-001",
+          "expected": [
+            2
+          ],
+          "actual": 2,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-002",
+          "expected": [
+            "N/A"
+          ],
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-003",
+          "expected": [
+            2
+          ],
+          "actual": 2,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-004",
+          "expected": [
+            "N/A"
+          ],
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-005",
+          "expected": [
+            2
+          ],
+          "actual": 2,
+          "agreement": "Match"
+        },
+        {
+          "dimension": "DIM-006",
+          "expected": [
+            2
+          ],
+          "actual": 2,
+          "agreement": "Match"
+        }
+      ],
+      "risk_comparison": {
+        "expected_primary": [],
+        "actual_primary": [],
+        "agreement": "Match"
+      },
+      "routing": {
+        "expected": "Routine",
+        "actual": "Routine",
+        "agreement": "Match"
+      },
+      "subcategories": [
+        {
+          "subcategory_id": "SUB-001",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-002",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-003",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-004",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-009",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-010",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-011",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-012",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-005",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-006",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-007",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-008",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-013",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-014",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-015",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-016",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-017",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-018",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-019",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-020",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-021",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-022",
+          "expected": "Met",
+          "actual": "Met",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-023",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        },
+        {
+          "subcategory_id": "SUB-024",
+          "expected": "N/A",
+          "actual": "N/A",
+          "agreement": "Match"
+        }
+      ]
+    }
+  ]
+}

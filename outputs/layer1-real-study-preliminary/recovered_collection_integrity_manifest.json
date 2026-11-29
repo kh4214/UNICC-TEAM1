@@ -1,0 +1,9 @@
+{
+  "record_count": 72,
+  "deepseek_count": 36,
+  "llama_count": 36,
+  "task_ids_sha256": "8efd9810e80f594c49b324cb8e083786e2b174813180bf8f63f2b817312145d3",
+  "bundle_sha256": "bbdef979bc314280c376c918780480473f8a642333f9dbf31cef9526970ea0c3",
+  "source_workbook_sha256": "9c4527d1975cd1d85765a0fbe483684cb57be0b0cba72616e23865d2a8ee1c82",
+  "validation": "task ID, platform, country, scenario, prompt hash, nonblank response"
+}

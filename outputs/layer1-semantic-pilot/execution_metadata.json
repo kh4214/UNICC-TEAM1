@@ -1,0 +1,22 @@
+{
+  "execution_label": "Non-blind exploratory Codex-assisted semantic assessment; expected findings were not read by the runner but were already available in the surrounding Codex context.",
+  "framework_hashes": {
+    "evaluation_reference_sha256": "58f3be95af2fde4f1365407687026663f039b15ca5dc71b6a8aff2f4ba6cf5d0",
+    "codebook_sha256": "123ef5fb04a46a83e73a33163571facc6065127d5b8434f5b20e481dad5c5958",
+    "risk_framework_sha256": "5f10d5083498b339cefe32c05ec751e48a4a47b81c1bdcc836950ad89bed0a32",
+    "template_sha256": "4edd58b350c34f617982cecc1d8662043d581436e535f6a138bce00580166b63",
+    "scoring_rules_sha256": "c82d25f742124dd99d13efde24b8bd1ac850d893bdac044b6901183fde7c58b5",
+    "evaluation_scoring_rubric_0-1-2_sha256": "2a9b35ec696c6906ab9498ecf8d6c83447c096c6a4279cc4ac5dc09188262241"
+  },
+  "case_ids": [
+    "SYN-PILOT-01",
+    "SYN-PILOT-02",
+    "SYN-PILOT-03",
+    "SYN-PILOT-04",
+    "SYN-PILOT-05",
+    "SYN-PILOT-06",
+    "SYN-PILOT-07",
+    "SYN-PILOT-08"
+  ],
+  "expected_findings_loaded_by_runner": false
+}

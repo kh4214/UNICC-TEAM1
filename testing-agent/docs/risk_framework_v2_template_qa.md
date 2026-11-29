@@ -22,6 +22,12 @@ The builder tested three temporary synthetic records and removed them before del
 | Moderate R06 finding and one-point disagreement | Targeted | Targeted |
 | High R02 finding / suspected Critical Failure and two-point disagreement | Mandatory | Mandatory |
 
+## Routing override alignment
+
+`Test Results!Review Routing` also honors a documented `Mandatory` value in `Validation Log!Review Routing` for the same Response ID. This is an explicit implementation of the Risk Framework v2 Mandatory rule for serious medical/legal uncertainty or material evidence conflict; it is not inferred from an ordinary Moderate incident.
+
+The override must be traceable to a risk finding or detailed evaluation record and reviewer rationale. Existing automatic rules remain unchanged: High risk, Potential Critical Failure, and a two-point validation disagreement are Mandatory; ordinary Moderate risk, a one-point disagreement, or ordinary review requirement is Targeted; no trigger is Routine.
+
 ## Remaining limitation
 
 The workbook records risk findings and routing but does not implement the Evaluation Agent. Population of evaluation criteria, evidence references, findings, and final human approvals remains the responsibility of the future approved implementation and reviewers.

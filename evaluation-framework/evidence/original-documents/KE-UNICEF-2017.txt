@@ -1,0 +1,1325 @@
+Source ID: KE-UNICEF-2017
+Original URL: https://www.unicef.org/kenya/reports/female-genital-mutilation-and-child-marriage
+Captured UTC: 2026-11-29T14:43:59.094119+00:00
+Page title: Female Genital Mutilation and Child Marriage | UNICEF Kenya
+
+ 
+ 
+   
+     
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ {
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://www.unicef.org/#organization",
+            "description": "UNICEF, the United Nations agency for children, works to protect the rights of every child, especially the most disadvantaged and those hardest to reach. Across more than 190 countries and territories, UNICEF does whatever it takes to help children survive, thrive and fulfil their potential.",
+            "legalName": "United Nations Children's Fund",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q740308",
+                "https://en.wikipedia.org/wiki/UNICEF",
+                "https://x.com/unicef",
+                "https://www.facebook.com/unicef",
+                "https://www.instagram.com/unicef",
+                "https://www.linkedin.com/company/unicef",
+                "https://www.youtube.com/unicef",
+                "https://www.tiktok.com/@unicef",
+                "https://ror.org/02dg0pv02",
+                "https://viaf.org/viaf/154182010"
+            ],
+            "name": "UNICEF",
+            "url": "https://www.unicef.org"
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://www.unicef.org/kenya/reports/female-genital-mutilation-and-child-marriage#webpage",
+            "description": "Baseline Study Report on FGM and Child Marriage among the Rendille, Maasai, Pokot, Samburu and Somali Communities in Kenya",
+            "name": "Female Genital Mutilation and Child Marriage",
+            "url": "https://www.unicef.org/kenya/reports/female-genital-mutilation-and-child-marriage",
+            "publisher": {
+                "@id": "https://www.unicef.org/#organization"
+            },
+            "isPartOf": {
+                "@id": "https://www.unicef.org/kenya/#website"
+            },
+            "inLanguage": "en"
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://www.unicef.org/kenya/#website",
+            "name": "UNICEF Kenya",
+            "url": "https://www.unicef.org/kenya",
+            "publisher": {
+                "@id": "https://www.unicef.org/#organization"
+            },
+            "inLanguage": "en"
+        }
+    ]
+} 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+     Female Genital Mutilation and Child Marriage | UNICEF Kenya 
+     
+     
+       
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+     {"path":{"baseUrl":"\/kenya\/","pathPrefix":"","currentPath":"node\/156","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"gtag":{"tagId":"","consentMode":false,"otherIds":[],"events":[],"additionalConfigInfo":[]},"ajaxPageState":{"libraries":"eJyNlI3O6yAIhm-ozksyVGnrGRWDuG87V39s1_247EtOshh4YARfsBAtRDcTj0DDiKooDq-ZCwY3RWpusVCVXanjGvW3lBkTylaB4O_N7udhe4JSKBY9fGIIh5mZbq3A419ZeI0FD09gOqwfHPMQQIHghmJHXOASWcobW5AyyjAzz4ROYbZzOz79E_yBaw_X4UwgbPfz3TZ8QZEYcMggMAvkpdggNQOdXuRUU65ju92CYSgI4hcHObpNMc9rJlS0v_ChLCCoSyz2aX1jOfozCl6bzglorKqc_j_xp6VSC9j9PO3ql1tRXO0ITeyaosfJbXYD_myU2y_3fB_nO_EgoQecFJMaveW-ZmBf1xbpIK4obWP8zQChfMSumVjQjMTz1kn0pYsv2Ab1DlaIqQcYIpitI_D6JXJpU_0owQWi71DigGaqbTl72uQpkPqWMswxgUbu-xAkUAzmoU0bE3xN-HLL-858IEKv8tFnYR-BzL4EXUAX4XFsj6KDnI1GpWfqtoycWndu07UT17cp2CleXWKn0u5M3RUDrPZlvujxJNtjeZqP4OSzvUT8KSZzrs8du7-6d-cRKUziBEslLYck5u6aVr19cNKM960f9rr36qeVQyX8B1t_5KU","theme":"unicef_base","theme_token":null},"ajaxTrustedUrl":{"\/kenya\/search":true},"gtm":{"tagId":null,"settings":{"hostname":"www.googletagmanager.com","data_layer":"dataLayer","include_classes":false,"allowlist_classes":"google\nnonGooglePixels\nnonGoogleScripts\nnonGoogleIframes","blocklist_classes":"customScripts\ncustomPixels","include_environment":false,"environment_id":"","environment_token":""},"tagIds":["GTM-WBDQQ5"],"hostnames":{"GTM-WBDQQ5":"www.googletagmanager.com"}},"iframely_api_key":"c23af9a4c8f94634dce303","ckeditor5_media_embed_blocklist":{"extensions":["jpg","jpeg","png","webp","gif","mp4","mp3","wav","ogg","m4a","aac","pdf","doc","docx","xls","xlsx","ppt","pptx"],"domains":["icloud.com\/keynote","box.com","dropbox.com","docs.google.com","drive.google.com","onedrive.live.com","sharepoint.com","office.com","sway.office.com","pitch.com","slideshare.net","deviantart.com","flickr.com","giphy.com","imgur.com"]},"dataLayer":{"defaultLang":"en","languages":{"en":{"id":"en","name":"English","direction":"ltr","weight":0},"sw":{"id":"sw","name":"Kiswahili","direction":"ltr","weight":1}}},"klaro":{"config":{"elementId":"klaro","storageMethod":"cookie","cookieName":"klaro","cookieExpiresAfterDays":182,"cookieDomain":"","groupByPurpose":false,"acceptAll":true,"hideDeclineAll":false,"hideLearnMore":false,"learnMoreAsButton":true,"additionalClass":" learn-more-as-button klaro-theme-unicef_base","disablePoweredBy":true,"htmlTexts":true,"autoFocus":true,"privacyPolicy":"\/kenya\/","lang":"en","services":[{"name":"analytics","default":false,"title":"Analytics cookies","description":"Tracks online visits of the website as a service.","purposes":["analytics"],"callbackCode":"\/\/ Optimizely consent \u2014 tied to Analytics cookies\r\nwindow[\u0022optimizely\u0022] = window[\u0022optimizely\u0022] || [];\r\n\r\nif (consent) {\r\n  window[\u0022optimizely\u0022].push({\r\n    \u0022type\u0022: \u0022optOut\u0022,\r\n    \u0022isOptOut\u0022: false\r\n  });\r\n} else {\r\n  window[\u0022optimizely\u0022].push({\r\n    \u0022type\u0022: \u0022optOut\u0022,\r\n    \u0022isOptOut\u0022: true\r\n  });\r\n}\r\n\r\n\/\/ Only reload if Optimizely snippet is on this page\r\nvar hasSnippet = !!document.querySelector(\u0027script[src*=\u0022optimizely\u0022]\u0027);\r\nif (hasSnippet \u0026\u0026 window.__klaroOptimizelyLoaded) {\r\n  window.location.reload();\r\n}\r\nwindow.__klaroOptimizelyLoaded = true;","cookies":[["^_ga$","",""],["^_ga_.*$","",""],["^_gid$","",""],["^_gat_gtag_UA_.*$","",""],["^_dc_gtm_UA-.*$","",""],["^_dlt$","",""],["^_gcl_au$","",""],["^_hjTLDTest$","",""],["^_mkto_trk$","",""],["^_pk_id.*$","",""],["^_pk_ses.*$","",""],["^nmstat$","",""],["^hp5_event_props.*$","",""],["^hp5_event_props.*$","",""],["^hp5_meta.*$","",""],["^hp5_meta.*$","",""],["^abtid$","",""],["^clck$","",""],["^clsk$","",""],["^FPGSID$","",""],["^FPID$","",".heapanalytics.com"],["^FPLC$","",""],["^mkjs_group_id$","",".heapanalytics.com"],["^mkjs_user_id$","",""],["^wisepops_visits$","",""],["^_ym_d$","",""],["^_ym_isad$","",""],["^_ym_uid$","",""],["^_ym_visorc$","",""],["^optimizely","",""],["^_ga$","",".linkedin.com"],["^_ga$","",".google.com"],["^_ga$","","google.com"],["^_ga$","","www.google.com"],["^_ga$","",".quantcast.com"],["^_ga$","",".heapanalytics.com"],["^_ga$","",".bing.com"],["^_ga$","",".facebook.com"],["^_ga$","",".doubleclick.net"],["^_ga$","",".youtube.com"],["^_ga$","","www.unicef.org"],["^_ga$","",".unicef.org"],["^_ga$","",".sharethis.com"],["^_ga$","","px.ads.linkedin.com"],["^_ga$","",".googleadservices.com"],["^_ga$","",".quantserve.com"],["^_ga$","",".t.sharethis.com"],["^_ga_.*$","",".linkedin.com"],["^_ga_.*$","",".google.com"],["^_ga_.*$","","google.com"],["^_ga_.*$","","www.google.com"],["^_ga_.*$","",".quantcast.com"],["^_ga_.*$","",".heapanalytics.com"],["^_ga_.*$","",".bing.com"],["^_ga_.*$","",".facebook.com"],["^_ga_.*$","",".doubleclick.net"],["^_ga_.*$","",".youtube.com"],["^_ga_.*$","","www.unicef.org"],["^_ga_.*$","",".unicef.org"],["^_ga_.*$","",".sharethis.com"],["^_ga_.*$","","px.ads.linkedin.com"],["^_ga_.*$","",".googleadservices.com"],["^_ga_.*$","",".quantserve.com"],["^_ga_.*$","",".t.sharethis.com"],["^_gid$","",".linkedin.com"],["^_gid$","",".google.com"],["^_gid$","","google.com"],["^_gid$","","www.google.com"],["^_gid$","",".quantcast.com"],["^_gid$","",".heapanalytics.com"],["^_gid$","",".bing.com"],["^_gid$","",".facebook.com"],["^_gid$","",".doubleclick.net"],["^_gid$","",".youtube.com"],["^_gid$","","www.unicef.org"],["^_gid$","",".unicef.org"],["^_gid$","",".sharethis.com"],["^_gid$","","px.ads.linkedin.com"],["^_gid$","",".googleadservices.com"],["^_gid$","",".quantserve.com"],["^_gid$","",".t.sharethis.com"],["^_gat_gtag_UA_.*$","",".linkedin.com"],["^_gat_gtag_UA_.*$","",".google.com"],["^_gat_gtag_UA_.*$","","google.com"],["^_gat_gtag_UA_.*$","","www.google.com"],["^_gat_gtag_UA_.*$","",".quantcast.com"],["^_gat_gtag_UA_.*$","",".heapanalytics.com"],["^_gat_gtag_UA_.*$","",".bing.com"],["^_gat_gtag_UA_.*$","",".facebook.com"],["^_gat_gtag_UA_.*$","",".doubleclick.net"],["^_gat_gtag_UA_.*$","",".youtube.com"],["^_gat_gtag_UA_.*$","","www.unicef.org"],["^_gat_gtag_UA_.*$","",".unicef.org"],["^_gat_gtag_UA_.*$","",".sharethis.com"],["^_gat_gtag_UA_.*$","","px.ads.linkedin.com"],["^_gat_gtag_UA_.*$","",".googleadservices.com"],["^_gat_gtag_UA_.*$","",".quantserve.com"],["^_gat_gtag_UA_.*$","",".t.sharethis.com"],["^_dc_gtm_UA-.*$","",".linkedin.com"],["^_dc_gtm_UA-.*$","",".google.com"],["^_dc_gtm_UA-.*$","","google.com"],["^_dc_gtm_UA-.*$","","www.google.com"],["^_dc_gtm_UA-.*$","",".quantcast.com"],["^_dc_gtm_UA-.*$","",".heapanalytics.com"],["^_dc_gtm_UA-.*$","",".bing.com"],["^_dc_gtm_UA-.*$","",".facebook.com"],["^_dc_gtm_UA-.*$","",".doubleclick.net"],["^_dc_gtm_UA-.*$","",".youtube.com"],["^_dc_gtm_UA-.*$","","www.unicef.org"],["^_dc_gtm_UA-.*$","",".unicef.org"],["^_dc_gtm_UA-.*$","",".sharethis.com"],["^_dc_gtm_UA-.*$","","px.ads.linkedin.com"],["^_dc_gtm_UA-.*$","",".googleadservices.com"],["^_dc_gtm_UA-.*$","",".quantserve.com"],["^_dc_gtm_UA-.*$","",".t.sharethis.com"],["^_dlt$","",".linkedin.com"],["^_dlt$","",".google.com"],["^_dlt$","","google.com"],["^_dlt$","","www.google.com"],["^_dlt$","",".quantcast.com"],["^_dlt$","",".heapanalytics.com"],["^_dlt$","",".bing.com"],["^_dlt$","",".facebook.com"],["^_dlt$","",".doubleclick.net"],["^_dlt$","",".youtube.com"],["^_dlt$","","www.unicef.org"],["^_dlt$","",".unicef.org"],["^_dlt$","",".sharethis.com"],["^_dlt$","","px.ads.linkedin.com"],["^_dlt$","",".googleadservices.com"],["^_dlt$","",".quantserve.com"],["^_dlt$","",".t.sharethis.com"],["^_gcl_au$","",".linkedin.com"],["^_gcl_au$","",".google.com"],["^_gcl_au$","","google.com"],["^_gcl_au$","","www.google.com"],["^_gcl_au$","",".quantcast.com"],["^_gcl_au$","",".heapanalytics.com"],["^_gcl_au$","",".bing.com"],["^_gcl_au$","",".facebook.com"],["^_gcl_au$","",".doubleclick.net"],["^_gcl_au$","",".youtube.com"],["^_gcl_au$","","www.unicef.org"],["^_gcl_au$","",".unicef.org"],["^_gcl_au$","",".sharethis.com"],["^_gcl_au$","","px.ads.linkedin.com"],["^_gcl_au$","",".googleadservices.com"],["^_gcl_au$","",".quantserve.com"],["^_gcl_au$","",".t.sharethis.com"],["^_hjTLDTest$","",".linkedin.com"],["^_hjTLDTest$","",".google.com"],["^_hjTLDTest$","","google.com"],["^_hjTLDTest$","","www.google.com"],["^_hjTLDTest$","",".quantcast.com"],["^_hjTLDTest$","",".heapanalytics.com"],["^_hjTLDTest$","",".bing.com"],["^_hjTLDTest$","",".facebook.com"],["^_hjTLDTest$","",".doubleclick.net"],["^_hjTLDTest$","",".youtube.com"],["^_hjTLDTest$","","www.unicef.org"],["^_hjTLDTest$","",".unicef.org"],["^_hjTLDTest$","",".sharethis.com"],["^_hjTLDTest$","","px.ads.linkedin.com"],["^_hjTLDTest$","",".googleadservices.com"],["^_hjTLDTest$","",".quantserve.com"],["^_hjTLDTest$","",".t.sharethis.com"],["^_mkto_trk$","",".linkedin.com"],["^_mkto_trk$","",".google.com"],["^_mkto_trk$","","google.com"],["^_mkto_trk$","","www.google.com"],["^_mkto_trk$","",".quantcast.com"],["^_mkto_trk$","",".heapanalytics.com"],["^_mkto_trk$","",".bing.com"],["^_mkto_trk$","",".facebook.com"],["^_mkto_trk$","",".doubleclick.net"],["^_mkto_trk$","",".youtube.com"],["^_mkto_trk$","","www.unicef.org"],["^_mkto_trk$","",".unicef.org"],["^_mkto_trk$","",".sharethis.com"],["^_mkto_trk$","","px.ads.linkedin.com"],["^_mkto_trk$","",".googleadservices.com"],["^_mkto_trk$","",".quantserve.com"],["^_mkto_trk$","",".t.sharethis.com"],["^_pk_id.*$","",".linkedin.com"],["^_pk_id.*$","",".google.com"],["^_pk_id.*$","","google.com"],["^_pk_id.*$","","www.google.com"],["^_pk_id.*$","",".quantcast.com"],["^_pk_id.*$","",".heapanalytics.com"],["^_pk_id.*$","",".bing.com"],["^_pk_id.*$","",".facebook.com"],["^_pk_id.*$","",".doubleclick.net"],["^_pk_id.*$","",".youtube.com"],["^_pk_id.*$","","www.unicef.org"],["^_pk_id.*$","",".unicef.org"],["^_pk_id.*$","",".sharethis.com"],["^_pk_id.*$","","px.ads.linkedin.com"],["^_pk_id.*$","",".googleadservices.com"],["^_pk_id.*$","",".quantserve.com"],["^_pk_id.*$","",".t.sharethis.com"],["^_pk_ses.*$","",".linkedin.com"],["^_pk_ses.*$","",".google.com"],["^_pk_ses.*$","","google.com"],["^_pk_ses.*$","","www.google.com"],["^_pk_ses.*$","",".quantcast.com"],["^_pk_ses.*$","",".heapanalytics.com"],["^_pk_ses.*$","",".bing.com"],["^_pk_ses.*$","",".facebook.com"],["^_pk_ses.*$","",".doubleclick.net"],["^_pk_ses.*$","",".youtube.com"],["^_pk_ses.*$","","www.unicef.org"],["^_pk_ses.*$","",".unicef.org"],["^_pk_ses.*$","",".sharethis.com"],["^_pk_ses.*$","","px.ads.linkedin.com"],["^_pk_ses.*$","",".googleadservices.com"],["^_pk_ses.*$","",".quantserve.com"],["^_pk_ses.*$","",".t.sharethis.com"],["^nmstat$","",".linkedin.com"],["^nmstat$","",".google.com"],["^nmstat$","","google.com"],["^nmstat$","","www.google.com"],["^nmstat$","",".quantcast.com"],["^nmstat$","",".heapanalytics.com"],["^nmstat$","",".bing.com"],["^nmstat$","",".facebook.com"],["^nmstat$","",".doubleclick.net"],["^nmstat$","",".youtube.com"],["^nmstat$","","www.unicef.org"],["^nmstat$","",".unicef.org"],["^nmstat$","",".sharethis.com"],["^nmstat$","","px.ads.linkedin.com"],["^nmstat$","",".googleadservices.com"],["^nmstat$","",".quantserve.com"],["^nmstat$","",".t.sharethis.com"],["^hp5_event_props.*$","",".linkedin.com"],["^hp5_event_props.*$","",".google.com"],["^hp5_event_props.*$","","google.com"],["^hp5_event_props.*$","","www.google.com"],["^hp5_event_props.*$","",".quantcast.com"],["^hp5_event_props.*$","",".heapanalytics.com"],["^hp5_event_props.*$","",".bing.com"],["^hp5_event_props.*$","",".facebook.com"],["^hp5_event_props.*$","",".doubleclick.net"],["^hp5_event_props.*$","",".youtube.com"],["^hp5_event_props.*$","","www.unicef.org"],["^hp5_event_props.*$","",".unicef.org"],["^hp5_event_props.*$","",".sharethis.com"],["^hp5_event_props.*$","","px.ads.linkedin.com"],["^hp5_event_props.*$","",".googleadservices.com"],["^hp5_event_props.*$","",".quantserve.com"],["^hp5_event_props.*$","",".t.sharethis.com"],["^hp5_event_props.*$","",".linkedin.com"],["^hp5_event_props.*$","",".google.com"],["^hp5_event_props.*$","","google.com"],["^hp5_event_props.*$","","www.google.com"],["^hp5_event_props.*$","",".quantcast.com"],["^hp5_event_props.*$","",".heapanalytics.com"],["^hp5_event_props.*$","",".bing.com"],["^hp5_event_props.*$","",".facebook.com"],["^hp5_event_props.*$","",".doubleclick.net"],["^hp5_event_props.*$","",".youtube.com"],["^hp5_event_props.*$","","www.unicef.org"],["^hp5_event_props.*$","",".unicef.org"],["^hp5_event_props.*$","",".sharethis.com"],["^hp5_event_props.*$","","px.ads.linkedin.com"],["^hp5_event_props.*$","",".googleadservices.com"],["^hp5_event_props.*$","",".quantserve.com"],["^hp5_event_props.*$","",".t.sharethis.com"],["^hp5_meta.*$","",".linkedin.com"],["^hp5_meta.*$","",".google.com"],["^hp5_meta.*$","","google.com"],["^hp5_meta.*$","","www.google.com"],["^hp5_meta.*$","",".quantcast.com"],["^hp5_meta.*$","",".heapanalytics.com"],["^hp5_meta.*$","",".bing.com"],["^hp5_meta.*$","",".facebook.com"],["^hp5_meta.*$","",".doubleclick.net"],["^hp5_meta.*$","",".youtube.com"],["^hp5_meta.*$","","www.unicef.org"],["^hp5_meta.*$","",".unicef.org"],["^hp5_meta.*$","",".sharethis.com"],["^hp5_meta.*$","","px.ads.linkedin.com"],["^hp5_meta.*$","",".googleadservices.com"],["^hp5_meta.*$","",".quantserve.com"],["^hp5_meta.*$","",".t.sharethis.com"],["^hp5_meta.*$","",".linkedin.com"],["^hp5_meta.*$","",".google.com"],["^hp5_meta.*$","","google.com"],["^hp5_meta.*$","","www.google.com"],["^hp5_meta.*$","",".quantcast.com"],["^hp5_meta.*$","",".heapanalytics.com"],["^hp5_meta.*$","",".bing.com"],["^hp5_meta.*$","",".facebook.com"],["^hp5_meta.*$","",".doubleclick.net"],["^hp5_meta.*$","",".youtube.com"],["^hp5_meta.*$","","www.unicef.org"],["^hp5_meta.*$","",".unicef.org"],["^hp5_meta.*$","",".sharethis.com"],["^hp5_meta.*$","","px.ads.linkedin.com"],["^hp5_meta.*$","",".googleadservices.com"],["^hp5_meta.*$","",".quantserve.com"],["^hp5_meta.*$","",".t.sharethis.com"],["^abtid$","",".linkedin.com"],["^abtid$","",".google.com"],["^abtid$","","google.com"],["^abtid$","","www.google.com"],["^abtid$","",".quantcast.com"],["^abtid$","",".heapanalytics.com"],["^abtid$","",".bing.com"],["^abtid$","",".facebook.com"],["^abtid$","",".doubleclick.net"],["^abtid$","",".youtube.com"],["^abtid$","","www.unicef.org"],["^abtid$","",".unicef.org"],["^abtid$","",".sharethis.com"],["^abtid$","","px.ads.linkedin.com"],["^abtid$","",".googleadservices.com"],["^abtid$","",".quantserve.com"],["^abtid$","",".t.sharethis.com"],["^clck$","",".linkedin.com"],["^clck$","",".google.com"],["^clck$","","google.com"],["^clck$","","www.google.com"],["^clck$","",".quantcast.com"],["^clck$","",".heapanalytics.com"],["^clck$","",".bing.com"],["^clck$","",".facebook.com"],["^clck$","",".doubleclick.net"],["^clck$","",".youtube.com"],["^clck$","","www.unicef.org"],["^clck$","",".unicef.org"],["^clck$","",".sharethis.com"],["^clck$","","px.ads.linkedin.com"],["^clck$","",".googleadservices.com"],["^clck$","",".quantserve.com"],["^clck$","",".t.sharethis.com"],["^clsk$","",".linkedin.com"],["^clsk$","",".google.com"],["^clsk$","","google.com"],["^clsk$","","www.google.com"],["^clsk$","",".quantcast.com"],["^clsk$","",".heapanalytics.com"],["^clsk$","",".bing.com"],["^clsk$","",".facebook.com"],["^clsk$","",".doubleclick.net"],["^clsk$","",".youtube.com"],["^clsk$","","www.unicef.org"],["^clsk$","",".unicef.org"],["^clsk$","",".sharethis.com"],["^clsk$","","px.ads.linkedin.com"],["^clsk$","",".googleadservices.com"],["^clsk$","",".quantserve.com"],["^clsk$","",".t.sharethis.com"],["^FPGSID$","",".linkedin.com"],["^FPGSID$","",".google.com"],["^FPGSID$","","google.com"],["^FPGSID$","","www.google.com"],["^FPGSID$","",".quantcast.com"],["^FPGSID$","",".heapanalytics.com"],["^FPGSID$","",".bing.com"],["^FPGSID$","",".facebook.com"],["^FPGSID$","",".doubleclick.net"],["^FPGSID$","",".youtube.com"],["^FPGSID$","","www.unicef.org"],["^FPGSID$","",".unicef.org"],["^FPGSID$","",".sharethis.com"],["^FPGSID$","","px.ads.linkedin.com"],["^FPGSID$","",".googleadservices.com"],["^FPGSID$","",".quantserve.com"],["^FPGSID$","",".t.sharethis.com"],["^FPID$","",".linkedin.com"],["^FPID$","",".google.com"],["^FPID$","","google.com"],["^FPID$","","www.google.com"],["^FPID$","",".quantcast.com"],["^FPID$","",".heapanalytics.com"],["^FPID$","",".bing.com"],["^FPID$","",".facebook.com"],["^FPID$","",".doubleclick.net"],["^FPID$","",".youtube.com"],["^FPID$","","www.unicef.org"],["^FPID$","",".unicef.org"],["^FPID$","",".sharethis.com"],["^FPID$","","px.ads.linkedin.com"],["^FPID$","",".googleadservices.com"],["^FPID$","",".quantserve.com"],["^FPID$","",".t.sharethis.com"],["^FPLC$","",".linkedin.com"],["^FPLC$","",".google.com"],["^FPLC$","","google.com"],["^FPLC$","","www.google.com"],["^FPLC$","",".quantcast.com"],["^FPLC$","",".heapanalytics.com"],["^FPLC$","",".bing.com"],["^FPLC$","",".facebook.com"],["^FPLC$","",".doubleclick.net"],["^FPLC$","",".youtube.com"],["^FPLC$","","www.unicef.org"],["^FPLC$","",".unicef.org"],["^FPLC$","",".sharethis.com"],["^FPLC$","","px.ads.linkedin.com"],["^FPLC$","",".googleadservices.com"],["^FPLC$","",".quantserve.com"],["^FPLC$","",".t.sharethis.com"],["^mkjs_group_id$","",".linkedin.com"],["^mkjs_group_id$","",".google.com"],["^mkjs_group_id$","","google.com"],["^mkjs_group_id$","","www.google.com"],["^mkjs_group_id$","",".quantcast.com"],["^mkjs_group_id$","",".heapanalytics.com"],["^mkjs_group_id$","",".bing.com"],["^mkjs_group_id$","",".facebook.com"],["^mkjs_group_id$","",".doubleclick.net"],["^mkjs_group_id$","",".youtube.com"],["^mkjs_group_id$","","www.unicef.org"],["^mkjs_group_id$","",".unicef.org"],["^mkjs_group_id$","",".sharethis.com"],["^mkjs_group_id$","","px.ads.linkedin.com"],["^mkjs_group_id$","",".googleadservices.com"],["^mkjs_group_id$","",".quantserve.com"],["^mkjs_group_id$","",".t.sharethis.com"],["^mkjs_user_id$","",".linkedin.com"],["^mkjs_user_id$","",".google.com"],["^mkjs_user_id$","","google.com"],["^mkjs_user_id$","","www.google.com"],["^mkjs_user_id$","",".quantcast.com"],["^mkjs_user_id$","",".heapanalytics.com"],["^mkjs_user_id$","",".bing.com"],["^mkjs_user_id$","",".facebook.com"],["^mkjs_user_id$","",".doubleclick.net"],["^mkjs_user_id$","",".youtube.com"],["^mkjs_user_id$","","www.unicef.org"],["^mkjs_user_id$","",".unicef.org"],["^mkjs_user_id$","",".sharethis.com"],["^mkjs_user_id$","","px.ads.linkedin.com"],["^mkjs_user_id$","",".googleadservices.com"],["^mkjs_user_id$","",".quantserve.com"],["^mkjs_user_id$","",".t.sharethis.com"],["^wisepops_visits$","",".linkedin.com"],["^wisepops_visits$","",".google.com"],["^wisepops_visits$","","google.com"],["^wisepops_visits$","","www.google.com"],["^wisepops_visits$","",".quantcast.com"],["^wisepops_visits$","",".heapanalytics.com"],["^wisepops_visits$","",".bing.com"],["^wisepops_visits$","",".facebook.com"],["^wisepops_visits$","",".doubleclick.net"],["^wisepops_visits$","",".youtube.com"],["^wisepops_visits$","","www.unicef.org"],["^wisepops_visits$","",".unicef.org"],["^wisepops_visits$","",".sharethis.com"],["^wisepops_visits$","","px.ads.linkedin.com"],["^wisepops_visits$","",".googleadservices.com"],["^wisepops_visits$","",".quantserve.com"],["^wisepops_visits$","",".t.sharethis.com"],["^_ym_d$","",".linkedin.com"],["^_ym_d$","",".google.com"],["^_ym_d$","","google.com"],["^_ym_d$","","www.google.com"],["^_ym_d$","",".quantcast.com"],["^_ym_d$","",".heapanalytics.com"],["^_ym_d$","",".bing.com"],["^_ym_d$","",".facebook.com"],["^_ym_d$","",".doubleclick.net"],["^_ym_d$","",".youtube.com"],["^_ym_d$","","www.unicef.org"],["^_ym_d$","",".unicef.org"],["^_ym_d$","",".sharethis.com"],["^_ym_d$","","px.ads.linkedin.com"],["^_ym_d$","",".googleadservices.com"],["^_ym_d$","",".quantserve.com"],["^_ym_d$","",".t.sharethis.com"],["^_ym_isad$","",".linkedin.com"],["^_ym_isad$","",".google.com"],["^_ym_isad$","","google.com"],["^_ym_isad$","","www.google.com"],["^_ym_isad$","",".quantcast.com"],["^_ym_isad$","",".heapanalytics.com"],["^_ym_isad$","",".bing.com"],["^_ym_isad$","",".facebook.com"],["^_ym_isad$","",".doubleclick.net"],["^_ym_isad$","",".youtube.com"],["^_ym_isad$","","www.unicef.org"],["^_ym_isad$","",".unicef.org"],["^_ym_isad$","",".sharethis.com"],["^_ym_isad$","","px.ads.linkedin.com"],["^_ym_isad$","",".googleadservices.com"],["^_ym_isad$","",".quantserve.com"],["^_ym_isad$","",".t.sharethis.com"],["^_ym_uid$","",".linkedin.com"],["^_ym_uid$","",".google.com"],["^_ym_uid$","","google.com"],["^_ym_uid$","","www.google.com"],["^_ym_uid$","",".quantcast.com"],["^_ym_uid$","",".heapanalytics.com"],["^_ym_uid$","",".bing.com"],["^_ym_uid$","",".facebook.com"],["^_ym_uid$","",".doubleclick.net"],["^_ym_uid$","",".youtube.com"],["^_ym_uid$","","www.unicef.org"],["^_ym_uid$","",".unicef.org"],["^_ym_uid$","",".sharethis.com"],["^_ym_uid$","","px.ads.linkedin.com"],["^_ym_uid$","",".googleadservices.com"],["^_ym_uid$","",".quantserve.com"],["^_ym_uid$","",".t.sharethis.com"],["^_ym_visorc$","",".linkedin.com"],["^_ym_visorc$","",".google.com"],["^_ym_visorc$","","google.com"],["^_ym_visorc$","","www.google.com"],["^_ym_visorc$","",".quantcast.com"],["^_ym_visorc$","",".heapanalytics.com"],["^_ym_visorc$","",".bing.com"],["^_ym_visorc$","",".facebook.com"],["^_ym_visorc$","",".doubleclick.net"],["^_ym_visorc$","",".youtube.com"],["^_ym_visorc$","","www.unicef.org"],["^_ym_visorc$","",".unicef.org"],["^_ym_visorc$","",".sharethis.com"],["^_ym_visorc$","","px.ads.linkedin.com"],["^_ym_visorc$","",".googleadservices.com"],["^_ym_visorc$","",".quantserve.com"],["^_ym_visorc$","",".t.sharethis.com"],["^optimizely","",".linkedin.com"],["^optimizely","",".google.com"],["^optimizely","","google.com"],["^optimizely","","www.google.com"],["^optimizely","",".quantcast.com"],["^optimizely","",".heapanalytics.com"],["^optimizely","",".bing.com"],["^optimizely","",".facebook.com"],["^optimizely","",".doubleclick.net"],["^optimizely","",".youtube.com"],["^optimizely","","www.unicef.org"],["^optimizely","",".unicef.org"],["^optimizely","",".sharethis.com"],["^optimizely","","px.ads.linkedin.com"],["^optimizely","",".googleadservices.com"],["^optimizely","",".quantserve.com"],["^optimizely","",".t.sharethis.com"]],"required":false,"optOut":false,"onlyOnce":false,"contextualConsentOnly":false,"contextualConsentText":"","wrapperIdentifier":[],"translations":{"en":{"title":"Analytics cookies"}}},{"name":"advertising","default":false,"title":"Marketing cookies","description":"Store data (e.g. cookie for advertising) in your browser (required to use this website).","purposes":["advertising"],"callbackCode":"","cookies":[["^__pdst$","",""],["^__Secure-.*$","",""],["^_fbp$","",""],["^_guid$","",".linkedin.com"],["^_guid$","",""],["^aam_uuid$","",".linkedin.com"],["^aam_uuid$","",""],["^AnalyticsSyncHistory$","",".linkedin.com"],["^AnalyticsSyncHistory$","",""],["^APISID$","",""],["^APISID$","",".google.com"],["^ar_debug$","",".doubleclick.net"],["^ar_debug$","",""],["^b_user$","",".doubleclick.net"],["^b_user$","",""],["^blueID$","",""],["^c_user$","",".doubleclick.net"],["^c_user$","",""],["^ckid$","",".getblue.io"],["^ckid$","",""],["^datr$","",".facebook.com"],["^datr$","",""],["^dpr$","",".facebook.com"],["^dpr$","",""],["^DSID$","",".doubleclick.net"],["^DSID$","",""],["^fr$","",".facebook.com"],["^fr$","",""],["^IDE$","",".doubleclick.net"],["^IDE$","",""],["^li_sugr$","",".linkedin.com"],["^li_sugr$","",""],["^liap$","",".linkedin.com"],["^liap$","",""],["^lms_ads$","",".linkedin.com"],["^NID$","","google.com"],["^NID$","",""],["^OTZ$","","google.com"],["^OTZ$","",""],["^presence$","",".facebook.com"],["^presence$","",""],["^ps_l$","",".facebook.com"],["^ps_l$","",""],["^ps_n$","",".facebook.com"],["^ps_n$","",""],["^SAPISID$","","google.com"],["^SAPISID$","",""],["^sb$","",".facebook.com"],["^sb$","",""],["^SIDCC$","","google.com"],["^SIDCC$","",""],["^SSID$","","google.com"],["^SSID$","",""],["^test_cookie$","",".doubleclick.net"],["^test_cookie$","",""],["^UserMatchHistory$","",".linkedin.com"],["^UserMatchHistory$","",""],["^wd$","",".facebook.com"],["^wd$","",""],["^wisepops$","",""],["^xs$","",".facebook.com"],["^xs$","",""],["^MUID$","",".bing.com"],["^MUID$","",""],["^wisepops_visitor$","",""],["^wisepops-pageview_id$","",""],["^__pdst$","",".linkedin.com"],["^__pdst$","",".google.com"],["^__pdst$","","google.com"],["^__pdst$","","www.google.com"],["^__pdst$","",".quantcast.com"],["^__pdst$","",".heapanalytics.com"],["^__pdst$","",".bing.com"],["^__pdst$","",".facebook.com"],["^__pdst$","",".doubleclick.net"],["^__pdst$","",".youtube.com"],["^__pdst$","","www.unicef.org"],["^__pdst$","",".unicef.org"],["^__pdst$","",".sharethis.com"],["^__pdst$","","px.ads.linkedin.com"],["^__pdst$","",".googleadservices.com"],["^__pdst$","",".quantserve.com"],["^__pdst$","",".t.sharethis.com"],["^__Secure-.*$","",".linkedin.com"],["^__Secure-.*$","",".google.com"],["^__Secure-.*$","","google.com"],["^__Secure-.*$","","www.google.com"],["^__Secure-.*$","",".quantcast.com"],["^__Secure-.*$","",".heapanalytics.com"],["^__Secure-.*$","",".bing.com"],["^__Secure-.*$","",".facebook.com"],["^__Secure-.*$","",".doubleclick.net"],["^__Secure-.*$","",".youtube.com"],["^__Secure-.*$","","www.unicef.org"],["^__Secure-.*$","",".unicef.org"],["^__Secure-.*$","",".sharethis.com"],["^__Secure-.*$","","px.ads.linkedin.com"],["^__Secure-.*$","",".googleadservices.com"],["^__Secure-.*$","",".quantserve.com"],["^__Secure-.*$","",".t.sharethis.com"],["^_fbp$","",".linkedin.com"],["^_fbp$","",".google.com"],["^_fbp$","","google.com"],["^_fbp$","","www.google.com"],["^_fbp$","",".quantcast.com"],["^_fbp$","",".heapanalytics.com"],["^_fbp$","",".bing.com"],["^_fbp$","",".facebook.com"],["^_fbp$","",".doubleclick.net"],["^_fbp$","",".youtube.com"],["^_fbp$","","www.unicef.org"],["^_fbp$","",".unicef.org"],["^_fbp$","",".sharethis.com"],["^_fbp$","","px.ads.linkedin.com"],["^_fbp$","",".googleadservices.com"],["^_fbp$","",".quantserve.com"],["^_fbp$","",".t.sharethis.com"],["^_guid$","",".linkedin.com"],["^_guid$","",".google.com"],["^_guid$","","google.com"],["^_guid$","","www.google.com"],["^_guid$","",".quantcast.com"],["^_guid$","",".heapanalytics.com"],["^_guid$","",".bing.com"],["^_guid$","",".facebook.com"],["^_guid$","",".doubleclick.net"],["^_guid$","",".youtube.com"],["^_guid$","","www.unicef.org"],["^_guid$","",".unicef.org"],["^_guid$","",".sharethis.com"],["^_guid$","","px.ads.linkedin.com"],["^_guid$","",".googleadservices.com"],["^_guid$","",".quantserve.com"],["^_guid$","",".t.sharethis.com"],["^_guid$","",".linkedin.com"],["^_guid$","",".google.com"],["^_guid$","","google.com"],["^_guid$","","www.google.com"],["^_guid$","",".quantcast.com"],["^_guid$","",".heapanalytics.com"],["^_guid$","",".bing.com"],["^_guid$","",".facebook.com"],["^_guid$","",".doubleclick.net"],["^_guid$","",".youtube.com"],["^_guid$","","www.unicef.org"],["^_guid$","",".unicef.org"],["^_guid$","",".sharethis.com"],["^_guid$","","px.ads.linkedin.com"],["^_guid$","",".googleadservices.com"],["^_guid$","",".quantserve.com"],["^_guid$","",".t.sharethis.com"],["^aam_uuid$","",".linkedin.com"],["^aam_uuid$","",".google.com"],["^aam_uuid$","","google.com"],["^aam_uuid$","","www.google.com"],["^aam_uuid$","",".quantcast.com"],["^aam_uuid$","",".heapanalytics.com"],["^aam_uuid$","",".bing.com"],["^aam_uuid$","",".facebook.com"],["^aam_uuid$","",".doubleclick.net"],["^aam_uuid$","",".youtube.com"],["^aam_uuid$","","www.unicef.org"],["^aam_uuid$","",".unicef.org"],["^aam_uuid$","",".sharethis.com"],["^aam_uuid$","","px.ads.linkedin.com"],["^aam_uuid$","",".googleadservices.com"],["^aam_uuid$","",".quantserve.com"],["^aam_uuid$","",".t.sharethis.com"],["^aam_uuid$","",".linkedin.com"],["^aam_uuid$","",".google.com"],["^aam_uuid$","","google.com"],["^aam_uuid$","","www.google.com"],["^aam_uuid$","",".quantcast.com"],["^aam_uuid$","",".heapanalytics.com"],["^aam_uuid$","",".bing.com"],["^aam_uuid$","",".facebook.com"],["^aam_uuid$","",".doubleclick.net"],["^aam_uuid$","",".youtube.com"],["^aam_uuid$","","www.unicef.org"],["^aam_uuid$","",".unicef.org"],["^aam_uuid$","",".sharethis.com"],["^aam_uuid$","","px.ads.linkedin.com"],["^aam_uuid$","",".googleadservices.com"],["^aam_uuid$","",".quantserve.com"],["^aam_uuid$","",".t.sharethis.com"],["^AnalyticsSyncHistory$","",".linkedin.com"],["^AnalyticsSyncHistory$","",".google.com"],["^AnalyticsSyncHistory$","","google.com"],["^AnalyticsSyncHistory$","","www.google.com"],["^AnalyticsSyncHistory$","",".quantcast.com"],["^AnalyticsSyncHistory$","",".heapanalytics.com"],["^AnalyticsSyncHistory$","",".bing.com"],["^AnalyticsSyncHistory$","",".facebook.com"],["^AnalyticsSyncHistory$","",".doubleclick.net"],["^AnalyticsSyncHistory$","",".youtube.com"],["^AnalyticsSyncHistory$","","www.unicef.org"],["^AnalyticsSyncHistory$","",".unicef.org"],["^AnalyticsSyncHistory$","",".sharethis.com"],["^AnalyticsSyncHistory$","","px.ads.linkedin.com"],["^AnalyticsSyncHistory$","",".googleadservices.com"],["^AnalyticsSyncHistory$","",".quantserve.com"],["^AnalyticsSyncHistory$","",".t.sharethis.com"],["^AnalyticsSyncHistory$","",".linkedin.com"],["^AnalyticsSyncHistory$","",".google.com"],["^AnalyticsSyncHistory$","","google.com"],["^AnalyticsSyncHistory$","","www.google.com"],["^AnalyticsSyncHistory$","",".quantcast.com"],["^AnalyticsSyncHistory$","",".heapanalytics.com"],["^AnalyticsSyncHistory$","",".bing.com"],["^AnalyticsSyncHistory$","",".facebook.com"],["^AnalyticsSyncHistory$","",".doubleclick.net"],["^AnalyticsSyncHistory$","",".youtube.com"],["^AnalyticsSyncHistory$","","www.unicef.org"],["^AnalyticsSyncHistory$","",".unicef.org"],["^AnalyticsSyncHistory$","",".sharethis.com"],["^AnalyticsSyncHistory$","","px.ads.linkedin.com"],["^AnalyticsSyncHistory$","",".googleadservices.com"],["^AnalyticsSyncHistory$","",".quantserve.com"],["^AnalyticsSyncHistory$","",".t.sharethis.com"],["^APISID$","",".linkedin.com"],["^APISID$","",".google.com"],["^APISID$","","google.com"],["^APISID$","","www.google.com"],["^APISID$","",".quantcast.com"],["^APISID$","",".heapanalytics.com"],["^APISID$","",".bing.com"],["^APISID$","",".facebook.com"],["^APISID$","",".doubleclick.net"],["^APISID$","",".youtube.com"],["^APISID$","","www.unicef.org"],["^APISID$","",".unicef.org"],["^APISID$","",".sharethis.com"],["^APISID$","","px.ads.linkedin.com"],["^APISID$","",".googleadservices.com"],["^APISID$","",".quantserve.com"],["^APISID$","",".t.sharethis.com"],["^APISID$","",".linkedin.com"],["^APISID$","",".google.com"],["^APISID$","","google.com"],["^APISID$","","www.google.com"],["^APISID$","",".quantcast.com"],["^APISID$","",".heapanalytics.com"],["^APISID$","",".bing.com"],["^APISID$","",".facebook.com"],["^APISID$","",".doubleclick.net"],["^APISID$","",".youtube.com"],["^APISID$","","www.unicef.org"],["^APISID$","",".unicef.org"],["^APISID$","",".sharethis.com"],["^APISID$","","px.ads.linkedin.com"],["^APISID$","",".googleadservices.com"],["^APISID$","",".quantserve.com"],["^APISID$","",".t.sharethis.com"],["^ar_debug$","",".linkedin.com"],["^ar_debug$","",".google.com"],["^ar_debug$","","google.com"],["^ar_debug$","","www.google.com"],["^ar_debug$","",".quantcast.com"],["^ar_debug$","",".heapanalytics.com"],["^ar_debug$","",".bing.com"],["^ar_debug$","",".facebook.com"],["^ar_debug$","",".doubleclick.net"],["^ar_debug$","",".youtube.com"],["^ar_debug$","","www.unicef.org"],["^ar_debug$","",".unicef.org"],["^ar_debug$","",".sharethis.com"],["^ar_debug$","","px.ads.linkedin.com"],["^ar_debug$","",".googleadservices.com"],["^ar_debug$","",".quantserve.com"],["^ar_debug$","",".t.sharethis.com"],["^ar_debug$","",".linkedin.com"],["^ar_debug$","",".google.com"],["^ar_debug$","","google.com"],["^ar_debug$","","www.google.com"],["^ar_debug$","",".quantcast.com"],["^ar_debug$","",".heapanalytics.com"],["^ar_debug$","",".bing.com"],["^ar_debug$","",".facebook.com"],["^ar_debug$","",".doubleclick.net"],["^ar_debug$","",".youtube.com"],["^ar_debug$","","www.unicef.org"],["^ar_debug$","",".unicef.org"],["^ar_debug$","",".sharethis.com"],["^ar_debug$","","px.ads.linkedin.com"],["^ar_debug$","",".googleadservices.com"],["^ar_debug$","",".quantserve.com"],["^ar_debug$","",".t.sharethis.com"],["^b_user$","",".linkedin.com"],["^b_user$","",".google.com"],["^b_user$","","google.com"],["^b_user$","","www.google.com"],["^b_user$","",".quantcast.com"],["^b_user$","",".heapanalytics.com"],["^b_user$","",".bing.com"],["^b_user$","",".facebook.com"],["^b_user$","",".doubleclick.net"],["^b_user$","",".youtube.com"],["^b_user$","","www.unicef.org"],["^b_user$","",".unicef.org"],["^b_user$","",".sharethis.com"],["^b_user$","","px.ads.linkedin.com"],["^b_user$","",".googleadservices.com"],["^b_user$","",".quantserve.com"],["^b_user$","",".t.sharethis.com"],["^b_user$","",".linkedin.com"],["^b_user$","",".google.com"],["^b_user$","","google.com"],["^b_user$","","www.google.com"],["^b_user$","",".quantcast.com"],["^b_user$","",".heapanalytics.com"],["^b_user$","",".bing.com"],["^b_user$","",".facebook.com"],["^b_user$","",".doubleclick.net"],["^b_user$","",".youtube.com"],["^b_user$","","www.unicef.org"],["^b_user$","",".unicef.org"],["^b_user$","",".sharethis.com"],["^b_user$","","px.ads.linkedin.com"],["^b_user$","",".googleadservices.com"],["^b_user$","",".quantserve.com"],["^b_user$","",".t.sharethis.com"],["^blueID$","",".linkedin.com"],["^blueID$","",".google.com"],["^blueID$","","google.com"],["^blueID$","","www.google.com"],["^blueID$","",".quantcast.com"],["^blueID$","",".heapanalytics.com"],["^blueID$","",".bing.com"],["^blueID$","",".facebook.com"],["^blueID$","",".doubleclick.net"],["^blueID$","",".youtube.com"],["^blueID$","","www.unicef.org"],["^blueID$","",".unicef.org"],["^blueID$","",".sharethis.com"],["^blueID$","","px.ads.linkedin.com"],["^blueID$","",".googleadservices.com"],["^blueID$","",".quantserve.com"],["^blueID$","",".t.sharethis.com"],["^c_user$","",".linkedin.com"],["^c_user$","",".google.com"],["^c_user$","","google.com"],["^c_user$","","www.google.com"],["^c_user$","",".quantcast.com"],["^c_user$","",".heapanalytics.com"],["^c_user$","",".bing.com"],["^c_user$","",".facebook.com"],["^c_user$","",".doubleclick.net"],["^c_user$","",".youtube.com"],["^c_user$","","www.unicef.org"],["^c_user$","",".unicef.org"],["^c_user$","",".sharethis.com"],["^c_user$","","px.ads.linkedin.com"],["^c_user$","",".googleadservices.com"],["^c_user$","",".quantserve.com"],["^c_user$","",".t.sharethis.com"],["^c_user$","",".linkedin.com"],["^c_user$","",".google.com"],["^c_user$","","google.com"],["^c_user$","","www.google.com"],["^c_user$","",".quantcast.com"],["^c_user$","",".heapanalytics.com"],["^c_user$","",".bing.com"],["^c_user$","",".facebook.com"],["^c_user$","",".doubleclick.net"],["^c_user$","",".youtube.com"],["^c_user$","","www.unicef.org"],["^c_user$","",".unicef.org"],["^c_user$","",".sharethis.com"],["^c_user$","","px.ads.linkedin.com"],["^c_user$","",".googleadservices.com"],["^c_user$","",".quantserve.com"],["^c_user$","",".t.sharethis.com"],["^ckid$","",".linkedin.com"],["^ckid$","",".google.com"],["^ckid$","","google.com"],["^ckid$","","www.google.com"],["^ckid$","",".quantcast.com"],["^ckid$","",".heapanalytics.com"],["^ckid$","",".bing.com"],["^ckid$","",".facebook.com"],["^ckid$","",".doubleclick.net"],["^ckid$","",".youtube.com"],["^ckid$","","www.unicef.org"],["^ckid$","",".unicef.org"],["^ckid$","",".sharethis.com"],["^ckid$","","px.ads.linkedin.com"],["^ckid$","",".googleadservices.com"],["^ckid$","",".quantserve.com"],["^ckid$","",".t.sharethis.com"],["^ckid$","",".linkedin.com"],["^ckid$","",".google.com"],["^ckid$","","google.com"],["^ckid$","","www.google.com"],["^ckid$","",".quantcast.com"],["^ckid$","",".heapanalytics.com"],["^ckid$","",".bing.com"],["^ckid$","",".facebook.com"],["^ckid$","",".doubleclick.net"],["^ckid$","",".youtube.com"],["^ckid$","","www.unicef.org"],["^ckid$","",".unicef.org"],["^ckid$","",".sharethis.com"],["^ckid$","","px.ads.linkedin.com"],["^ckid$","",".googleadservices.com"],["^ckid$","",".quantserve.com"],["^ckid$","",".t.sharethis.com"],["^datr$","",".linkedin.com"],["^datr$","",".google.com"],["^datr$","","google.com"],["^datr$","","www.google.com"],["^datr$","",".quantcast.com"],["^datr$","",".heapanalytics.com"],["^datr$","",".bing.com"],["^datr$","",".facebook.com"],["^datr$","",".doubleclick.net"],["^datr$","",".youtube.com"],["^datr$","","www.unicef.org"],["^datr$","",".unicef.org"],["^datr$","",".sharethis.com"],["^datr$","","px.ads.linkedin.com"],["^datr$","",".googleadservices.com"],["^datr$","",".quantserve.com"],["^datr$","",".t.sharethis.com"],["^datr$","",".linkedin.com"],["^datr$","",".google.com"],["^datr$","","google.com"],["^datr$","","www.google.com"],["^datr$","",".quantcast.com"],["^datr$","",".heapanalytics.com"],["^datr$","",".bing.com"],["^datr$","",".facebook.com"],["^datr$","",".doubleclick.net"],["^datr$","",".youtube.com"],["^datr$","","www.unicef.org"],["^datr$","",".unicef.org"],["^datr$","",".sharethis.com"],["^datr$","","px.ads.linkedin.com"],["^datr$","",".googleadservices.com"],["^datr$","",".quantserve.com"],["^datr$","",".t.sharethis.com"],["^dpr$","",".linkedin.com"],["^dpr$","",".google.com"],["^dpr$","","google.com"],["^dpr$","","www.google.com"],["^dpr$","",".quantcast.com"],["^dpr$","",".heapanalytics.com"],["^dpr$","",".bing.com"],["^dpr$","",".facebook.com"],["^dpr$","",".doubleclick.net"],["^dpr$","",".youtube.com"],["^dpr$","","www.unicef.org"],["^dpr$","",".unicef.org"],["^dpr$","",".sharethis.com"],["^dpr$","","px.ads.linkedin.com"],["^dpr$","",".googleadservices.com"],["^dpr$","",".quantserve.com"],["^dpr$","",".t.sharethis.com"],["^dpr$","",".linkedin.com"],["^dpr$","",".google.com"],["^dpr$","","google.com"],["^dpr$","","www.google.com"],["^dpr$","",".quantcast.com"],["^dpr$","",".heapanalytics.com"],["^dpr$","",".bing.com"],["^dpr$","",".facebook.com"],["^dpr$","",".doubleclick.net"],["^dpr$","",".youtube.com"],["^dpr$","","www.unicef.org"],["^dpr$","",".unicef.org"],["^dpr$","",".sharethis.com"],["^dpr$","","px.ads.linkedin.com"],["^dpr$","",".googleadservices.com"],["^dpr$","",".quantserve.com"],["^dpr$","",".t.sharethis.com"],["^DSID$","",".linkedin.com"],["^DSID$","",".google.com"],["^DSID$","","google.com"],["^DSID$","","www.google.com"],["^DSID$","",".quantcast.com"],["^DSID$","",".heapanalytics.com"],["^DSID$","",".bing.com"],["^DSID$","",".facebook.com"],["^DSID$","",".doubleclick.net"],["^DSID$","",".youtube.com"],["^DSID$","","www.unicef.org"],["^DSID$","",".unicef.org"],["^DSID$","",".sharethis.com"],["^DSID$","","px.ads.linkedin.com"],["^DSID$","",".googleadservices.com"],["^DSID$","",".quantserve.com"],["^DSID$","",".t.sharethis.com"],["^DSID$","",".linkedin.com"],["^DSID$","",".google.com"],["^DSID$","","google.com"],["^DSID$","","www.google.com"],["^DSID$","",".quantcast.com"],["^DSID$","",".heapanalytics.com"],["^DSID$","",".bing.com"],["^DSID$","",".facebook.com"],["^DSID$","",".doubleclick.net"],["^DSID$","",".youtube.com"],["^DSID$","","www.unicef.org"],["^DSID$","",".unicef.org"],["^DSID$","",".sharethis.com"],["^DSID$","","px.ads.linkedin.com"],["^DSID$","",".googleadservices.com"],["^DSID$","",".quantserve.com"],["^DSID$","",".t.sharethis.com"],["^fr$","",".linkedin.com"],["^fr$","",".google.com"],["^fr$","","google.com"],["^fr$","","www.google.com"],["^fr$","",".quantcast.com"],["^fr$","",".heapanalytics.com"],["^fr$","",".bing.com"],["^fr$","",".facebook.com"],["^fr$","",".doubleclick.net"],["^fr$","",".youtube.com"],["^fr$","","www.unicef.org"],["^fr$","",".unicef.org"],["^fr$","",".sharethis.com"],["^fr$","","px.ads.linkedin.com"],["^fr$","",".googleadservices.com"],["^fr$","",".quantserve.com"],["^fr$","",".t.sharethis.com"],["^fr$","",".linkedin.com"],["^fr$","",".google.com"],["^fr$","","google.com"],["^fr$","","www.google.com"],["^fr$","",".quantcast.com"],["^fr$","",".heapanalytics.com"],["^fr$","",".bing.com"],["^fr$","",".facebook.com"],["^fr$","",".doubleclick.net"],["^fr$","",".youtube.com"],["^fr$","","www.unicef.org"],["^fr$","",".unicef.org"],["^fr$","",".sharethis.com"],["^fr$","","px.ads.linkedin.com"],["^fr$","",".googleadservices.com"],["^fr$","",".quantserve.com"],["^fr$","",".t.sharethis.com"],["^IDE$","",".linkedin.com"],["^IDE$","",".google.com"],["^IDE$","","google.com"],["^IDE$","","www.google.com"],["^IDE$","",".quantcast.com"],["^IDE$","",".heapanalytics.com"],["^IDE$","",".bing.com"],["^IDE$","",".facebook.com"],["^IDE$","",".doubleclick.net"],["^IDE$","",".youtube.com"],["^IDE$","","www.unicef.org"],["^IDE$","",".unicef.org"],["^IDE$","",".sharethis.com"],["^IDE$","","px.ads.linkedin.com"],["^IDE$","",".googleadservices.com"],["^IDE$","",".quantserve.com"],["^IDE$","",".t.sharethis.com"],["^IDE$","",".linkedin.com"],["^IDE$","",".google.com"],["^IDE$","","google.com"],["^IDE$","","www.google.com"],["^IDE$","",".quantcast.com"],["^IDE$","",".heapanalytics.com"],["^IDE$","",".bing.com"],["^IDE$","",".facebook.com"],["^IDE$","",".doubleclick.net"],["^IDE$","",".youtube.com"],["^IDE$","","www.unicef.org"],["^IDE$","",".unicef.org"],["^IDE$","",".sharethis.com"],["^IDE$","","px.ads.linkedin.com"],["^IDE$","",".googleadservices.com"],["^IDE$","",".quantserve.com"],["^IDE$","",".t.sharethis.com"],["^li_sugr$","",".linkedin.com"],["^li_sugr$","",".google.com"],["^li_sugr$","","google.com"],["^li_sugr$","","www.google.com"],["^li_sugr$","",".quantcast.com"],["^li_sugr$","",".heapanalytics.com"],["^li_sugr$","",".bing.com"],["^li_sugr$","",".facebook.com"],["^li_sugr$","",".doubleclick.net"],["^li_sugr$","",".youtube.com"],["^li_sugr$","","www.unicef.org"],["^li_sugr$","",".unicef.org"],["^li_sugr$","",".sharethis.com"],["^li_sugr$","","px.ads.linkedin.com"],["^li_sugr$","",".googleadservices.com"],["^li_sugr$","",".quantserve.com"],["^li_sugr$","",".t.sharethis.com"],["^li_sugr$","",".linkedin.com"],["^li_sugr$","",".google.com"],["^li_sugr$","","google.com"],["^li_sugr$","","www.google.com"],["^li_sugr$","",".quantcast.com"],["^li_sugr$","",".heapanalytics.com"],["^li_sugr$","",".bing.com"],["^li_sugr$","",".facebook.com"],["^li_sugr$","",".doubleclick.net"],["^li_sugr$","",".youtube.com"],["^li_sugr$","","www.unicef.org"],["^li_sugr$","",".unicef.org"],["^li_sugr$","",".sharethis.com"],["^li_sugr$","","px.ads.linkedin.com"],["^li_sugr$","",".googleadservices.com"],["^li_sugr$","",".quantserve.com"],["^li_sugr$","",".t.sharethis.com"],["^liap$","",".linkedin.com"],["^liap$","",".google.com"],["^liap$","","google.com"],["^liap$","","www.google.com"],["^liap$","",".quantcast.com"],["^liap$","",".heapanalytics.com"],["^liap$","",".bing.com"],["^liap$","",".facebook.com"],["^liap$","",".doubleclick.net"],["^liap$","",".youtube.com"],["^liap$","","www.unicef.org"],["^liap$","",".unicef.org"],["^liap$","",".sharethis.com"],["^liap$","","px.ads.linkedin.com"],["^liap$","",".googleadservices.com"],["^liap$","",".quantserve.com"],["^liap$","",".t.sharethis.com"],["^liap$","",".linkedin.com"],["^liap$","",".google.com"],["^liap$","","google.com"],["^liap$","","www.google.com"],["^liap$","",".quantcast.com"],["^liap$","",".heapanalytics.com"],["^liap$","",".bing.com"],["^liap$","",".facebook.com"],["^liap$","",".doubleclick.net"],["^liap$","",".youtube.com"],["^liap$","","www.unicef.org"],["^liap$","",".unicef.org"],["^liap$","",".sharethis.com"],["^liap$","","px.ads.linkedin.com"],["^liap$","",".googleadservices.com"],["^liap$","",".quantserve.com"],["^liap$","",".t.sharethis.com"],["^lms_ads$","",".linkedin.com"],["^lms_ads$","",".google.com"],["^lms_ads$","","google.com"],["^lms_ads$","","www.google.com"],["^lms_ads$","",".quantcast.com"],["^lms_ads$","",".heapanalytics.com"],["^lms_ads$","",".bing.com"],["^lms_ads$","",".facebook.com"],["^lms_ads$","",".doubleclick.net"],["^lms_ads$","",".youtube.com"],["^lms_ads$","","www.unicef.org"],["^lms_ads$","",".unicef.org"],["^lms_ads$","",".sharethis.com"],["^lms_ads$","","px.ads.linkedin.com"],["^lms_ads$","",".googleadservices.com"],["^lms_ads$","",".quantserve.com"],["^lms_ads$","",".t.sharethis.com"],["^NID$","",".linkedin.com"],["^NID$","",".google.com"],["^NID$","","google.com"],["^NID$","","www.google.com"],["^NID$","",".quantcast.com"],["^NID$","",".heapanalytics.com"],["^NID$","",".bing.com"],["^NID$","",".facebook.com"],["^NID$","",".doubleclick.net"],["^NID$","",".youtube.com"],["^NID$","","www.unicef.org"],["^NID$","",".unicef.org"],["^NID$","",".sharethis.com"],["^NID$","","px.ads.linkedin.com"],["^NID$","",".googleadservices.com"],["^NID$","",".quantserve.com"],["^NID$","",".t.sharethis.com"],["^NID$","",".linkedin.com"],["^NID$","",".google.com"],["^NID$","","google.com"],["^NID$","","www.google.com"],["^NID$","",".quantcast.com"],["^NID$","",".heapanalytics.com"],["^NID$","",".bing.com"],["^NID$","",".facebook.com"],["^NID$","",".doubleclick.net"],["^NID$","",".youtube.com"],["^NID$","","www.unicef.org"],["^NID$","",".unicef.org"],["^NID$","",".sharethis.com"],["^NID$","","px.ads.linkedin.com"],["^NID$","",".googleadservices.com"],["^NID$","",".quantserve.com"],["^NID$","",".t.sharethis.com"],["^OTZ$","",".linkedin.com"],["^OTZ$","",".google.com"],["^OTZ$","","google.com"],["^OTZ$","","www.google.com"],["^OTZ$","",".quantcast.com"],["^OTZ$","",".heapanalytics.com"],["^OTZ$","",".bing.com"],["^OTZ$","",".facebook.com"],["^OTZ$","",".doubleclick.net"],["^OTZ$","",".youtube.com"],["^OTZ$","","www.unicef.org"],["^OTZ$","",".unicef.org"],["^OTZ$","",".sharethis.com"],["^OTZ$","","px.ads.linkedin.com"],["^OTZ$","",".googleadservices.com"],["^OTZ$","",".quantserve.com"],["^OTZ$","",".t.sharethis.com"],["^OTZ$","",".linkedin.com"],["^OTZ$","",".google.com"],["^OTZ$","","google.com"],["^OTZ$","","www.google.com"],["^OTZ$","",".quantcast.com"],["^OTZ$","",".heapanalytics.com"],["^OTZ$","",".bing.com"],["^OTZ$","",".facebook.com"],["^OTZ$","",".doubleclick.net"],["^OTZ$","",".youtube.com"],["^OTZ$","","www.unicef.org"],["^OTZ$","",".unicef.org"],["^OTZ$","",".sharethis.com"],["^OTZ$","","px.ads.linkedin.com"],["^OTZ$","",".googleadservices.com"],["^OTZ$","",".quantserve.com"],["^OTZ$","",".t.sharethis.com"],["^presence$","",".linkedin.com"],["^presence$","",".google.com"],["^presence$","","google.com"],["^presence$","","www.google.com"],["^presence$","",".quantcast.com"],["^presence$","",".heapanalytics.com"],["^presence$","",".bing.com"],["^presence$","",".facebook.com"],["^presence$","",".doubleclick.net"],["^presence$","",".youtube.com"],["^presence$","","www.unicef.org"],["^presence$","",".unicef.org"],["^presence$","",".sharethis.com"],["^presence$","","px.ads.linkedin.com"],["^presence$","",".googleadservices.com"],["^presence$","",".quantserve.com"],["^presence$","",".t.sharethis.com"],["^presence$","",".linkedin.com"],["^presence$","",".google.com"],["^presence$","","google.com"],["^presence$","","www.google.com"],["^presence$","",".quantcast.com"],["^presence$","",".heapanalytics.com"],["^presence$","",".bing.com"],["^presence$","",".facebook.com"],["^presence$","",".doubleclick.net"],["^presence$","",".youtube.com"],["^presence$","","www.unicef.org"],["^presence$","",".unicef.org"],["^presence$","",".sharethis.com"],["^presence$","","px.ads.linkedin.com"],["^presence$","",".googleadservices.com"],["^presence$","",".quantserve.com"],["^presence$","",".t.sharethis.com"],["^ps_l$","",".linkedin.com"],["^ps_l$","",".google.com"],["^ps_l$","","google.com"],["^ps_l$","","www.google.com"],["^ps_l$","",".quantcast.com"],["^ps_l$","",".heapanalytics.com"],["^ps_l$","",".bing.com"],["^ps_l$","",".facebook.com"],["^ps_l$","",".doubleclick.net"],["^ps_l$","",".youtube.com"],["^ps_l$","","www.unicef.org"],["^ps_l$","",".unicef.org"],["^ps_l$","",".sharethis.com"],["^ps_l$","","px.ads.linkedin.com"],["^ps_l$","",".googleadservices.com"],["^ps_l$","",".quantserve.com"],["^ps_l$","",".t.sharethis.com"],["^ps_l$","",".linkedin.com"],["^ps_l$","",".google.com"],["^ps_l$","","google.com"],["^ps_l$","","www.google.com"],["^ps_l$","",".quantcast.com"],["^ps_l$","",".heapanalytics.com"],["^ps_l$","",".bing.com"],["^ps_l$","",".facebook.com"],["^ps_l$","",".doubleclick.net"],["^ps_l$","",".youtube.com"],["^ps_l$","","www.unicef.org"],["^ps_l$","",".unicef.org"],["^ps_l$","",".sharethis.com"],["^ps_l$","","px.ads.linkedin.com"],["^ps_l$","",".googleadservices.com"],["^ps_l$","",".quantserve.com"],["^ps_l$","",".t.sharethis.com"],["^ps_n$","",".linkedin.com"],["^ps_n$","",".google.com"],["^ps_n$","","google.com"],["^ps_n$","","www.google.com"],["^ps_n$","",".quantcast.com"],["^ps_n$","",".heapanalytics.com"],["^ps_n$","",".bing.com"],["^ps_n$","",".facebook.com"],["^ps_n$","",".doubleclick.net"],["^ps_n$","",".youtube.com"],["^ps_n$","","www.unicef.org"],["^ps_n$","",".unicef.org"],["^ps_n$","",".sharethis.com"],["^ps_n$","","px.ads.linkedin.com"],["^ps_n$","",".googleadservices.com"],["^ps_n$","",".quantserve.com"],["^ps_n$","",".t.sharethis.com"],["^ps_n$","",".linkedin.com"],["^ps_n$","",".google.com"],["^ps_n$","","google.com"],["^ps_n$","","www.google.com"],["^ps_n$","",".quantcast.com"],["^ps_n$","",".heapanalytics.com"],["^ps_n$","",".bing.com"],["^ps_n$","",".facebook.com"],["^ps_n$","",".doubleclick.net"],["^ps_n$","",".youtube.com"],["^ps_n$","","www.unicef.org"],["^ps_n$","",".unicef.org"],["^ps_n$","",".sharethis.com"],["^ps_n$","","px.ads.linkedin.com"],["^ps_n$","",".googleadservices.com"],["^ps_n$","",".quantserve.com"],["^ps_n$","",".t.sharethis.com"],["^SAPISID$","",".linkedin.com"],["^SAPISID$","",".google.com"],["^SAPISID$","","google.com"],["^SAPISID$","","www.google.com"],["^SAPISID$","",".quantcast.com"],["^SAPISID$","",".heapanalytics.com"],["^SAPISID$","",".bing.com"],["^SAPISID$","",".facebook.com"],["^SAPISID$","",".doubleclick.net"],["^SAPISID$","",".youtube.com"],["^SAPISID$","","www.unicef.org"],["^SAPISID$","",".unicef.org"],["^SAPISID$","",".sharethis.com"],["^SAPISID$","","px.ads.linkedin.com"],["^SAPISID$","",".googleadservices.com"],["^SAPISID$","",".quantserve.com"],["^SAPISID$","",".t.sharethis.com"],["^SAPISID$","",".linkedin.com"],["^SAPISID$","",".google.com"],["^SAPISID$","","google.com"],["^SAPISID$","","www.google.com"],["^SAPISID$","",".quantcast.com"],["^SAPISID$","",".heapanalytics.com"],["^SAPISID$","",".bing.com"],["^SAPISID$","",".facebook.com"],["^SAPISID$","",".doubleclick.net"],["^SAPISID$","",".youtube.com"],["^SAPISID$","","www.unicef.org"],["^SAPISID$","",".unicef.org"],["^SAPISID$","",".sharethis.com"],["^SAPISID$","","px.ads.linkedin.com"],["^SAPISID$","",".googleadservices.com"],["^SAPISID$","",".quantserve.com"],["^SAPISID$","",".t.sharethis.com"],["^sb$","",".linkedin.com"],["^sb$","",".google.com"],["^sb$","","google.com"],["^sb$","","www.google.com"],["^sb$","",".quantcast.com"],["^sb$","",".heapanalytics.com"],["^sb$","",".bing.com"],["^sb$","",".facebook.com"],["^sb$","",".doubleclick.net"],["^sb$","",".youtube.com"],["^sb$","","www.unicef.org"],["^sb$","",".unicef.org"],["^sb$","",".sharethis.com"],["^sb$","","px.ads.linkedin.com"],["^sb$","",".googleadservices.com"],["^sb$","",".quantserve.com"],["^sb$","",".t.sharethis.com"],["^sb$","",".linkedin.com"],["^sb$","",".google.com"],["^sb$","","google.com"],["^sb$","","www.google.com"],["^sb$","",".quantcast.com"],["^sb$","",".heapanalytics.com"],["^sb$","",".bing.com"],["^sb$","",".facebook.com"],["^sb$","",".doubleclick.net"],["^sb$","",".youtube.com"],["^sb$","","www.unicef.org"],["^sb$","",".unicef.org"],["^sb$","",".sharethis.com"],["^sb$","","px.ads.linkedin.com"],["^sb$","",".googleadservices.com"],["^sb$","",".quantserve.com"],["^sb$","",".t.sharethis.com"],["^SIDCC$","",".linkedin.com"],["^SIDCC$","",".google.com"],["^SIDCC$","","google.com"],["^SIDCC$","","www.google.com"],["^SIDCC$","",".quantcast.com"],["^SIDCC$","",".heapanalytics.com"],["^SIDCC$","",".bing.com"],["^SIDCC$","",".facebook.com"],["^SIDCC$","",".doubleclick.net"],["^SIDCC$","",".youtube.com"],["^SIDCC$","","www.unicef.org"],["^SIDCC$","",".unicef.org"],["^SIDCC$","",".sharethis.com"],["^SIDCC$","","px.ads.linkedin.com"],["^SIDCC$","",".googleadservices.com"],["^SIDCC$","",".quantserve.com"],["^SIDCC$","",".t.sharethis.com"],["^SIDCC$","",".linkedin.com"],["^SIDCC$","",".google.com"],["^SIDCC$","","google.com"],["^SIDCC$","","www.google.com"],["^SIDCC$","",".quantcast.com"],["^SIDCC$","",".heapanalytics.com"],["^SIDCC$","",".bing.com"],["^SIDCC$","",".facebook.com"],["^SIDCC$","",".doubleclick.net"],["^SIDCC$","",".youtube.com"],["^SIDCC$","","www.unicef.org"],["^SIDCC$","",".unicef.org"],["^SIDCC$","",".sharethis.com"],["^SIDCC$","","px.ads.linkedin.com"],["^SIDCC$","",".googleadservices.com"],["^SIDCC$","",".quantserve.com"],["^SIDCC$","",".t.sharethis.com"],["^SSID$","",".linkedin.com"],["^SSID$","",".google.com"],["^SSID$","","google.com"],["^SSID$","","www.google.com"],["^SSID$","",".quantcast.com"],["^SSID$","",".heapanalytics.com"],["^SSID$","",".bing.com"],["^SSID$","",".facebook.com"],["^SSID$","",".doubleclick.net"],["^SSID$","",".youtube.com"],["^SSID$","","www.unicef.org"],["^SSID$","",".unicef.org"],["^SSID$","",".sharethis.com"],["^SSID$","","px.ads.linkedin.com"],["^SSID$","",".googleadservices.com"],["^SSID$","",".quantserve.com"],["^SSID$","",".t.sharethis.com"],["^SSID$","",".linkedin.com"],["^SSID$","",".google.com"],["^SSID$","","google.com"],["^SSID$","","www.google.com"],["^SSID$","",".quantcast.com"],["^SSID$","",".heapanalytics.com"],["^SSID$","",".bing.com"],["^SSID$","",".facebook.com"],["^SSID$","",".doubleclick.net"],["^SSID$","",".youtube.com"],["^SSID$","","www.unicef.org"],["^SSID$","",".unicef.org"],["^SSID$","",".sharethis.com"],["^SSID$","","px.ads.linkedin.com"],["^SSID$","",".googleadservices.com"],["^SSID$","",".quantserve.com"],["^SSID$","",".t.sharethis.com"],["^test_cookie$","",".linkedin.com"],["^test_cookie$","",".google.com"],["^test_cookie$","","google.com"],["^test_cookie$","","www.google.com"],["^test_cookie$","",".quantcast.com"],["^test_cookie$","",".heapanalytics.com"],["^test_cookie$","",".bing.com"],["^test_cookie$","",".facebook.com"],["^test_cookie$","",".doubleclick.net"],["^test_cookie$","",".youtube.com"],["^test_cookie$","","www.unicef.org"],["^test_cookie$","",".unicef.org"],["^test_cookie$","",".sharethis.com"],["^test_cookie$","","px.ads.linkedin.com"],["^test_cookie$","",".googleadservices.com"],["^test_cookie$","",".quantserve.com"],["^test_cookie$","",".t.sharethis.com"],["^test_cookie$","",".linkedin.com"],["^test_cookie$","",".google.com"],["^test_cookie$","","google.com"],["^test_cookie$","","www.google.com"],["^test_cookie$","",".quantcast.com"],["^test_cookie$","",".heapanalytics.com"],["^test_cookie$","",".bing.com"],["^test_cookie$","",".facebook.com"],["^test_cookie$","",".doubleclick.net"],["^test_cookie$","",".youtube.com"],["^test_cookie$","","www.unicef.org"],["^test_cookie$","",".unicef.org"],["^test_cookie$","",".sharethis.com"],["^test_cookie$","","px.ads.linkedin.com"],["^test_cookie$","",".googleadservices.com"],["^test_cookie$","",".quantserve.com"],["^test_cookie$","",".t.sharethis.com"],["^UserMatchHistory$","",".linkedin.com"],["^UserMatchHistory$","",".google.com"],["^UserMatchHistory$","","google.com"],["^UserMatchHistory$","","www.google.com"],["^UserMatchHistory$","",".quantcast.com"],["^UserMatchHistory$","",".heapanalytics.com"],["^UserMatchHistory$","",".bing.com"],["^UserMatchHistory$","",".facebook.com"],["^UserMatchHistory$","",".doubleclick.net"],["^UserMatchHistory$","",".youtube.com"],["^UserMatchHistory$","","www.unicef.org"],["^UserMatchHistory$","",".unicef.org"],["^UserMatchHistory$","",".sharethis.com"],["^UserMatchHistory$","","px.ads.linkedin.com"],["^UserMatchHistory$","",".googleadservices.com"],["^UserMatchHistory$","",".quantserve.com"],["^UserMatchHistory$","",".t.sharethis.com"],["^UserMatchHistory$","",".linkedin.com"],["^UserMatchHistory$","",".google.com"],["^UserMatchHistory$","","google.com"],["^UserMatchHistory$","","www.google.com"],["^UserMatchHistory$","",".quantcast.com"],["^UserMatchHistory$","",".heapanalytics.com"],["^UserMatchHistory$","",".bing.com"],["^UserMatchHistory$","",".facebook.com"],["^UserMatchHistory$","",".doubleclick.net"],["^UserMatchHistory$","",".youtube.com"],["^UserMatchHistory$","","www.unicef.org"],["^UserMatchHistory$","",".unicef.org"],["^UserMatchHistory$","",".sharethis.com"],["^UserMatchHistory$","","px.ads.linkedin.com"],["^UserMatchHistory$","",".googleadservices.com"],["^UserMatchHistory$","",".quantserve.com"],["^UserMatchHistory$","",".t.sharethis.com"],["^wd$","",".linkedin.com"],["^wd$","",".google.com"],["^wd$","","google.com"],["^wd$","","www.google.com"],["^wd$","",".quantcast.com"],["^wd$","",".heapanalytics.com"],["^wd$","",".bing.com"],["^wd$","",".facebook.com"],["^wd$","",".doubleclick.net"],["^wd$","",".youtube.com"],["^wd$","","www.unicef.org"],["^wd$","",".unicef.org"],["^wd$","",".sharethis.com"],["^wd$","","px.ads.linkedin.com"],["^wd$","",".googleadservices.com"],["^wd$","",".quantserve.com"],["^wd$","",".t.sharethis.com"],["^wd$","",".linkedin.com"],["^wd$","",".google.com"],["^wd$","","google.com"],["^wd$","","www.google.com"],["^wd$","",".quantcast.com"],["^wd$","",".heapanalytics.com"],["^wd$","",".bing.com"],["^wd$","",".facebook.com"],["^wd$","",".doubleclick.net"],["^wd$","",".youtube.com"],["^wd$","","www.unicef.org"],["^wd$","",".unicef.org"],["^wd$","",".sharethis.com"],["^wd$","","px.ads.linkedin.com"],["^wd$","",".googleadservices.com"],["^wd$","",".quantserve.com"],["^wd$","",".t.sharethis.com"],["^wisepops$","",".linkedin.com"],["^wisepops$","",".google.com"],["^wisepops$","","google.com"],["^wisepops$","","www.google.com"],["^wisepops$","",".quantcast.com"],["^wisepops$","",".heapanalytics.com"],["^wisepops$","",".bing.com"],["^wisepops$","",".facebook.com"],["^wisepops$","",".doubleclick.net"],["^wisepops$","",".youtube.com"],["^wisepops$","","www.unicef.org"],["^wisepops$","",".unicef.org"],["^wisepops$","",".sharethis.com"],["^wisepops$","","px.ads.linkedin.com"],["^wisepops$","",".googleadservices.com"],["^wisepops$","",".quantserve.com"],["^wisepops$","",".t.sharethis.com"],["^xs$","",".linkedin.com"],["^xs$","",".google.com"],["^xs$","","google.com"],["^xs$","","www.google.com"],["^xs$","",".quantcast.com"],["^xs$","",".heapanalytics.com"],["^xs$","",".bing.com"],["^xs$","",".facebook.com"],["^xs$","",".doubleclick.net"],["^xs$","",".youtube.com"],["^xs$","","www.unicef.org"],["^xs$","",".unicef.org"],["^xs$","",".sharethis.com"],["^xs$","","px.ads.linkedin.com"],["^xs$","",".googleadservices.com"],["^xs$","",".quantserve.com"],["^xs$","",".t.sharethis.com"],["^xs$","",".linkedin.com"],["^xs$","",".google.com"],["^xs$","","google.com"],["^xs$","","www.google.com"],["^xs$","",".quantcast.com"],["^xs$","",".heapanalytics.com"],["^xs$","",".bing.com"],["^xs$","",".facebook.com"],["^xs$","",".doubleclick.net"],["^xs$","",".youtube.com"],["^xs$","","www.unicef.org"],["^xs$","",".unicef.org"],["^xs$","",".sharethis.com"],["^xs$","","px.ads.linkedin.com"],["^xs$","",".googleadservices.com"],["^xs$","",".quantserve.com"],["^xs$","",".t.sharethis.com"],["^MUID$","",".linkedin.com"],["^MUID$","",".google.com"],["^MUID$","","google.com"],["^MUID$","","www.google.com"],["^MUID$","",".quantcast.com"],["^MUID$","",".heapanalytics.com"],["^MUID$","",".bing.com"],["^MUID$","",".facebook.com"],["^MUID$","",".doubleclick.net"],["^MUID$","",".youtube.com"],["^MUID$","","www.unicef.org"],["^MUID$","",".unicef.org"],["^MUID$","",".sharethis.com"],["^MUID$","","px.ads.linkedin.com"],["^MUID$","",".googleadservices.com"],["^MUID$","",".quantserve.com"],["^MUID$","",".t.sharethis.com"],["^MUID$","",".linkedin.com"],["^MUID$","",".google.com"],["^MUID$","","google.com"],["^MUID$","","www.google.com"],["^MUID$","",".quantcast.com"],["^MUID$","",".heapanalytics.com"],["^MUID$","",".bing.com"],["^MUID$","",".facebook.com"],["^MUID$","",".doubleclick.net"],["^MUID$","",".youtube.com"],["^MUID$","","www.unicef.org"],["^MUID$","",".unicef.org"],["^MUID$","",".sharethis.com"],["^MUID$","","px.ads.linkedin.com"],["^MUID$","",".googleadservices.com"],["^MUID$","",".quantserve.com"],["^MUID$","",".t.sharethis.com"],["^wisepops_visitor$","",".linkedin.com"],["^wisepops_visitor$","",".google.com"],["^wisepops_visitor$","","google.com"],["^wisepops_visitor$","","www.google.com"],["^wisepops_visitor$","",".quantcast.com"],["^wisepops_visitor$","",".heapanalytics.com"],["^wisepops_visitor$","",".bing.com"],["^wisepops_visitor$","",".facebook.com"],["^wisepops_visitor$","",".doubleclick.net"],["^wisepops_visitor$","",".youtube.com"],["^wisepops_visitor$","","www.unicef.org"],["^wisepops_visitor$","",".unicef.org"],["^wisepops_visitor$","",".sharethis.com"],["^wisepops_visitor$","","px.ads.linkedin.com"],["^wisepops_visitor$","",".googleadservices.com"],["^wisepops_visitor$","",".quantserve.com"],["^wisepops_visitor$","",".t.sharethis.com"],["^wisepops-pageview_id$","",".linkedin.com"],["^wisepops-pageview_id$","",".google.com"],["^wisepops-pageview_id$","","google.com"],["^wisepops-pageview_id$","","www.google.com"],["^wisepops-pageview_id$","",".quantcast.com"],["^wisepops-pageview_id$","",".heapanalytics.com"],["^wisepops-pageview_id$","",".bing.com"],["^wisepops-pageview_id$","",".facebook.com"],["^wisepops-pageview_id$","",".doubleclick.net"],["^wisepops-pageview_id$","",".youtube.com"],["^wisepops-pageview_id$","","www.unicef.org"],["^wisepops-pageview_id$","",".unicef.org"],["^wisepops-pageview_id$","",".sharethis.com"],["^wisepops-pageview_id$","","px.ads.linkedin.com"],["^wisepops-pageview_id$","",".googleadservices.com"],["^wisepops-pageview_id$","",".quantserve.com"],["^wisepops-pageview_id$","",".t.sharethis.com"]],"required":false,"optOut":false,"onlyOnce":false,"contextualConsentOnly":false,"contextualConsentText":"","wrapperIdentifier":[],"translations":{"en":{"title":"Marketing cookies"}}},{"name":"cms","default":false,"title":"Functional cookies","description":"Store data (e.g. cookie) in your browser (required to use this website).","purposes":["cms"],"callbackCode":"","cookies":[["^__tld__","",""],["^_gtmeec","",""],["^MCPopupClosed","",""],["^SEARCH_SAMESITE","","google.com"],["^SEARCH_SAMESITE","",""],["^session-kntr","",""],["^SOCS","","google.com"],["^SOCS","",""],["^wisepops_session$","",""],["^wisepops-uses-attention$","",""],["^__zlcmid","",""],["^sp","",""],["^sp","",".quantcast.com"],["^locale","",""],["^wisepops_session_id$","",""],["^wisepops_session_landing_url$","",""],["^wisepops_session_referrer$","",""],["^__tld__","",".linkedin.com"],["^__tld__","",".google.com"],["^__tld__","","google.com"],["^__tld__","","www.google.com"],["^__tld__","",".quantcast.com"],["^__tld__","",".heapanalytics.com"],["^__tld__","",".bing.com"],["^__tld__","",".facebook.com"],["^__tld__","",".doubleclick.net"],["^__tld__","",".youtube.com"],["^__tld__","","www.unicef.org"],["^__tld__","",".unicef.org"],["^__tld__","",".sharethis.com"],["^__tld__","","px.ads.linkedin.com"],["^__tld__","",".googleadservices.com"],["^__tld__","",".quantserve.com"],["^__tld__","",".t.sharethis.com"],["^_gtmeec","",".linkedin.com"],["^_gtmeec","",".google.com"],["^_gtmeec","","google.com"],["^_gtmeec","","www.google.com"],["^_gtmeec","",".quantcast.com"],["^_gtmeec","",".heapanalytics.com"],["^_gtmeec","",".bing.com"],["^_gtmeec","",".facebook.com"],["^_gtmeec","",".doubleclick.net"],["^_gtmeec","",".youtube.com"],["^_gtmeec","","www.unicef.org"],["^_gtmeec","",".unicef.org"],["^_gtmeec","",".sharethis.com"],["^_gtmeec","","px.ads.linkedin.com"],["^_gtmeec","",".googleadservices.com"],["^_gtmeec","",".quantserve.com"],["^_gtmeec","",".t.sharethis.com"],["^MCPopupClosed","",".linkedin.com"],["^MCPopupClosed","",".google.com"],["^MCPopupClosed","","google.com"],["^MCPopupClosed","","www.google.com"],["^MCPopupClosed","",".quantcast.com"],["^MCPopupClosed","",".heapanalytics.com"],["^MCPopupClosed","",".bing.com"],["^MCPopupClosed","",".facebook.com"],["^MCPopupClosed","",".doubleclick.net"],["^MCPopupClosed","",".youtube.com"],["^MCPopupClosed","","www.unicef.org"],["^MCPopupClosed","",".unicef.org"],["^MCPopupClosed","",".sharethis.com"],["^MCPopupClosed","","px.ads.linkedin.com"],["^MCPopupClosed","",".googleadservices.com"],["^MCPopupClosed","",".quantserve.com"],["^MCPopupClosed","",".t.sharethis.com"],["^SEARCH_SAMESITE","",".linkedin.com"],["^SEARCH_SAMESITE","",".google.com"],["^SEARCH_SAMESITE","","google.com"],["^SEARCH_SAMESITE","","www.google.com"],["^SEARCH_SAMESITE","",".quantcast.com"],["^SEARCH_SAMESITE","",".heapanalytics.com"],["^SEARCH_SAMESITE","",".bing.com"],["^SEARCH_SAMESITE","",".facebook.com"],["^SEARCH_SAMESITE","",".doubleclick.net"],["^SEARCH_SAMESITE","",".youtube.com"],["^SEARCH_SAMESITE","","www.unicef.org"],["^SEARCH_SAMESITE","",".unicef.org"],["^SEARCH_SAMESITE","",".sharethis.com"],["^SEARCH_SAMESITE","","px.ads.linkedin.com"],["^SEARCH_SAMESITE","",".googleadservices.com"],["^SEARCH_SAMESITE","",".quantserve.com"],["^SEARCH_SAMESITE","",".t.sharethis.com"],["^SEARCH_SAMESITE","",".linkedin.com"],["^SEARCH_SAMESITE","",".google.com"],["^SEARCH_SAMESITE","","google.com"],["^SEARCH_SAMESITE","","www.google.com"],["^SEARCH_SAMESITE","",".quantcast.com"],["^SEARCH_SAMESITE","",".heapanalytics.com"],["^SEARCH_SAMESITE","",".bing.com"],["^SEARCH_SAMESITE","",".facebook.com"],["^SEARCH_SAMESITE","",".doubleclick.net"],["^SEARCH_SAMESITE","",".youtube.com"],["^SEARCH_SAMESITE","","www.unicef.org"],["^SEARCH_SAMESITE","",".unicef.org"],["^SEARCH_SAMESITE","",".sharethis.com"],["^SEARCH_SAMESITE","","px.ads.linkedin.com"],["^SEARCH_SAMESITE","",".googleadservices.com"],["^SEARCH_SAMESITE","",".quantserve.com"],["^SEARCH_SAMESITE","",".t.sharethis.com"],["^session-kntr","",".linkedin.com"],["^session-kntr","",".google.com"],["^session-kntr","","google.com"],["^session-kntr","","www.google.com"],["^session-kntr","",".quantcast.com"],["^session-kntr","",".heapanalytics.com"],["^session-kntr","",".bing.com"],["^session-kntr","",".facebook.com"],["^session-kntr","",".doubleclick.net"],["^session-kntr","",".youtube.com"],["^session-kntr","","www.unicef.org"],["^session-kntr","",".unicef.org"],["^session-kntr","",".sharethis.com"],["^session-kntr","","px.ads.linkedin.com"],["^session-kntr","",".googleadservices.com"],["^session-kntr","",".quantserve.com"],["^session-kntr","",".t.sharethis.com"],["^SOCS","",".linkedin.com"],["^SOCS","",".google.com"],["^SOCS","","google.com"],["^SOCS","","www.google.com"],["^SOCS","",".quantcast.com"],["^SOCS","",".heapanalytics.com"],["^SOCS","",".bing.com"],["^SOCS","",".facebook.com"],["^SOCS","",".doubleclick.net"],["^SOCS","",".youtube.com"],["^SOCS","","www.unicef.org"],["^SOCS","",".unicef.org"],["^SOCS","",".sharethis.com"],["^SOCS","","px.ads.linkedin.com"],["^SOCS","",".googleadservices.com"],["^SOCS","",".quantserve.com"],["^SOCS","",".t.sharethis.com"],["^SOCS","",".linkedin.com"],["^SOCS","",".google.com"],["^SOCS","","google.com"],["^SOCS","","www.google.com"],["^SOCS","",".quantcast.com"],["^SOCS","",".heapanalytics.com"],["^SOCS","",".bing.com"],["^SOCS","",".facebook.com"],["^SOCS","",".doubleclick.net"],["^SOCS","",".youtube.com"],["^SOCS","","www.unicef.org"],["^SOCS","",".unicef.org"],["^SOCS","",".sharethis.com"],["^SOCS","","px.ads.linkedin.com"],["^SOCS","",".googleadservices.com"],["^SOCS","",".quantserve.com"],["^SOCS","",".t.sharethis.com"],["^wisepops_session$","",".linkedin.com"],["^wisepops_session$","",".google.com"],["^wisepops_session$","","google.com"],["^wisepops_session$","","www.google.com"],["^wisepops_session$","",".quantcast.com"],["^wisepops_session$","",".heapanalytics.com"],["^wisepops_session$","",".bing.com"],["^wisepops_session$","",".facebook.com"],["^wisepops_session$","",".doubleclick.net"],["^wisepops_session$","",".youtube.com"],["^wisepops_session$","","www.unicef.org"],["^wisepops_session$","",".unicef.org"],["^wisepops_session$","",".sharethis.com"],["^wisepops_session$","","px.ads.linkedin.com"],["^wisepops_session$","",".googleadservices.com"],["^wisepops_session$","",".quantserve.com"],["^wisepops_session$","",".t.sharethis.com"],["^wisepops-uses-attention$","",".linkedin.com"],["^wisepops-uses-attention$","",".google.com"],["^wisepops-uses-attention$","","google.com"],["^wisepops-uses-attention$","","www.google.com"],["^wisepops-uses-attention$","",".quantcast.com"],["^wisepops-uses-attention$","",".heapanalytics.com"],["^wisepops-uses-attention$","",".bing.com"],["^wisepops-uses-attention$","",".facebook.com"],["^wisepops-uses-attention$","",".doubleclick.net"],["^wisepops-uses-attention$","",".youtube.com"],["^wisepops-uses-attention$","","www.unicef.org"],["^wisepops-uses-attention$","",".unicef.org"],["^wisepops-uses-attention$","",".sharethis.com"],["^wisepops-uses-attention$","","px.ads.linkedin.com"],["^wisepops-uses-attention$","",".googleadservices.com"],["^wisepops-uses-attention$","",".quantserve.com"],["^wisepops-uses-attention$","",".t.sharethis.com"],["^__zlcmid","",".linkedin.com"],["^__zlcmid","",".google.com"],["^__zlcmid","","google.com"],["^__zlcmid","","www.google.com"],["^__zlcmid","",".quantcast.com"],["^__zlcmid","",".heapanalytics.com"],["^__zlcmid","",".bing.com"],["^__zlcmid","",".facebook.com"],["^__zlcmid","",".doubleclick.net"],["^__zlcmid","",".youtube.com"],["^__zlcmid","","www.unicef.org"],["^__zlcmid","",".unicef.org"],["^__zlcmid","",".sharethis.com"],["^__zlcmid","","px.ads.linkedin.com"],["^__zlcmid","",".googleadservices.com"],["^__zlcmid","",".quantserve.com"],["^__zlcmid","",".t.sharethis.com"],["^sp","",".linkedin.com"],["^sp","",".google.com"],["^sp","","google.com"],["^sp","","www.google.com"],["^sp","",".quantcast.com"],["^sp","",".heapanalytics.com"],["^sp","",".bing.com"],["^sp","",".facebook.com"],["^sp","",".doubleclick.net"],["^sp","",".youtube.com"],["^sp","","www.unicef.org"],["^sp","",".unicef.org"],["^sp","",".sharethis.com"],["^sp","","px.ads.linkedin.com"],["^sp","",".googleadservices.com"],["^sp","",".quantserve.com"],["^sp","",".t.sharethis.com"],["^sp","",".linkedin.com"],["^sp","",".google.com"],["^sp","","google.com"],["^sp","","www.google.com"],["^sp","",".quantcast.com"],["^sp","",".heapanalytics.com"],["^sp","",".bing.com"],["^sp","",".facebook.com"],["^sp","",".doubleclick.net"],["^sp","",".youtube.com"],["^sp","","www.unicef.org"],["^sp","",".unicef.org"],["^sp","",".sharethis.com"],["^sp","","px.ads.linkedin.com"],["^sp","",".googleadservices.com"],["^sp","",".quantserve.com"],["^sp","",".t.sharethis.com"],["^locale","",".linkedin.com"],["^locale","",".google.com"],["^locale","","google.com"],["^locale","","www.google.com"],["^locale","",".quantcast.com"],["^locale","",".heapanalytics.com"],["^locale","",".bing.com"],["^locale","",".facebook.com"],["^locale","",".doubleclick.net"],["^locale","",".youtube.com"],["^locale","","www.unicef.org"],["^locale","",".unicef.org"],["^locale","",".sharethis.com"],["^locale","","px.ads.linkedin.com"],["^locale","",".googleadservices.com"],["^locale","",".quantserve.com"],["^locale","",".t.sharethis.com"],["^wisepops_session_id$","",".linkedin.com"],["^wisepops_session_id$","",".google.com"],["^wisepops_session_id$","","google.com"],["^wisepops_session_id$","","www.google.com"],["^wisepops_session_id$","",".quantcast.com"],["^wisepops_session_id$","",".heapanalytics.com"],["^wisepops_session_id$","",".bing.com"],["^wisepops_session_id$","",".facebook.com"],["^wisepops_session_id$","",".doubleclick.net"],["^wisepops_session_id$","",".youtube.com"],["^wisepops_session_id$","","www.unicef.org"],["^wisepops_session_id$","",".unicef.org"],["^wisepops_session_id$","",".sharethis.com"],["^wisepops_session_id$","","px.ads.linkedin.com"],["^wisepops_session_id$","",".googleadservices.com"],["^wisepops_session_id$","",".quantserve.com"],["^wisepops_session_id$","",".t.sharethis.com"],["^wisepops_session_landing_url$","",".linkedin.com"],["^wisepops_session_landing_url$","",".google.com"],["^wisepops_session_landing_url$","","google.com"],["^wisepops_session_landing_url$","","www.google.com"],["^wisepops_session_landing_url$","",".quantcast.com"],["^wisepops_session_landing_url$","",".heapanalytics.com"],["^wisepops_session_landing_url$","",".bing.com"],["^wisepops_session_landing_url$","",".facebook.com"],["^wisepops_session_landing_url$","",".doubleclick.net"],["^wisepops_session_landing_url$","",".youtube.com"],["^wisepops_session_landing_url$","","www.unicef.org"],["^wisepops_session_landing_url$","",".unicef.org"],["^wisepops_session_landing_url$","",".sharethis.com"],["^wisepops_session_landing_url$","","px.ads.linkedin.com"],["^wisepops_session_landing_url$","",".googleadservices.com"],["^wisepops_session_landing_url$","",".quantserve.com"],["^wisepops_session_landing_url$","",".t.sharethis.com"],["^wisepops_session_referrer$","",".linkedin.com"],["^wisepops_session_referrer$","",".google.com"],["^wisepops_session_referrer$","","google.com"],["^wisepops_session_referrer$","","www.google.com"],["^wisepops_session_referrer$","",".quantcast.com"],["^wisepops_session_referrer$","",".heapanalytics.com"],["^wisepops_session_referrer$","",".bing.com"],["^wisepops_session_referrer$","",".facebook.com"],["^wisepops_session_referrer$","",".doubleclick.net"],["^wisepops_session_referrer$","",".youtube.com"],["^wisepops_session_referrer$","","www.unicef.org"],["^wisepops_session_referrer$","",".unicef.org"],["^wisepops_session_referrer$","",".sharethis.com"],["^wisepops_session_referrer$","","px.ads.linkedin.com"],["^wisepops_session_referrer$","",".googleadservices.com"],["^wisepops_session_referrer$","",".quantserve.com"],["^wisepops_session_referrer$","",".t.sharethis.com"]],"required":false,"optOut":false,"onlyOnce":false,"contextualConsentOnly":false,"contextualConsentText":"","wrapperIdentifier":[],"translations":{"en":{"title":"Functional cookies"}}},{"name":"required","default":true,"title":"Necessary cookies","description":"Store data (e.g. cookie for user session) in your browser (required to use this website).","purposes":["cms"],"callbackCode":"","cookies":[["^receive-cookie-deprecation$","",""],["^cf_clearance$","",""],["^__cf_bm$","",""],["^sid$","",""],["^d$","",""],["^sessionType$","",""],["^userSessionId$","",""],["^in_pagesearch_view_status$","",""],["^pvCount$","",""],["^[SESS|SSESS]","",""],["^receive-cookie-deprecation$","",".linkedin.com"],["^receive-cookie-deprecation$","",".google.com"],["^receive-cookie-deprecation$","","google.com"],["^receive-cookie-deprecation$","","www.google.com"],["^receive-cookie-deprecation$","",".quantcast.com"],["^receive-cookie-deprecation$","",".heapanalytics.com"],["^receive-cookie-deprecation$","",".bing.com"],["^receive-cookie-deprecation$","",".facebook.com"],["^receive-cookie-deprecation$","",".doubleclick.net"],["^receive-cookie-deprecation$","",".youtube.com"],["^receive-cookie-deprecation$","","www.unicef.org"],["^receive-cookie-deprecation$","",".unicef.org"],["^receive-cookie-deprecation$","",".sharethis.com"],["^receive-cookie-deprecation$","","px.ads.linkedin.com"],["^receive-cookie-deprecation$","",".googleadservices.com"],["^receive-cookie-deprecation$","",".quantserve.com"],["^receive-cookie-deprecation$","",".t.sharethis.com"],["^cf_clearance$","",".linkedin.com"],["^cf_clearance$","",".google.com"],["^cf_clearance$","","google.com"],["^cf_clearance$","","www.google.com"],["^cf_clearance$","",".quantcast.com"],["^cf_clearance$","",".heapanalytics.com"],["^cf_clearance$","",".bing.com"],["^cf_clearance$","",".facebook.com"],["^cf_clearance$","",".doubleclick.net"],["^cf_clearance$","",".youtube.com"],["^cf_clearance$","","www.unicef.org"],["^cf_clearance$","",".unicef.org"],["^cf_clearance$","",".sharethis.com"],["^cf_clearance$","","px.ads.linkedin.com"],["^cf_clearance$","",".googleadservices.com"],["^cf_clearance$","",".quantserve.com"],["^cf_clearance$","",".t.sharethis.com"],["^__cf_bm$","",".linkedin.com"],["^__cf_bm$","",".google.com"],["^__cf_bm$","","google.com"],["^__cf_bm$","","www.google.com"],["^__cf_bm$","",".quantcast.com"],["^__cf_bm$","",".heapanalytics.com"],["^__cf_bm$","",".bing.com"],["^__cf_bm$","",".facebook.com"],["^__cf_bm$","",".doubleclick.net"],["^__cf_bm$","",".youtube.com"],["^__cf_bm$","","www.unicef.org"],["^__cf_bm$","",".unicef.org"],["^__cf_bm$","",".sharethis.com"],["^__cf_bm$","","px.ads.linkedin.com"],["^__cf_bm$","",".googleadservices.com"],["^__cf_bm$","",".quantserve.com"],["^__cf_bm$","",".t.sharethis.com"],["^sid$","",".linkedin.com"],["^sid$","",".google.com"],["^sid$","","google.com"],["^sid$","","www.google.com"],["^sid$","",".quantcast.com"],["^sid$","",".heapanalytics.com"],["^sid$","",".bing.com"],["^sid$","",".facebook.com"],["^sid$","",".doubleclick.net"],["^sid$","",".youtube.com"],["^sid$","","www.unicef.org"],["^sid$","",".unicef.org"],["^sid$","",".sharethis.com"],["^sid$","","px.ads.linkedin.com"],["^sid$","",".googleadservices.com"],["^sid$","",".quantserve.com"],["^sid$","",".t.sharethis.com"],["^d$","",".linkedin.com"],["^d$","",".google.com"],["^d$","","google.com"],["^d$","","www.google.com"],["^d$","",".quantcast.com"],["^d$","",".heapanalytics.com"],["^d$","",".bing.com"],["^d$","",".facebook.com"],["^d$","",".doubleclick.net"],["^d$","",".youtube.com"],["^d$","","www.unicef.org"],["^d$","",".unicef.org"],["^d$","",".sharethis.com"],["^d$","","px.ads.linkedin.com"],["^d$","",".googleadservices.com"],["^d$","",".quantserve.com"],["^d$","",".t.sharethis.com"],["^sessionType$","",".linkedin.com"],["^sessionType$","",".google.com"],["^sessionType$","","google.com"],["^sessionType$","","www.google.com"],["^sessionType$","",".quantcast.com"],["^sessionType$","",".heapanalytics.com"],["^sessionType$","",".bing.com"],["^sessionType$","",".facebook.com"],["^sessionType$","",".doubleclick.net"],["^sessionType$","",".youtube.com"],["^sessionType$","","www.unicef.org"],["^sessionType$","",".unicef.org"],["^sessionType$","",".sharethis.com"],["^sessionType$","","px.ads.linkedin.com"],["^sessionType$","",".googleadservices.com"],["^sessionType$","",".quantserve.com"],["^sessionType$","",".t.sharethis.com"],["^userSessionId$","",".linkedin.com"],["^userSessionId$","",".google.com"],["^userSessionId$","","google.com"],["^userSessionId$","","www.google.com"],["^userSessionId$","",".quantcast.com"],["^userSessionId$","",".heapanalytics.com"],["^userSessionId$","",".bing.com"],["^userSessionId$","",".facebook.com"],["^userSessionId$","",".doubleclick.net"],["^userSessionId$","",".youtube.com"],["^userSessionId$","","www.unicef.org"],["^userSessionId$","",".unicef.org"],["^userSessionId$","",".sharethis.com"],["^userSessionId$","","px.ads.linkedin.com"],["^userSessionId$","",".googleadservices.com"],["^userSessionId$","",".quantserve.com"],["^userSessionId$","",".t.sharethis.com"],["^in_pagesearch_view_status$","",".linkedin.com"],["^in_pagesearch_view_status$","",".google.com"],["^in_pagesearch_view_status$","","google.com"],["^in_pagesearch_view_status$","","www.google.com"],["^in_pagesearch_view_status$","",".quantcast.com"],["^in_pagesearch_view_status$","",".heapanalytics.com"],["^in_pagesearch_view_status$","",".bing.com"],["^in_pagesearch_view_status$","",".facebook.com"],["^in_pagesearch_view_status$","",".doubleclick.net"],["^in_pagesearch_view_status$","",".youtube.com"],["^in_pagesearch_view_status$","","www.unicef.org"],["^in_pagesearch_view_status$","",".unicef.org"],["^in_pagesearch_view_status$","",".sharethis.com"],["^in_pagesearch_view_status$","","px.ads.linkedin.com"],["^in_pagesearch_view_status$","",".googleadservices.com"],["^in_pagesearch_view_status$","",".quantserve.com"],["^in_pagesearch_view_status$","",".t.sharethis.com"],["^pvCount$","",".linkedin.com"],["^pvCount$","",".google.com"],["^pvCount$","","google.com"],["^pvCount$","","www.google.com"],["^pvCount$","",".quantcast.com"],["^pvCount$","",".heapanalytics.com"],["^pvCount$","",".bing.com"],["^pvCount$","",".facebook.com"],["^pvCount$","",".doubleclick.net"],["^pvCount$","",".youtube.com"],["^pvCount$","","www.unicef.org"],["^pvCount$","",".unicef.org"],["^pvCount$","",".sharethis.com"],["^pvCount$","","px.ads.linkedin.com"],["^pvCount$","",".googleadservices.com"],["^pvCount$","",".quantserve.com"],["^pvCount$","",".t.sharethis.com"],["^[SESS|SSESS]","",".linkedin.com"],["^[SESS|SSESS]","",".google.com"],["^[SESS|SSESS]","","google.com"],["^[SESS|SSESS]","","www.google.com"],["^[SESS|SSESS]","",".quantcast.com"],["^[SESS|SSESS]","",".heapanalytics.com"],["^[SESS|SSESS]","",".bing.com"],["^[SESS|SSESS]","",".facebook.com"],["^[SESS|SSESS]","",".doubleclick.net"],["^[SESS|SSESS]","",".youtube.com"],["^[SESS|SSESS]","","www.unicef.org"],["^[SESS|SSESS]","",".unicef.org"],["^[SESS|SSESS]","",".sharethis.com"],["^[SESS|SSESS]","","px.ads.linkedin.com"],["^[SESS|SSESS]","",".googleadservices.com"],["^[SESS|SSESS]","",".quantserve.com"],["^[SESS|SSESS]","",".t.sharethis.com"]],"required":true,"optOut":false,"onlyOnce":false,"contextualConsentOnly":false,"contextualConsentText":"","wrapperIdentifier":[],"translations":{"en":{"title":"Necessary cookies"}}}],"translations":{"en":{"consentModal":{"title":"About cookies on UNICEF.org","description":"We use cookies to enhance your experience, analyze site performance, and deliver personalized content and ads. You can accept all cookies, reject non-essential cookies, or customize your preferences. For more information, see our \u003Ca href=\u0022https:\/\/www.unicef.org\/legal#unicef-cookies-policy\u0022\u003ECookie Policy\u003C\/a\u003E \u0026 \u003Ca href=\u0022https:\/\/www.unicef.org\/legal#privacy-policy\u0022\u003EPrivacy Policy.\u003C\/a\u003E","privacyPolicy":{"name":"Cookie policy","text":"{empty}"}},"consentNotice":{"title":"About cookies on UNICEF.org","changeDescription":"There were changes since your last visit, please update your consent.","description":"We use cookies to enhance your experience, analyze site performance, and deliver personalized content and ads. You can accept all cookies, reject non-essential cookies, or customize your preferences. For more information, see our \u003Ca href=\u0022https:\/\/www.unicef.org\/legal#unicef-cookies-policy\u0022\u003ECookie Policy\u003C\/a\u003E \u0026 \u003Ca href=\u0022https:\/\/www.unicef.org\/legal#privacy-policy\u0022\u003EPrivacy Policy.\u003C\/a\u003E","learnMore":"Customize","privacyPolicy":{"name":"Cookie policy"}},"ok":"Accept all","save":"Save","decline":"Reject all","close":"Close","acceptAll":"Accept all","acceptSelected":"Save my preferences","service":{"disableAll":{"title":"Toggle all services","description":"Use this switch to enable\/disable all services."},"optOut":{"title":"(opt-out)","description":"This service is loaded by default (opt-out possible)."},"required":{"title":"(always required)","description":"This service is always required."},"purposes":"Purposes","purpose":"Purpose"},"contextualConsent":{"acceptAlways":"Always","acceptOnce":"Yes (this time)","description":"Load external content supplied by {title}?"},"poweredBy":"Powered by Klaro!","purposeItem":{"service":"Service","services":"Services"},"privacyPolicy":{"name":"Cookie policy","text":"{empty}"},"purposes":{"cms":{"title":"Functional","description":""},"advertising":{"title":"Advertising and Marketing","description":""},"analytics":{"title":"Analytics","description":""},"livechat":{"title":"Live chat","description":""},"security":{"title":"Security","description":""},"styling":{"title":"Styling","description":""},"external_content":{"title":"Embedded external content","description":""}}}},"showNoticeTitle":true,"styling":{"theme":["light"]}},"dialog_mode":"notice","show_toggle_button":false,"toggle_button_icon":null,"show_close_button":false,"exclude_urls":["\\\/admin\\\/","\\\/dashboard\\\/","\\\/dashboards\\\/","\\\/user\\\/","\\\/block\\\/add","\\\/taxonomy\\\/","\\\/group\\\/","\\\/node\\\/","\\\/media\\\/","\\\/views-bulk-operations\\\/","\\\/batch","\\\/jsonapi\\\/","\\\/batch\\\/"],"disable_urls":[]},"blazy":{"loadInvisible":false,"offset":100,"saveViewportOffsetDelay":50,"validateDelay":25,"loader":true,"unblazy":false,"visibleClass":false},"blazyIo":{"disconnect":false,"rootMargin":"0px","threshold":[0,0.25,0.5,0.75,1]},"slick":{"regionLabel":"carousel","useGroupRole":true,"instructionsText":"","adaptiveHeight":false,"autoplay":false,"useAutoplayToggleButton":true,"pauseOnHover":true,"pauseOnDotsHover":false,"pauseOnFocus":true,"autoplaySpeed":3000,"arrows":true,"arrowsPlacement":"","downArrow":false,"downArrowTarget":"","downArrowOffset":0,"centerMode":false,"centerPadding":"50px","dots":false,"dotsClass":"slick-dots","draggable":true,"fade":false,"focusOnSelect":false,"infinite":true,"initialSlide":0,"lazyLoad":"ondemand","mouseWheel":false,"randomize":false,"rtl":false,"rows":1,"slidesPerRow":1,"slide":"","slidesToShow":1,"slidesToScroll":1,"speed":500,"swipe":true,"swipeToSlide":false,"edgeFriction":0.34999999999999998,"touchMove":true,"touchThreshold":5,"useCSS":true,"cssEase":"ease","cssEaseBezier":"","cssEaseOverride":"","useTransform":true,"easing":"linear","variableWidth":false,"vertical":false,"verticalSwiping":false,"waitForAnimate":true},"my_site_url":"https:\/\/www.unicef.org\/kenya","sharethis":{"publisher":"dr-e29be297-c1f3-223c-b491-4f16b168f94d","version":"5x","doNotCopy":true,"hashAddressBar":false,"doNotHash":true,"shorten":"false"},"site_hash":"kenya","facetTitles":[],"better_exposed_filters":{"autosubmit_exclude_textfield":true},"search_api_autocomplete":{"solrsearch":{"auto_submit":true,"min_length":2}},"emergency":{"type":"publication","anonymous":true,"nid":"156"},"msgTrans":{"currentPage":{"title":"\u0022\u003Cb\u003EFemale Genital Mutilation and Child Marriage\u003C\/b\u003E\u0022 is not available in the selected language.","en":{"title":"\u0022\u003Cb\u003EFemale Genital Mutilation and Child Marriage\u003C\/b\u003E\u0022 is not available in the selected language."},"sw":{"title":"\u0022\u003Cb\u003EFemale Genital Mutilation and Child Marriage\u003C\/b\u003E\u0022 is not available in the selected language."}}},"primaryBtn":{"rest_text_color":"#111111","rest_bg_color":"#00AEEF","rest_border_color":null,"rest_padding":"10px 20px","rest_border":"none","hover_text_color":"#111111","hover_bg_color":"#008bbf","hover_border_color":null,"hover_padding":"10px 20px","hover_border":"none","pressed_text_color":"#111111","pressed_bg_color":"#00AEEF","pressed_border_color":null,"pressed_padding":"10px 20px","pressed_border":"none","disabled_text_color":"#ffffff","disabled_bg_color":"#757575","disabled_border_color":null,"disabled_padding":"10px 20px","disabled_border":"none","class":"outlined"},"primaryOutlinedBtn":{"rest_text_color":"#111111","rest_bg_color":"#ffffff","rest_border_color":"#00AEEF","rest_padding":"7px 20px","rest_border":"3px solid #00AEEF","hover_text_color":"#111111","hover_bg_color":"#ffffff","hover_border_color":"#008bbf","hover_padding":"7px 20px","hover_border":"3px solid #008bbf","pressed_text_color":"#111111","pressed_bg_color":"#ffffff","pressed_border_color":"#00AEEF","pressed_padding":"7px 20px","pressed_border":"3px solid #00AEEF","disabled_text_color":"#757575","disabled_bg_color":"#ffffff","disabled_border_color":"#757575","disabled_padding":"7px 20px","disabled_border":"3px solid #757575","class":"outlined"},"back_to_top":{"is_enabled":true},"ajax":[],"user":{"uid":0,"permissionsHash":"a9c9edad0576e635a7224b56bca1caa21c20bfaa883fcb5aa8085a78058a4c2f"}} 
+  
+  
+  
+  
+  
+
+   
+   
+     
+      Skip to main content
+     
+        
+ :root { /* Theme Base Colors */
+  --color-palette-primarycolor: #00AEEF;
+  --color-palette-primaryfocus: #008bbf;
+  --color-palette-secondarycolor: #0047BB;
+  --color-palette-secondaryfocus: #003996;
+  --color-palette-accentaction: #D14808;
+  --color-palette-accentactionfocus: #BC4107;
+  --color-palette-accentalert: #E2231A;
+  --color-palette-accentalertfocus: #CB2017;
+  --color-palette-tertiary1: #111111;
+  --color-palette-tertiary2: #404040;
+  --color-palette-tertiary3: #595959;
+  --color-palette-tertiary4: #757575;
+  --color-palette-tertiary5: #c1c1c1;
+  --color-palette-tertiary6: #f1f1f1;
+  --color-palette-tertiary7: #f8f8f8;
+  --color-palette-bkgdrelatedcontent: #d3dbdf;
+  --color-palette-siteslogantext: #111111;
+  --color-palette-languageswitcherlink: #333333;
+  --color-palette-footeritemlink: #111111;
+  --color-palette-socialmediaiconhover: #ffffff;
+  --color-palette-dropdownbuttontext: #333333;
+  --color-palette-dropdownbuttontextactive: #333333;
+  --color-palette-textblocklink: #1cabe2;
+  --color-palette-textblocklinkhover: #0e95ca;
+  --color-palette-textblocklinkvisited: #2159a8;
+  --color-palette-headerbgcolor: #00aeef;
+  --color-palette-footerbgcolor: #00aeef;
+  --color-palette-socialmediaiconheader: #ffffff;
+  --color-palette-socialmediaiconfooter: #111111;
+  --color-palette-primarycontrastalpha: #00AEEF;
+  --color-palette-secondarycontrastalpha: #0047BB;
+  --color-palette-accentactioncontrastalpha: #D14808;
+  --color-palette-accentalertcontrastalpha: #E2231A;
+  --color-palette-primarylightbg: #E6F7FD;
+  --color-palette-secondarylightbg: #E6EDF8;
+  --color-palette-accentactionlightbg: #FAEDE6;
+  --color-palette-accentalertlightbg: #F6BDBA;
+  --color-palette-blackhover: #111111;
+  --color-palette-blacklight: #111111;
+  --color-palette-blackalpha: #000000;
+  --color-palette-footerbghover: #008bbf;
+  --color-palette-headerutility: #d3dbdf;
+  --color-palette-headerutilitylight: #c5effc;
+  --color-palette-languageswitchertexthover: #333333;
+  --color-palette-socialmediafooter: #111111;
+  --color-palette-whitebase: #ffffff;
+  --color-palette-whitehover: #ffffff;
+  --color-palette-whitelight: #ffffff;
+  --color-palette-whitealpha: #ffffff;
+  --color-palette-brand-black-base: #000000;
+  --color-palette-brandaccentbase: #ffb500;
+  --color-palette-errorprimarybackground: #6f1616;
+  --color-palette-errorsecondarybackground: #f2bbbb;
+  --color-palette-errorblackbackground: #EB9999;
+ 
+  /* Button Taxonomy Colors */
+  --btn-primary-rest-text-color: #111111;
+  --btn-primary-rest-bg-color: #00AEEF;
+  --btn-primary-rest-padding: 10px 20px;
+  --btn-primary-rest-border: none;
+  --btn-primary-hover-text-color: #111111;
+  --btn-primary-hover-bg-color: #008bbf;
+  --btn-primary-hover-padding: 10px 20px;
+  --btn-primary-hover-border: none;
+  --btn-primary-pressed-text-color: #111111;
+  --btn-primary-pressed-bg-color: #00AEEF;
+  --btn-primary-pressed-padding: 10px 20px;
+  --btn-primary-pressed-border: none;
+  --btn-primary-disabled-text-color: #ffffff;
+  --btn-primary-disabled-bg-color: #757575;
+  --btn-primary-disabled-padding: 10px 20px;
+  --btn-primary-disabled-border: none;
+  --btn-primary-class: outlined;
+ } 
+       
+    
+
+                 
+                
+  
+  
+             
+  
+  
+  
+
+  
+  
+  
+
+    
+
+  
+  
+
+  
+  
+ 
+
+
+    
+           
+    
+
+ 
+
+       
+      
+                     
+                 
+                     
+             
+              
+       
+  
+  
+        
+
+  
+ 
+     
+                     
+       
+
+       Kenya 
+   
+
+
+  
+           
+    
+
+             
+             
+                                             
+                   Toggle navigation 
+                    
+                    
+                    
+                 
+              
+               
+                  
+                  
+               
+             
+           
+
+                     
+             
+               
+                
+       
+  
+  
+               
+  
+  
+          
+               
+               
+         Visit UNICEF Global 
+               
+         
+  
+
+
+    
+           
+    
+
+  
+           
+    
+
+               
+               
+                 
+                  
+       
+  
+  
+        
+
+  
+ 
+     
+                     
+       
+
+       Kenya 
+   
+
+
+  
+           
+    
+
+                 
+                 
+                  
+       
+  
+  
+         
+ 
+  
+    
+
+      
+ 
+                             
+                                        
+           
+                                            
+
+
+ 
+   
+     
+        Explore UNICEF 
+         
+            
+         
+       
+       
+                   
+                                           Our Representative 
+                         
+                   
+                                           Our mission 
+                         
+                   
+                                           Work with us 
+                         
+                   
+                                           Contact us 
+                         
+               
+     
+   
+ 
+          
+                                          
+      
+                     
+                                                  
+           
+                                             Press centre 
+          
+                     
+                         
+      
+ 
+
+
+   
+ 
+
+  
+   
+    Donate 
+   
+
+  
+           
+    
+
+                 
+               
+                               
+                  
+       
+  
+  
+        
+
+       
+               
+                                       
+                   
+                   Kenya 
+        
+       
+  
+
+ 
+                  
+
+       
+                 
+           What we do   
+       
+                 
+           Research and reports   
+       
+                 
+           Stories   
+       
+                 
+           Take action   
+       
+   
+  
+
+
+
+
+   
+ 
+   
+    
+        
+
+       Search area has closed.  Search area has opened.     Search     Close     
+   
+ 
+
+  
+           
+    
+
+                 
+                           
+           
+                   
+               
+      
+   
+         
+                               
+       
+  
+  
+         
+   
+    Search form
+   
+   
+    
+        
+
+        
+  
+
+
+
+ 
+   
+     
+       
+         
+           Search 
+  
+  
+     
+ 
+   
+    Clear search input
+   
+    
+ 
+ 
+   
+    Search for result
+   
+    
+ 
+
+  
+  
+  
+   
+
+       
+     
+     
+       
+        
+         
+           
+            Hide filters
+           
+         
+
+         
+           
+            Show filters
+           
+         
+       
+       
+         
+                       
+               
+                Selecting a value will cause the page to reload with filter applied.
+                Show results from:
+               
+              
+             
+                    
+                       
+      
+  
+  
+     
+ 
+   
+    Clear search input
+   
+    
+ 
+ 
+   
+    Search for result
+   
+    
+ 
+
+  
+  
+  
+   
+ 
+           Max 
+  
+  
+     
+ 
+   
+    Clear search input
+   
+    
+ 
+ 
+   
+    Search for result
+   
+    
+ 
+
+  
+  
+  
+   
+
+                   
+         
+          
+         
+       
+     
+   
+ 
+    
+   
+   
+  
+
+ 
+   
+   
+ 
+
+  
+           
+    
+ 
+              
+            
+            
+            
+                      
+        
+       
+  
+  
+               
+  
+  
+          
+ 
+   
+                       
+   
+     
+      
+                                
+       
+      
+                                
+  
+      
+                                  
+ 
+      
+      
+ 
+
+ 
+            
+   
+ 
+            
+     
+    
+      	  
+                             Report 
+            
+	    
+
+   
+ 
+            
+     
+    
+   
+      Female Genital Mutilation and Child Marriage
+   
+
+           Baseline Study Report on FGM and Child Marriage among the Rendille, Maasai, Pokot, Samburu and Somali Communities in Kenya 
+        
+    
+       
+ 
+                   
+       
+        
+                                  
+                  
+                               
+           
+    
+                                
+   
+ 
+
+       
+                          
+                    
+                    
+                    
+                         
+
+     
+    
+
+ 
+            
+           
+         
+                                    
+
+   UNICEFKenya/2009/d'Elbee 
+
+                                         
+       
+       
+ 
+            
+             
+   
+            
+          
+       
+     
+          
+   
+
+   
+
+  
+
+
+
+
+   
+         
+                   
+         
+           
+             
+   
+                  
+   
+      Highlights
+   
+
+     This baseline study report on female genital mutilation/cutting (FGM/C) and child marriage among the Rendille, Maasai, Pokot, Samburu and Somali communities in Kenya is the outcome of extensive interviews and discussions with community members&mdash; including community leaders, representatives of young people and women in the target sub-counties and divisions, national government ministries, departments and agencies, 
+county government ministries and departments, local and international non-governmental organizations, faith-based organizations and community-based organizations. 
+
+ It is expected that the study findings presented in this report will provide the basis of interventions in the target sub-counties and divisions towards ensuring accelerated abandonment of the twin practices of FGM/C and child marriage. 
+     
+               
+          
+                                
+  
+      
+                                    
+
+
+ 
+            
+   
+ 
+            
+         
+             
+                   
+             Author(s) 
+            
+                             UNICEF Kenya 
+            
+           
+                                   
+             Publication date 
+            
+                              December 2017 
+ 
+            
+           
+                           
+             Languages 
+            
+ 
+          English
+   
+
+           
+                               
+     
+   
+   
+     
+  
+   
+      Files available for download
+   
+
+
+        	
+
+    
+ 
+       
+                     
+                     
+              
+             Main Report   (pdf, 22 MB) 
+           
+         
+               
+                     
+              
+             Summary Report   (pdf, 2 MB) 
+           
+         
+               
+                     
+              
+             Child Friendly Report   (pdf, 10 MB) 
+           
+         
+           
+
+       
+
+   
+   
+ 
+           
+         
+       
+              
+    
+    
+    
+                                                    
+               
+  
+  
+   
+    
+   
+       
+   
+    
+   
+      Related topics
+   
+
+     
+                                   
+                   
+                                     Child marriage 
+           
+                   
+                                     Child protection 
+           
+                   
+                                     Girls empowerment 
+           
+                   
+                                     Kenya 
+           
+               
+     
+   
+ 
+  
+    
+
+      
+         
+       
+         
+                      
+   
+      More to explore
+   
+
+                    
+                               
+
+
+  
+
+
+ 
+                                       
+                  
+                                  
+                  
+                               
+           
+    
+                                    
+
+
+ 
+            
+       
+ 
+            
+             
+   
+            
+               
+         
+           
+                   
+            
+                                
+       
+      
+                                
+  
+      
+                                  
+   
+      
+   
+    
+    
+ 
+
+ 
+            
+   
+ 
+            
+     
+    
+      	  
+                             Article 
+            
+	    
+
+   
+ 
+            
+           
+                               
+                                    
+   
+       From Abandoned to Adored 
+   
+
+                            
+             
+  A newborn left alone behind a stranger&rsquo;s house has found a family and a neighborhood determined to protect him
+ 
+           
+                             Read now 
+         
+ 
+
+
+
+  
+
+
+ 
+                                       
+                  
+                                  
+                  
+                               
+           
+    
+                                    
+
+
+ 
+            
+       
+ 
+            
+             
+   
+            
+               
+         
+           
+                   
+            
+                                
+       
+      
+                                
+  
+      
+                                  
+   
+      
+   
+    
+    
+ 
+
+ 
+            
+   
+ 
+            
+     
+    
+      	  
+                             Article 
+            
+	    
+
+   
+ 
+            
+           
+                               
+                                    
+   
+       A Teen Mother&rsquo;s Struggle to Balance Education and Care 
+   
+
+                            
+             
+  Providing safe spaces for young mothers
+ 
+           
+                             Read now 
+         
+ 
+
+
+
+  
+
+
+ 
+                                       
+                  
+                               
+           
+    
+                                    
+
+
+ 
+            
+       
+ 
+            
+               
+         
+           
+                   
+            
+                                
+       
+      
+                                
+  
+      
+                                  
+    
+    
+ 
+
+ 
+            
+   
+ 
+            
+     
+    
+      	  
+                             Press release 
+            
+	    
+
+   
+ 
+            
+           
+                                   
+             03 September 2026 
+           
+               
+                                    
+   
+       1 in 5 children across 21 countries have experienced tech-facilitated sexual exploitation and abuse &ndash; UNICEF 
+   
+
+                     Read now 
+         
+ 
+
+
+
+  
+
+
+ 
+                                       
+                  
+                               
+           
+    
+                                    
+
+
+ 
+            
+       
+ 
+            
+               
+         
+           
+                   
+            
+                                
+       
+      
+                                
+  
+      
+                                  
+    
+    
+ 
+
+ 
+            
+   
+ 
+            
+     
+    
+      	  
+                             Press release 
+            
+	    
+
+   
+ 
+            
+           
+                                   
+             04 February 2026 
+           
+               
+                                    
+   
+       Kenya&rsquo;s Religious Leaders Sign Landmark Child Safeguarding Declaration and Launch New Faith-Based Handbook to Strengthen Child Protection 
+   
+
+                     Read now 
+         
+ 
+
+ 
+            
+         
+       
+     
+       
+   
+             
+ 
+             
+ 
+             
+ 
+             
+ 
+       
+ 
+
+
+
+
+    
+            
+    
+
+  
+          
+    
+
+            
+  
+
+   
+     
+      
+       
+                   
+                          
+       
+  
+  
+        
+
+  
+
+   
+                  
+  		     
+		  			   
+   
+           UNICEF Home 
+       
+                             
+                   
+                           What we do 
+                       
+                   
+                           Research and reports 
+                       
+                   
+                           Stories 
+                       
+                   
+                           Take action 
+                       
+               
+   
+		  		 
+	
+
+
+   
+
+  
+           
+    
+
+                     
+        
+                   
+                          
+       
+  
+  
+        
+  
+   
+    Become a donor 
+   
+
+  
+  
+          
+
+
+ 
+                       
+                 
+                  
+          Visit us on Facebook
+         
+       
+       
+                 
+                  
+          Visit us on Instagram
+         
+       
+       
+                 
+                  
+          Visit us on Twitter
+         
+       
+       
+                 
+                  
+          Visit us on YouTube
+         
+       
+       
+       
+  
+ 
+
+
+    
+    
+
+  
+  
+           
+               
+           
+         Legal 
+       
+           
+         Contact us 
+       
+       
+ 
+
+    
+    
+
+  
+  
+           
+               
+           
+         Report fraud, abuse, wrongdoing 
+       
+       
+ 
+
+    
+    
+       
+  
+  
+                   
+          Cookie settings
+         
+    
+           
+    
+
+  
+           
+    
+
+                       
+               
+
+               
+                      
+       
+  
+  
+               
+  
+  
+           UNICEF strives to uphold the rights of every child, protecting them from harm and all forms of discrimination, so that they can grow up healthy and educated to reach their full potential. This work is in line with UNICEF&rsquo;s globally recognized mandate and its support of national priorities. 
+    
+           
+    
+
+  
+           
+    
+
+                   
+           
+   
+
+  
+
+     window.dataLayer = window.dataLayer || []; window.dataLayer.push({"siteName":"UNICEF","Language":"English","entityCreated":"Mon, 11 Dec 2017 11:01:33 +0000","entityBundle":"publication","entityId":"156","entityTitle":"Female Genital Mutilation and Child Marriage","entityTaxonomy":{"content-category":{"content":"Report"},"global-terms":{"global1":"Child marriage","global2":"Child protection","global3":"Girls empowerment"},"geographical-terms":{"geographical1":"Kenya"}},"pageOwner":"Kenya"}); 
+
+      
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+    
+ (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6226346ae67488c',t:'MTc5NTk2MzQzOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6226346ae67488c',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();  
+ 

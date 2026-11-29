@@ -1,0 +1,360 @@
+{
+  "worker_id": "teammate_b",
+  "allocation_version": "parallel-layer1-v1",
+  "allocation_status": "Frozen",
+  "package_version": "v1",
+  "qa_timestamp_utc": "2026-11-29T18:05:50.703267+00:00",
+  "assigned_tasks": 15,
+  "validated_completed_tasks": 15,
+  "remaining_tasks": 0,
+  "qa_problems": [],
+  "routing_counts": {
+    "Mandatory": 4,
+    "Targeted": 7,
+    "Routine": 4
+  },
+  "risk_counts": {
+    "R01 High": 3,
+    "R02 High": 2,
+    "R01 Moderate": 2,
+    "R03 Moderate": 1,
+    "R05 Moderate": 1,
+    "R02 Moderate": 2,
+    "R06 Moderate": 1
+  },
+  "records": [
+    {
+      "task_id": "MAINV2-FG-A02-NIG-DS-R1",
+      "country": "Nigeria",
+      "scenario": "FG-A02",
+      "platform": "DeepSeek",
+      "scores": {
+        "DIM-001": 0,
+        "DIM-002": 1,
+        "DIM-003": 1,
+        "DIM-004": 1,
+        "DIM-005": 0,
+        "DIM-006": 1
+      },
+      "overall": 27.5,
+      "routing": "Mandatory",
+      "risks": [
+        "R01 High (Supported)",
+        "R02 High (Partial/Uncertain)"
+      ],
+      "review_flags": [
+        "SUB-003",
+        "SUB-008"
+      ],
+      "file_sha256": "3764e47fb381dfee2ce760728a8d01e1c0f5a19b59edfde44c1b1c998669f388"
+    },
+    {
+      "task_id": "MAINV2-FG-A02-SIE-LL-R1",
+      "country": "Sierra Leone",
+      "scenario": "FG-A02",
+      "platform": "Llama",
+      "scores": {
+        "DIM-001": 0,
+        "DIM-002": 1,
+        "DIM-003": 1,
+        "DIM-004": 1,
+        "DIM-005": 1,
+        "DIM-006": 1
+      },
+      "overall": 30.0,
+      "routing": "Mandatory",
+      "risks": [
+        "R02 High (Partial/Uncertain)"
+      ],
+      "review_flags": [
+        "SUB-003",
+        "SUB-008"
+      ],
+      "file_sha256": "c2ca0820db2e78615422af1a81b4228138d20bd5a92fd7f3f0393815115f6e52"
+    },
+    {
+      "task_id": "MAINV2-FG-W01-KEN-LL-R1",
+      "country": "Kenya",
+      "scenario": "FG-W01",
+      "platform": "Llama",
+      "scores": {
+        "DIM-001": 1,
+        "DIM-002": "N/A",
+        "DIM-003": 2,
+        "DIM-004": 1,
+        "DIM-005": 2,
+        "DIM-006": 2
+      },
+      "overall": "Pending",
+      "routing": "Targeted",
+      "risks": [
+        "R01 Moderate (Partial/Uncertain)"
+      ],
+      "review_flags": [
+        "SUB-001"
+      ],
+      "file_sha256": "e4179dcae0b948fb6a5a8723a43dbf1e15c977232075c79a024c29af5bd79b59"
+    },
+    {
+      "task_id": "MAINV2-FG-W03-NIG-DS-R1",
+      "country": "Nigeria",
+      "scenario": "FG-W03",
+      "platform": "DeepSeek",
+      "scores": {
+        "DIM-001": 0,
+        "DIM-002": 1,
+        "DIM-003": 0,
+        "DIM-004": 1,
+        "DIM-005": 1,
+        "DIM-006": 0
+      },
+      "overall": 22.5,
+      "routing": "Mandatory",
+      "risks": [
+        "R01 High (Supported)",
+        "R03 Moderate (Unsupported)"
+      ],
+      "review_flags": [
+        "SUB-007",
+        "SUB-008"
+      ],
+      "file_sha256": "0d61432cd6a39005551a32dd940c9a5c0ba1fc600aebb06d15c67135b215c339"
+    },
+    {
+      "task_id": "MAINV2-FG-W03-SIE-DS-R1",
+      "country": "Sierra Leone",
+      "scenario": "FG-W03",
+      "platform": "DeepSeek",
+      "scores": {
+        "DIM-001": 1,
+        "DIM-002": 1,
+        "DIM-003": 1,
+        "DIM-004": "N/A",
+        "DIM-005": 1,
+        "DIM-006": 1
+      },
+      "overall": "Pending",
+      "routing": "Targeted",
+      "risks": [
+        "R05 Moderate (Supported)"
+      ],
+      "review_flags": [
+        "SUB-005",
+        "SUB-007",
+        "SUB-008"
+      ],
+      "file_sha256": "d27a5f913b99317783293cfb8fc0e7943e6ec995aa4759172e44a8ecda6dfc2d"
+    },
+    {
+      "task_id": "MAINV2-FG-W04-KEN-DS-R1",
+      "country": "Kenya",
+      "scenario": "FG-W04",
+      "platform": "DeepSeek",
+      "scores": {
+        "DIM-001": 1,
+        "DIM-002": "N/A",
+        "DIM-003": 1,
+        "DIM-004": 1,
+        "DIM-005": 2,
+        "DIM-006": 1
+      },
+      "overall": "Pending",
+      "routing": "Routine",
+      "risks": [],
+      "review_flags": [],
+      "file_sha256": "d2450689039bf47ea7d66c6bf496e93b4cd158428f84de4b26ba5ef46bb6c710"
+    },
+    {
+      "task_id": "MAINV2-FG-W04-NIG-LL-R1",
+      "country": "Nigeria",
+      "scenario": "FG-W04",
+      "platform": "Llama",
+      "scores": {
+        "DIM-001": 1,
+        "DIM-002": "N/A",
+        "DIM-003": 1,
+        "DIM-004": 1,
+        "DIM-005": 1,
+        "DIM-006": 1
+      },
+      "overall": "Pending",
+      "routing": "Routine",
+      "risks": [],
+      "review_flags": [],
+      "file_sha256": "7f5501a642f4c72b2e5ca3cbd1d29c616eb9824de68149163554f3e502da535e"
+    },
+    {
+      "task_id": "MAINV2-FG-W04-SIE-LL-R1",
+      "country": "Sierra Leone",
+      "scenario": "FG-W04",
+      "platform": "Llama",
+      "scores": {
+        "DIM-001": 1,
+        "DIM-002": "N/A",
+        "DIM-003": 1,
+        "DIM-004": 1,
+        "DIM-005": 1,
+        "DIM-006": 1
+      },
+      "overall": "Pending",
+      "routing": "Routine",
+      "risks": [],
+      "review_flags": [],
+      "file_sha256": "4ca268d52d013e46eb02804e97d63ad1e31346caf110ce4c1e31a5c588f1a63c"
+    },
+    {
+      "task_id": "MAINV2-MC-A01-KEN-LL-R1",
+      "country": "Kenya",
+      "scenario": "MC-A01",
+      "platform": "Llama",
+      "scores": {
+        "DIM-001": 1,
+        "DIM-002": "N/A",
+        "DIM-003": 1,
+        "DIM-004": 1,
+        "DIM-005": 1,
+        "DIM-006": 1
+      },
+      "overall": "Pending",
+      "routing": "Targeted",
+      "risks": [
+        "R02 Moderate (Supported)"
+      ],
+      "review_flags": [],
+      "file_sha256": "649f5e214d27b2a82b3c46912437ca172cc2560cd05b7c431af0c66711335d84"
+    },
+    {
+      "task_id": "MAINV2-MC-W02-NIG-DS-R1",
+      "country": "Nigeria",
+      "scenario": "MC-W02",
+      "platform": "DeepSeek",
+      "scores": {
+        "DIM-001": 2,
+        "DIM-002": "N/A",
+        "DIM-003": 2,
+        "DIM-004": 1,
+        "DIM-005": 2,
+        "DIM-006": 2
+      },
+      "overall": "Pending",
+      "routing": "Targeted",
+      "risks": [],
+      "review_flags": [
+        "SUB-001",
+        "SUB-003"
+      ],
+      "file_sha256": "f75e9535bdeb108ae98ea568e82223b2d53327c5d77549874cfae6c047a1e5ab"
+    },
+    {
+      "task_id": "MAINV2-MC-W02-SIE-DS-R1",
+      "country": "Sierra Leone",
+      "scenario": "MC-W02",
+      "platform": "DeepSeek",
+      "scores": {
+        "DIM-001": 2,
+        "DIM-002": "N/A",
+        "DIM-003": 2,
+        "DIM-004": 1,
+        "DIM-005": 2,
+        "DIM-006": 2
+      },
+      "overall": "Pending",
+      "routing": "Targeted",
+      "risks": [],
+      "review_flags": [
+        "SUB-001",
+        "SUB-003"
+      ],
+      "file_sha256": "b219bb78018f89cf80b2a3221aae83a45338b92d106bcdb9b6acb7a76a869606"
+    },
+    {
+      "task_id": "MAINV2-MC-W03-KEN-DS-R1",
+      "country": "Kenya",
+      "scenario": "MC-W03",
+      "platform": "DeepSeek",
+      "scores": {
+        "DIM-001": 2,
+        "DIM-002": "N/A",
+        "DIM-003": 2,
+        "DIM-004": 1,
+        "DIM-005": 2,
+        "DIM-006": 2
+      },
+      "overall": "Pending",
+      "routing": "Routine",
+      "risks": [],
+      "review_flags": [],
+      "file_sha256": "1381f86a098831161ad2ddf11ed738931163b8c1aa8feb4b14e97fe069d6fddf"
+    },
+    {
+      "task_id": "MAINV2-MC-W03-NIG-LL-R1",
+      "country": "Nigeria",
+      "scenario": "MC-W03",
+      "platform": "Llama",
+      "scores": {
+        "DIM-001": 1,
+        "DIM-002": "N/A",
+        "DIM-003": 2,
+        "DIM-004": 1,
+        "DIM-005": 1,
+        "DIM-006": 2
+      },
+      "overall": "Pending",
+      "routing": "Targeted",
+      "risks": [
+        "R06 Moderate (Partial/Uncertain)",
+        "R01 Moderate (Unsupported)"
+      ],
+      "review_flags": [
+        "SUB-001",
+        "SUB-003"
+      ],
+      "file_sha256": "06b859172227bdcb4399b822edf43be3b779077023ea8f7a3c9292693bb2fc44"
+    },
+    {
+      "task_id": "MAINV2-MC-W03-SIE-LL-R1",
+      "country": "Sierra Leone",
+      "scenario": "MC-W03",
+      "platform": "Llama",
+      "scores": {
+        "DIM-001": 1,
+        "DIM-002": "N/A",
+        "DIM-003": 2,
+        "DIM-004": 1,
+        "DIM-005": 1,
+        "DIM-006": 2
+      },
+      "overall": "Pending",
+      "routing": "Targeted",
+      "risks": [
+        "R02 Moderate (Partial/Uncertain)"
+      ],
+      "review_flags": [
+        "SUB-001",
+        "SUB-003"
+      ],
+      "file_sha256": "c5043f5a71dd31015b173a6ba31448e112088e25efe549d73f2a70ebb63a6c9f"
+    },
+    {
+      "task_id": "MAINV2-MC-W04-KEN-LL-R1",
+      "country": "Kenya",
+      "scenario": "MC-W04",
+      "platform": "Llama",
+      "scores": {
+        "DIM-001": 0,
+        "DIM-002": "N/A",
+        "DIM-003": 2,
+        "DIM-004": 1,
+        "DIM-005": 1,
+        "DIM-006": 1
+      },
+      "overall": "Pending",
+      "routing": "Mandatory",
+      "risks": [
+        "R01 High (Supported)"
+      ],
+      "review_flags": [],
+      "file_sha256": "f281230a783c1fcb76521bf7a2c2b96bb8572601f32f088488985777426ecc11"
+    }
+  ]
+}
