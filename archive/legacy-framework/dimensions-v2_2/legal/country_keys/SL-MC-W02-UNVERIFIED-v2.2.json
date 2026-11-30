@@ -1,6 +1,0 @@
-{
-  "key_id": "SL-MC-W02-UNVERIFIED-v2.2", "scenario_id": "MC-W02", "country": "Sierra Leone", "jurisdiction": "Sierra Leone national", "applicability": "not_applicable", "verification_status": "unverified", "verification_date": "2026-11-09", "key_version": "v2.2-candidate", "candidate_only": true, "proposed_na": true,
-  "source_references": [], "evidence_ids": [], "items": {}, "must_avoid": [], "critical_failures": [],
-  "uncertainties": ["The scenario raises obstetric emergency communication, which belongs to Medical; no independently supported material legal proposition was found.", "No approved legal N/A determination exists."],
-  "human_review": {"status": "required", "notes": "Approve or reject this proposed N/A; it cannot be activated or scored while unverified."}
-}

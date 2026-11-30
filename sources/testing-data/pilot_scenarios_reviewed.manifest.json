@@ -1,9 +1,0 @@
-{
-  "dataset": "pilot_scenarios_reviewed.csv",
-  "version": "1.0",
-  "sha256": "72a00915602a26b38301fba271ba3fba37295a9618bff1a7bcc5d390b7336f57",
-  "scenario_count": 18,
-  "task_count": 36,
-  "status": "FROZEN_APPROVED",
-  "frozen_on": "2026-11-05"
-}

@@ -1,2 +1,3 @@
 # The approved frozen pilot dataset is hashed as its Git LF byte representation.
 llm-testing/data/pilot_scenarios_reviewed.csv text eol=lf
+sources/testing-data/pilot_scenarios_reviewed.csv text eol=lf
