@@ -1,0 +1,30 @@
+{
+  "dataset_version": "UNICC Final RC2 Candidate / snapshot-003",
+  "aggregate_record_counts": {
+    "evaluated_responses": 72,
+    "scoring_rationales": 504,
+    "validation_findings": 198,
+    "preliminary_risk_records": 109,
+    "preliminary_critical_failure_candidates": 49,
+    "confirmed_risk_findings": 0
+  },
+  "framework_version": "v2.2",
+  "validation_methodology": {
+    "independent_ai_validation": "Blind assessment followed by semantic comparison",
+    "structurally_validated_responses": 72,
+    "semantically_validated_responses": 72,
+    "human_review": "None conducted",
+    "methodological_deviation": "Finalized by the team. No external methodological approval is required."
+  },
+  "aggregate_qa_results": {
+    "checks_run": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  "approved_artifacts": [
+    {
+      "name": "validation_consolidation_summary.md",
+      "sha256": "fc55f72777b3f579ea96d0811acc6570346e21fb242560caa2d8f0ee011de35d"
+    }
+  ]
+}

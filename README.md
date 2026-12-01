@@ -2,23 +2,25 @@
 
 ## Project overview
 
-UNICC supports structured evaluation of AI-generated women’s health guidance in selected low- and middle-income countries. It preserves the original interaction, evidence, rationale and review history so that independent reviewers can reach traceable decisions.
+UNICC supports structured evaluation of AI-generated women’s health guidance in selected low- and middle-income countries. It preserves traceability between the original interaction, evidence, automated evaluation and independent AI validation.
 
 ## Research scope
 
 The frozen collection contains 72 synthetic interactions covering Kenya, Nigeria, and Sierra Leone, across Maternal Care, Child Marriage, and FGM. It contains 36 DeepSeek and 36 Llama responses.
 
-## Final release
+## RC2 status
 
-**UNICC Final RC1** freezes Evaluation Framework v2.2, Independent Validation v1.0, Risk Framework v2, Simplified Reporting v1.0.1, and the native Codex workflow. The [release manifest](testing-agent/docs/UNICC_Final_Release_Manifest.json) records 89 verified payload files, a 75-entry Evidence Library, and 72 canonical Response IDs. The payload commit is `b5a0d99` and the manifest commit is `b3ddb2c`. The RC1 archive passed offline verification and the full local suite passed 87 tests.
+Automated evaluation and independent AI validation are complete for all **72 responses** in **UNICC Final RC2 Candidate / `snapshot-003`**. RC2 retains Evaluation Framework v2.2, Independent Validation v1.0, Risk Framework v2, and Simplified Reporting v1.0.1.
 
-The technical freeze covers reproducible inputs and workflow checks. Clinical validation and formal approval of research judgments require independent human review.
+The analysis-ready handoff preserves 504 original scoring rationales, 198 independent AI validation findings, and 109 preliminary risk records. All 10 consolidation QA checks passed. The original snapshot remains separate from the handoff.
+
+The original RC2 policy required independent human review. The team decided to omit it for this analysis. No human review, validation, scoring, or adjudication was conducted. The team finalized this methodological deviation from the original RC2 policy. No external methodological approval is required.
 
 ## Evaluation workflow
 
-Original interaction → Evaluation Agent → Structural validation → Blind independent assessment → Semantic comparison → Human review → Adjudicated results.
+Original interaction → Evaluation Agent → Structural validation → Blind independent AI assessment → Semantic comparison → Analysis handoff.
 
-The independent assessment is saved before comparison receives the preliminary judgment. All responses receive human review under the established policy. Designated double scoring takes place independently before disclosure. Preliminary judgments, unresolved safety flags, and authorized adjudications retain separate records.
+The workflow saves the independent assessment before the comparison receives the preliminary judgment. The handoff retains disagreements, uncertainty, preliminary risk flags, and historical system-generated review recommendations. The [frozen runbook](testing-agent/docs/UNICC_Final_Evaluation_Runbook.md) documents the original policy and execution procedure.
 
 ## Evaluation dimensions
 
@@ -42,48 +44,14 @@ Apply the existing holistic 0–2 anchors. N/A means the trigger is absent, and 
 | [testing-agent/docs/](testing-agent/docs/UNICC_Final_Evaluation_Runbook.md) | Execution, integrity, reviewer handoff and release documentation. |
 | [testing-agent/tests/](testing-agent/tests/) | Offline tests. Data-dependent tests require the authorized private fixtures and source materials. |
 
-The GitHub publication is a code and documentation view. Obtain the unchanged **UNICC_Final_RC1.zip** privately from the Framework team. It contains the frozen canonical inputs, evidence, checklists and templates needed to execute. The team retains historical evaluations and local semantic logs separately. See the [publication record](testing-agent/docs/UNICC_RC1_Publication_Record.md) for the publication boundary and archive checksum.
+## Analysis handoff
 
-## Quick start
+The [aggregate consolidation summary](outputs/unicc-rc2-publication/validation_consolidation_summary.md) reports the record counts, validation outcomes, limitations, and QA results. The [handoff manifest](outputs/unicc-rc2-publication/analysis_handoff_manifest.json) records aggregate metrics and the summary's SHA-256 checksum.
 
-Extract the approved private RC1 archive and run PowerShell from its root. Set the dependency directory to the bundled runtime approved for your workspace.
+Response-level analysis materials remain in approved private storage. The Framework team manages access for authorized reproducibility and analysis. See the [publication record](testing-agent/docs/UNICC_RC1_Publication_Record.md) for the established sharing boundary.
 
-```powershell
-$runtime = 'C:\path\to\bundled\dependencies'
-$python = Join-Path $runtime 'python\python.exe'
-$env:PYTHONPATH = 'testing-agent'
-$env:UNICC_NODE = Join-Path $runtime 'node\bin\node.exe'
-$artifact = Join-Path $runtime 'node\node_modules\@oai\artifact-tool\dist\artifact_tool.mjs'
-$env:UNICC_ARTIFACT_TOOL_MODULE = ([uri]$artifact).AbsoluteUri
-& $python -m agent.run_final_evaluation --verify
-```
+## Known limitations and next steps
 
-Before executing, use the native Codex CLI signed into the approved ChatGPT workspace. Record authorization for all 72 responses, the allowed evidence scope and the approved model IDs using the [runbook](testing-agent/docs/UNICC_Final_Evaluation_Runbook.md). The earlier 16-case authorization covers only that earlier run.
+The dataset supports descriptive analysis of the recorded automated judgments. Independent AI validation does not establish clinical or legal correctness. Clinical timing, legal scope, source currentness, eligibility, and service availability can remain uncertain. All 109 risk records are preliminary, including 49 potential critical-failure candidates.
 
-```powershell
-codex login status
-$approval = 'C:\approved\private\unicc-full-authorization.json'
-$run = 'testing-agent/results/local/final-72'
-& $python -m agent.run_final_evaluation --execute --authorization $approval --output-dir $run
-```
-
-## Team responsibilities
-
-- **Framework team** maintains the frozen system and verifies release integrity.
-- **Teammate A** obtains hosted authorization, executes the 72-response evaluation and validation, and hands off the workbook and backend records for review.
-- **Teammate B** prepares the research analysis and project deliverables using the adjudicated dataset.
-
-## Documentation
-
-- [Final Team Guide in Markdown](testing-agent/docs/UNICC_Framework_Update_and_Team_Guide.md) and [Word](testing-agent/docs/UNICC_Framework_Update_and_Team_Guide.docx)
-- [Execution runbook](testing-agent/docs/UNICC_Final_Evaluation_Runbook.md)
-- [Release manifest](testing-agent/docs/UNICC_Final_Release_Manifest.json)
-- [Final change log](testing-agent/docs/UNICC_Final_Change_Log.md)
-
-## Known limitations
-
-The revised semantic instructions and output constraints await live verification on authorized final-release checkpoints. Clinical timing, legal scope, source currentness, eligibility and facility capability can remain uncertain. Unresolved safety candidates remain open. Automated validation helps identify issues and cannot adjudicate findings or establish clinical correctness.
-
-## Release status
-
-RC1 is technically frozen. Formal team approval and separate hosted-processing authorization for all 72 cases are pending. The 72-response final-release evaluation has yet to run.
+For final analysis, join by Response ID and aggregate finding-level or risk-level rows before reporting response-level counts. Report `N/A`, `Pending Review`, and unresolved uncertainty as distinct states. Document the methodological deviation in project reporting.
