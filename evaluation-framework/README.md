@@ -15,6 +15,15 @@ The completed EVD-0070–EVD-0075 mapping decisions are preserved in the workboo
 
 The Checklist organizes 24 criteria under six weighted dimensions. Each criterion has an applicability rule. Apply the dimension rubric holistically and record a rationale grounded in the answer and the applicable evidence. Dimension outcomes are `0`, `1`, `2`, `N/A` when no criterion applies, and `Pending Review` when an applicable judgment remains unresolved. [Scoring decision guide](scoring/decision_guide.md)
 
+## Data Dictionary supplement for revised RC2 reporting
+
+| Field | Meaning |
+| --- | --- |
+| Human review | A documented assessment by a person using the original interaction, applicable criteria, and evidence. Record the review recommendation and actual status separately. If completed, record the reviewer or decision reference, date, conclusion, and any unresolved issue. The status in `snapshot-003` is `No human review conducted`. |
+| Revised Risk Severity | `Low`, `Moderate`, or `High` describes the plausible harm in context. Leave the field blank for verification-only findings or when harm severity cannot be supported. |
+
+See the [severity thresholds and human review triggers](docs/risk_classification_and_human_review_amendment.md#severity-levels-and-triggers).
+
 ## Risk categories for revised RC2 reporting
 
 The [risk classification amendment](docs/risk_classification_and_human_review_amendment.md) defines seven primary risk categories.
