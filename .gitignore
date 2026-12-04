@@ -20,6 +20,7 @@ Thumbs.db
 *.tmp
 *.temp
 *.bak
+.tmp-*.json
 
 # Local configuration and personally sensitive collection data
 .env
@@ -30,8 +31,28 @@ local_collection/
 exports/
 merged_collections/
 tmp/
-SEND_THIS_wawb-profile-karoline-he.md
+SEND_THIS_*.md
 testing-agent/local-responses/
 testing-agent/results/local/
+/.codex/*
+!/.codex/config.toml.example
+*.local-authorization.json
+*-authorization.json
+!*-authorization.example.json
+*.credentials.json
+*.tokens.json
+auth.json
+credentials.json
+*.pem
+*.p12
+*.key
+*.log
+
+# Generated outputs and private handoff copies
+/outputs/unicc-final-release/
+/outputs/local/
+/outputs/checkpoints/
+/UNICC-Project-Archive/
+*.inspect.ndjson
 
 # Frozen study inputs are preserved under sources/testing-data/.

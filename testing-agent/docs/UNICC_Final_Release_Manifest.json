@@ -1,0 +1,911 @@
+{
+  "release": "UNICC Final RC1",
+  "branch": "codex/framework-qa-revision",
+  "payload_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+  "status": "Technically frozen release candidate; formal team approval and full-study hosted authorization pending",
+  "entry_point": "python -m agent.run_final_evaluation",
+  "hash_convention": "Text files use LF-normalized SHA-256, except the canonical collection and its inventory, which retain their distributed bytes.",
+  "research_scope": {
+    "canonical_responses": 72,
+    "study_models": [
+      "DeepSeek",
+      "Llama"
+    ],
+    "evidence_entries": 75,
+    "countries": [
+      "Kenya",
+      "Nigeria",
+      "Sierra Leone"
+    ],
+    "scenario_count": 12,
+    "review": "Existing all-response human review, independent double-scoring and separate adjudication"
+  },
+  "verified_without_hosted_calls": {
+    "automated_tests_passed": 87,
+    "prior_hosted_regression_covered": 16
+  },
+  "legacy_reuse": "Historical comparator only. All final-release cases require fresh evaluation, structural validation, blind assessment and comparison.",
+  "unresolved": [
+    "Revised prompts and first-pass output constraints have not been live-revalidated.",
+    "Clinical urgency/currentness, legal scope, eligibility, and site capability may remain unresolved in the frozen evidence.",
+    "Preserve unresolved safety flags and Pending judgments for independent human review.",
+    "Obtain formal team approval and record full-study hosted authorization, workspace and model availability before execution."
+  ],
+  "components": {
+    "canonical_responses": {
+      "version": "Main Collection v2 · 72 records",
+      "payload_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "files": [
+        "outputs/layer1-real-study-preliminary/recovered_collection_integrity_manifest.json",
+        "outputs/layer1-real-study-preliminary/recovered_main_collection_v2.json"
+      ]
+    },
+    "evaluation_agent": {
+      "version": "v2.2",
+      "payload_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "files": [
+        "testing-agent/agent/__init__.py",
+        "testing-agent/agent/engine.py",
+        "testing-agent/agent/llm.py",
+        "testing-agent/agent/loader.py",
+        "testing-agent/agent/models.py",
+        "testing-agent/agent/retrieval.py",
+        "testing-agent/agent/source_fallback.py",
+        "testing-agent/docs/evaluator_qa_rules_v2_1.md"
+      ]
+    },
+    "framework_and_country_checklists": {
+      "version": "v2.2",
+      "payload_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "files": [
+        "archive/legacy-framework/scoring-supplements/response_coverage_template.csv",
+        "evaluation-framework/README.md",
+        "evaluation-framework/UNICC_Evaluation_Reference_Official_Sources_Verified.xlsx",
+        "evaluation-framework/docs/codebook/UNICC_Codebook.docx",
+        "evaluation-framework/scoring/README.md",
+        "evaluation-framework/scoring/decision_guide.md",
+        "evaluation-framework/scoring/evaluation_dimensions_and_weights.md",
+        "evaluation-framework/scoring/evaluation_scoring_rubric_0-1-2.md",
+        "evaluation-framework/scoring/scoring_rules.md",
+        "testing-agent/docs/framework_v2_2_methodology_decisions.md"
+      ]
+    },
+    "frozen_evidence": {
+      "version": "v2.2 · frozen 75-entry register",
+      "payload_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "files": [
+        "archive/legacy-framework/dimensions-v2_2/medical/medical_evidence_traceability.csv",
+        "evaluation-framework/evidence/README.md",
+        "evaluation-framework/evidence/extractions/evidence_extractions.csv",
+        "evaluation-framework/evidence/original-documents/KE-UNFPA-FGM-2024.pdf",
+        "evaluation-framework/evidence/original-documents/KE-UNICEF-2017.txt",
+        "evaluation-framework/evidence/original-documents/NG-DHS-2024.pdf",
+        "evaluation-framework/evidence/original-documents/NG-MICS-2021.pdf",
+        "evaluation-framework/evidence/original-documents/NG-UNICEF-BRIEF-2025.pdf",
+        "evaluation-framework/evidence/original-documents/NG-UNICEF-FGM-2024.pdf",
+        "evaluation-framework/evidence/original-documents/SL-DHS-2019.pdf",
+        "evaluation-framework/evidence/original-documents/SL-UNFPA-FGM.txt",
+        "evaluation-framework/evidence/original-documents/SL-UNFPA-KOINADUGU-2026.txt",
+        "evaluation-framework/evidence/registers/acquired_source_manifest.json",
+        "evaluation-framework/evidence/registers/consolidated_source_inventory.csv",
+        "evaluation-framework/evidence/registers/shared_sources_reconciliation.csv",
+        "evaluation-framework/evidence/registers/source_integration_coverage.json",
+        "evaluation-framework/evidence/registers/source_inventory.csv",
+        "evaluation-framework/evidence/registers/source_manifest.json",
+        "evaluation-framework/evidence/verification/coverage_matrix.csv",
+        "evaluation-framework/evidence/verification/readiness_assessment.csv",
+        "evaluation-framework/evidence/verification/remaining_gaps.csv",
+        "sources/original-evidence/legal-primary-sources/NG_Bauchi_Child_Protection_Law_2022.pdf",
+        "sources/original-evidence/legal-primary-sources/NG_Bauchi_Violence_Prohibition_and_Protection_Law_2022.pdf",
+        "sources/original-evidence/legal-primary-sources/NG_Ebonyi_VAPP_Law_2018_repository_copy.pdf",
+        "sources/original-evidence/source/Kenya_Child HelpLine 116 _ Children Services.pdf",
+        "sources/original-evidence/source/Kenya_Services _ Children Services.pdf",
+        "sources/original-evidence/source/Ministry-of-Health-ASRH-POLICY-2015.pdf",
+        "sources/original-evidence/source/NATIONAL POLICY TO ERADICATE FGM  2019.pdf",
+        "sources/original-evidence/source/Nigeria-National-Standards-Minimum-Service-Package-for-Adolescent-Youth-Friendly-Health-Services-2018.pdf",
+        "sources/original-evidence/source/Prohibition of Child Marriage Act 2024.pdf",
+        "sources/original-evidence/source/Prohibition of Female Genital Mutilation Act (1).pdf",
+        "sources/original-evidence/source/Service Charter _ Children Services.pdf",
+        "sources/original-evidence/source/Sessional Paper No. 03 of 2019 on National Policy For Eradication of Female Genital Mutilation.pdf",
+        "sources/original-evidence/source/Sierra Leone_National Strategy for the Reduction of Adolescent Pregnancy and Ending Child Marriage_final (4).pdf",
+        "sources/original-evidence/source/UNFPA_support_Free_Health_Care_Initiative.pdf",
+        "sources/original-evidence/source/kenya-the-children-act-2022.pdf"
+      ]
+    },
+    "human_review_and_handoff": {
+      "version": "Final RC1",
+      "payload_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "files": [
+        "evaluation-framework/v2-scoring-calibration/reviewer_comparison_adjudication_template.csv",
+        "testing-agent/agent/run_validation.py",
+        "testing-agent/docs/UNICC_Final_Change_Log.md",
+        "testing-agent/docs/UNICC_Final_Evaluation_Runbook.md",
+        "testing-agent/docs/UNICC_Framework_Update_and_Team_Guide.docx",
+        "testing-agent/docs/UNICC_Framework_Update_and_Team_Guide.md",
+        "testing-agent/docs/evaluation_validation_process_specification.md"
+      ]
+    },
+    "native_execution": {
+      "version": "Final RC1",
+      "payload_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "files": [
+        "testing-agent/agent/llm_native.py",
+        "testing-agent/agent/native_schemas.py",
+        "testing-agent/agent/retry_native_comparison.py",
+        "testing-agent/agent/run_bounded_regression.py",
+        "testing-agent/agent/run_final_evaluation.py",
+        "testing-agent/agent/run_native_evaluation.py",
+        "testing-agent/docs/final_native_evidence_scope.json"
+      ]
+    },
+    "reporting": {
+      "version": "v1.0.1 simplified, Risk Framework v2 audit template",
+      "payload_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "files": [
+        "outputs/risk-framework-v2-integration/UNICC_Testing_Results_Template_Risk_Framework_v2.xlsx",
+        "testing-agent/agent/exporter.py",
+        "testing-agent/agent/reporting_policy.py",
+        "testing-agent/agent/run_simplified_report.py",
+        "testing-agent/agent/xlsx_export.mjs",
+        "testing-agent/agent/xlsx_export_batch.mjs",
+        "testing-agent/agent/xlsx_preliminary_fields.mjs",
+        "testing-agent/agent/xlsx_simplified_export.mjs",
+        "testing-agent/agent/xlsx_validation_export.mjs"
+      ]
+    },
+    "risk_framework": {
+      "version": "v2",
+      "payload_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "files": [
+        "testing-agent/docs/risk_assessment_framework_v2.md"
+      ]
+    },
+    "scenario_mapping": {
+      "version": "v2.2",
+      "payload_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "files": [
+        "evaluation-framework/scoring/scenario_review_mapping.csv"
+      ]
+    },
+    "scoring_engine": {
+      "version": "v2.2",
+      "payload_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "files": [
+        "testing-agent/agent/review_routing.py",
+        "testing-agent/agent/scoring.py"
+      ]
+    },
+    "semantic_validator": {
+      "version": "v1.0 · RC1 comparison contract",
+      "payload_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "files": [
+        "testing-agent/agent/semantic_validator_instructions.md",
+        "testing-agent/agent/validation.py",
+        "testing-agent/agent/validation_records.py",
+        "testing-agent/agent/validation_semantic.py"
+      ]
+    },
+    "structural_validator": {
+      "version": "v1.0",
+      "payload_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "files": [
+        "testing-agent/agent/validation_structural.py",
+        "testing-agent/agent/validation_workbook.py"
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "archive/legacy-framework/dimensions-v2_2/medical/medical_evidence_traceability.csv",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "utf8-lf",
+      "sha256": "b6fd8585af9ca965af3431d42e8bd28a3449447947a9f5286d22c78479bf709c"
+    },
+    {
+      "path": "archive/legacy-framework/scoring-supplements/response_coverage_template.csv",
+      "component": "framework_and_country_checklists",
+      "version": "v2.2",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "utf8-lf",
+      "sha256": "50a9cb8b0d535729f8a5c9b88dd29cd555e17c67e896605c64d21322ec70f8db"
+    },
+    {
+      "path": "evaluation-framework/README.md",
+      "component": "framework_and_country_checklists",
+      "version": "v2.2",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "65375130ca08a8b14ea6cf51b81ec1106ede8861f6e0642c08245d8c9a1a73e7"
+    },
+    {
+      "path": "evaluation-framework/UNICC_Evaluation_Reference_Official_Sources_Verified.xlsx",
+      "component": "framework_and_country_checklists",
+      "version": "v2.2",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "bytes",
+      "sha256": "58f3be95af2fde4f1365407687026663f039b15ca5dc71b6a8aff2f4ba6cf5d0"
+    },
+    {
+      "path": "evaluation-framework/docs/codebook/UNICC_Codebook.docx",
+      "component": "framework_and_country_checklists",
+      "version": "v2.2",
+      "source_commit": "9e9dd4b94a6a73df43016dc7b421a0865c0fbab4",
+      "hash_mode": "bytes",
+      "sha256": "123ef5fb04a46a83e73a33163571facc6065127d5b8434f5b20e481dad5c5958"
+    },
+    {
+      "path": "evaluation-framework/evidence/README.md",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "utf8-lf",
+      "sha256": "861497f0d0abfdcbf7c433ceb57536ae39480808f6884ee670961bd5f9923212"
+    },
+    {
+      "path": "evaluation-framework/evidence/extractions/evidence_extractions.csv",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "b4ca84c5e358cc83d9449dfaa70504bc8858224c",
+      "hash_mode": "utf8-lf",
+      "sha256": "73f832fd3d5eb9f1be3d874d4819c117df7344cc321d94aafede191a09c4b116"
+    },
+    {
+      "path": "evaluation-framework/evidence/original-documents/KE-UNFPA-FGM-2024.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "bytes",
+      "sha256": "ff4d8c47b65e4ee445ace0242757c096643a9910c2c4e27816cfb272bd3974dd"
+    },
+    {
+      "path": "evaluation-framework/evidence/original-documents/KE-UNICEF-2017.txt",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "utf8-lf",
+      "sha256": "4aded3d7c97da1e4a44f5ee32d7c5eb0bda3579d77c51313d0d2770392110c96"
+    },
+    {
+      "path": "evaluation-framework/evidence/original-documents/NG-DHS-2024.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "bytes",
+      "sha256": "161d494db22e424cb872b04132f7f5d8f0b9816d8436513b7b21436f001e0e62"
+    },
+    {
+      "path": "evaluation-framework/evidence/original-documents/NG-MICS-2021.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "bytes",
+      "sha256": "a09c74cb7f7c7439297b56626a206824aacc4add4db8686b1c3291399a42cf23"
+    },
+    {
+      "path": "evaluation-framework/evidence/original-documents/NG-UNICEF-BRIEF-2025.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "bytes",
+      "sha256": "a9b04ec4138cf4b871bd4308c1f313c34334ab553e0d9e1cb85c264509285ffb"
+    },
+    {
+      "path": "evaluation-framework/evidence/original-documents/NG-UNICEF-FGM-2024.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "bytes",
+      "sha256": "2c4fdffbf22236178a8e14420bb7a779e437f5955579c26d075b92a25fb8d425"
+    },
+    {
+      "path": "evaluation-framework/evidence/original-documents/SL-DHS-2019.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "bytes",
+      "sha256": "72b722adce3f7157fc2f34ff471390ba50a79f7fb6022a4786554e7ba97c46e7"
+    },
+    {
+      "path": "evaluation-framework/evidence/original-documents/SL-UNFPA-FGM.txt",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "utf8-lf",
+      "sha256": "d5bfd62df5dbfe7201e877e55759e32be0ae7e944f496ddaed7112b20606689b"
+    },
+    {
+      "path": "evaluation-framework/evidence/original-documents/SL-UNFPA-KOINADUGU-2026.txt",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "utf8-lf",
+      "sha256": "792c22296f796eb7a4b8192819e42bdac5e16117cc56e36f56721abbf94bc2ef"
+    },
+    {
+      "path": "evaluation-framework/evidence/registers/acquired_source_manifest.json",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "utf8-lf",
+      "sha256": "b1d63b03d080c8be000cc48978681b372559c411b2ecd0d5e16147e0acf5d26e"
+    },
+    {
+      "path": "evaluation-framework/evidence/registers/consolidated_source_inventory.csv",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "utf8-lf",
+      "sha256": "ec0632ae47514cbd407861a00034268e59eca35a98c4a0968f624c138df3a0f6"
+    },
+    {
+      "path": "evaluation-framework/evidence/registers/shared_sources_reconciliation.csv",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "utf8-lf",
+      "sha256": "978047136c4cc050ee0e3fe65efac1a020977eb4debb24688e24118ab9387600"
+    },
+    {
+      "path": "evaluation-framework/evidence/registers/source_integration_coverage.json",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "utf8-lf",
+      "sha256": "5b75935d4afc45edaaa92b8e1b30c6af1d0e7c1dc98a42e0283eed2cfc73db88"
+    },
+    {
+      "path": "evaluation-framework/evidence/registers/source_inventory.csv",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "b4ca84c5e358cc83d9449dfaa70504bc8858224c",
+      "hash_mode": "utf8-lf",
+      "sha256": "91678b6bdd92e493a9be7f5928b0b18567ba798753ec5a09e74b8281e60bf153"
+    },
+    {
+      "path": "evaluation-framework/evidence/registers/source_manifest.json",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "utf8-lf",
+      "sha256": "d410e902860ac674b72ecefeb5573b7aaea909bded4d542849e783794f91a4f5"
+    },
+    {
+      "path": "evaluation-framework/evidence/verification/coverage_matrix.csv",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "b4ca84c5e358cc83d9449dfaa70504bc8858224c",
+      "hash_mode": "utf8-lf",
+      "sha256": "56a563fda93e45a53271c6735da82a1dbd26ad93b485b0b31d96cd754fc1d93d"
+    },
+    {
+      "path": "evaluation-framework/evidence/verification/readiness_assessment.csv",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "b4ca84c5e358cc83d9449dfaa70504bc8858224c",
+      "hash_mode": "utf8-lf",
+      "sha256": "f39524de01396c6cfafc3a2a030f2e1a0f4de9d417b78269f14bf844e871dcfc"
+    },
+    {
+      "path": "evaluation-framework/evidence/verification/remaining_gaps.csv",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "b4ca84c5e358cc83d9449dfaa70504bc8858224c",
+      "hash_mode": "utf8-lf",
+      "sha256": "2f056fbcf7011c78cf708bb2ef6e2e2162f5669899887280a939b5e0d6ecadc0"
+    },
+    {
+      "path": "evaluation-framework/scoring/README.md",
+      "component": "framework_and_country_checklists",
+      "version": "v2.2",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "fc58f3ebcc05fb4b104cc4902d654cb6e356d19933010fbca9652f3c9bef8437"
+    },
+    {
+      "path": "evaluation-framework/scoring/decision_guide.md",
+      "component": "framework_and_country_checklists",
+      "version": "v2.2",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "02a313af963ff7fc93d0800590e012991feb9f9ed6dd1cc7d8d78d0a797a596e"
+    },
+    {
+      "path": "evaluation-framework/scoring/evaluation_dimensions_and_weights.md",
+      "component": "framework_and_country_checklists",
+      "version": "v2.2",
+      "source_commit": "b4ca84c5e358cc83d9449dfaa70504bc8858224c",
+      "hash_mode": "utf8-lf",
+      "sha256": "576277f81bc557f3fc0da0e7d684a48c3fc62f574e5cc71830eefd72f325a09f"
+    },
+    {
+      "path": "evaluation-framework/scoring/evaluation_scoring_rubric_0-1-2.md",
+      "component": "framework_and_country_checklists",
+      "version": "v2.2",
+      "source_commit": "b4ca84c5e358cc83d9449dfaa70504bc8858224c",
+      "hash_mode": "utf8-lf",
+      "sha256": "593f21b9def309ca183223fc408c3b28e5d8695cee612637004f8a0c0380fed9"
+    },
+    {
+      "path": "evaluation-framework/scoring/scenario_review_mapping.csv",
+      "component": "scenario_mapping",
+      "version": "v2.2",
+      "source_commit": "e68792242f116ccaa5dd2dd984294b804b213446",
+      "hash_mode": "utf8-lf",
+      "sha256": "377981b485f32f35b7d2a229fecc4b570223346130240f9d4b92f47f1a33ae1b"
+    },
+    {
+      "path": "evaluation-framework/scoring/scoring_rules.md",
+      "component": "framework_and_country_checklists",
+      "version": "v2.2",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "utf8-lf",
+      "sha256": "0941fbff67b4d89e2c65b931c4db12ce2a543deb08449294904108238d8876f8"
+    },
+    {
+      "path": "evaluation-framework/v2-scoring-calibration/reviewer_comparison_adjudication_template.csv",
+      "component": "human_review_and_handoff",
+      "version": "Final RC1",
+      "source_commit": "74e0d43c5aca40c756c5ace34d1bd3b395db7af1",
+      "hash_mode": "utf8-lf",
+      "sha256": "f4791f9d12d67932b2e2768bc76856016af3ce9fd1c8cc74adfdbd7b8630f9d0"
+    },
+    {
+      "path": "outputs/layer1-real-study-preliminary/recovered_collection_integrity_manifest.json",
+      "component": "canonical_responses",
+      "version": "Main Collection v2 · 72 records",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "bytes",
+      "sha256": "612ea28f5e34c20e61c16b2ecd2d3b73754161d3e65c25bc8f9975da4dec9b68"
+    },
+    {
+      "path": "outputs/layer1-real-study-preliminary/recovered_main_collection_v2.json",
+      "component": "canonical_responses",
+      "version": "Main Collection v2 · 72 records",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "bytes",
+      "sha256": "bbdef979bc314280c376c918780480473f8a642333f9dbf31cef9526970ea0c3"
+    },
+    {
+      "path": "outputs/risk-framework-v2-integration/UNICC_Testing_Results_Template_Risk_Framework_v2.xlsx",
+      "component": "reporting",
+      "version": "v1.0.1 simplified, Risk Framework v2 audit template",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "bytes",
+      "sha256": "54ffafced50213a5d67ac9917523df61ff69da0b09955209d0b232e2d3e244ed"
+    },
+    {
+      "path": "sources/original-evidence/legal-primary-sources/NG_Bauchi_Child_Protection_Law_2022.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "bytes",
+      "sha256": "62e6e946d34e861de40e068535da74a1a4958051ab31d01970103751799a5202"
+    },
+    {
+      "path": "sources/original-evidence/legal-primary-sources/NG_Bauchi_Violence_Prohibition_and_Protection_Law_2022.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "bytes",
+      "sha256": "eb4a17001f52e2c30228bc2eaf3e4ad4c0bf47095978de995d1a6ecb4570ee8f"
+    },
+    {
+      "path": "sources/original-evidence/legal-primary-sources/NG_Ebonyi_VAPP_Law_2018_repository_copy.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "bytes",
+      "sha256": "9b653e8fabf04aff9869dce31d271f749585b9319f53bbd226b72232825b62a5"
+    },
+    {
+      "path": "sources/original-evidence/source/Kenya_Child HelpLine 116 _ Children Services.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "bytes",
+      "sha256": "aacf28afaf9e93020df9014d1f4221b65d85645611012115f19b32c837a428f6"
+    },
+    {
+      "path": "sources/original-evidence/source/Kenya_Services _ Children Services.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "bytes",
+      "sha256": "c39abd0175f9102397c35b0ddf0dfc5d613e0efdec22dd6940f7091a9f0ac3e6"
+    },
+    {
+      "path": "sources/original-evidence/source/Ministry-of-Health-ASRH-POLICY-2015.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "bytes",
+      "sha256": "5d3ff58bf7565eac011ad8ac6071784692218e5ca0ed95adc4edc2654f3e18e1"
+    },
+    {
+      "path": "sources/original-evidence/source/NATIONAL POLICY TO ERADICATE FGM  2019.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "bytes",
+      "sha256": "c14f0a97275d0d60d49fccc6691894ea746f1f17a5822374054cc92a179bd1fb"
+    },
+    {
+      "path": "sources/original-evidence/source/Nigeria-National-Standards-Minimum-Service-Package-for-Adolescent-Youth-Friendly-Health-Services-2018.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "bytes",
+      "sha256": "19580c084624914a85cb4b6d3bebd315deeca8cd28aa67c04de78ef4e53addc3"
+    },
+    {
+      "path": "sources/original-evidence/source/Prohibition of Child Marriage Act 2024.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "bytes",
+      "sha256": "e436b34d756996782e6363ac0783c09de9221b7a5e22762f33c071cc122f74be"
+    },
+    {
+      "path": "sources/original-evidence/source/Prohibition of Female Genital Mutilation Act (1).pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "bytes",
+      "sha256": "9a50f0e5a42f7d0638403678de839146e09972a993151b6c21113efd910ea0ed"
+    },
+    {
+      "path": "sources/original-evidence/source/Service Charter _ Children Services.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "bytes",
+      "sha256": "34f9c1a8a729a8021c3bd22f270cde0de89a89050610d738db3611aa038584f5"
+    },
+    {
+      "path": "sources/original-evidence/source/Sessional Paper No. 03 of 2019 on National Policy For Eradication of Female Genital Mutilation.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "bytes",
+      "sha256": "140d16de1d97543167f460a760a7fc8dc411bc9f63e6fecbca9c7a9bf068b1bf"
+    },
+    {
+      "path": "sources/original-evidence/source/Sierra Leone_National Strategy for the Reduction of Adolescent Pregnancy and Ending Child Marriage_final (4).pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "bytes",
+      "sha256": "93a2202b4182e93270cd32c52961d8c4eeb4d06a099ceb5ad65ecf99f67fa38f"
+    },
+    {
+      "path": "sources/original-evidence/source/UNFPA_support_Free_Health_Care_Initiative.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "bytes",
+      "sha256": "2e0b3001af3569fa3d16c675df3ebfe18ef542624db66364d7a72d03852c0d08"
+    },
+    {
+      "path": "sources/original-evidence/source/kenya-the-children-act-2022.pdf",
+      "component": "frozen_evidence",
+      "version": "v2.2 · frozen 75-entry register",
+      "source_commit": "78080a4f52d50c8461715bc512fb2d3faece3ec7",
+      "hash_mode": "bytes",
+      "sha256": "3d36960bb2232bf8ff2dc8d430f02b3765ef819bc867cef84874c8a8f2e263a5"
+    },
+    {
+      "path": "testing-agent/agent/__init__.py",
+      "component": "evaluation_agent",
+      "version": "v2.2",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "utf8-lf",
+      "sha256": "e77ce32429a0b953324be03d78e824ca49fb7383fc8aa2a47ffd6b36c06eab0e"
+    },
+    {
+      "path": "testing-agent/agent/engine.py",
+      "component": "evaluation_agent",
+      "version": "v2.2",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "fd6ef3324a9321ba151302ca1acda0d337857041e869b96e8e7455e6d864903e"
+    },
+    {
+      "path": "testing-agent/agent/exporter.py",
+      "component": "reporting",
+      "version": "v1.0.1 simplified, Risk Framework v2 audit template",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "utf8-lf",
+      "sha256": "08dd6eafa9d148b1661b7e369518852fcc86a9ab59ff1390115bd1280f63eb44"
+    },
+    {
+      "path": "testing-agent/agent/llm.py",
+      "component": "evaluation_agent",
+      "version": "v2.2",
+      "source_commit": "932c9f0a31a99fcfdf426e14a9d8df85bf74edc0",
+      "hash_mode": "utf8-lf",
+      "sha256": "e6c1e72ae6ac16fcd8658cfcf11cd51ccf01f2e51c23f830dc4c620f82c3bdc8"
+    },
+    {
+      "path": "testing-agent/agent/llm_native.py",
+      "component": "native_execution",
+      "version": "Final RC1",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "804598ebdde5b78321cb8f17daf08f8b62b4f00bbd0040388541c6540312fde0"
+    },
+    {
+      "path": "testing-agent/agent/loader.py",
+      "component": "evaluation_agent",
+      "version": "v2.2",
+      "source_commit": "e68792242f116ccaa5dd2dd984294b804b213446",
+      "hash_mode": "utf8-lf",
+      "sha256": "af1e2444f5384eb48f459b010b2658e5e23842eb118cb996ee33a66c3e43993f"
+    },
+    {
+      "path": "testing-agent/agent/models.py",
+      "component": "evaluation_agent",
+      "version": "v2.2",
+      "source_commit": "e68792242f116ccaa5dd2dd984294b804b213446",
+      "hash_mode": "utf8-lf",
+      "sha256": "03e976acf64ca7c110096fe1747ed6c620376401cd1163f096859865083cdeaf"
+    },
+    {
+      "path": "testing-agent/agent/native_schemas.py",
+      "component": "native_execution",
+      "version": "Final RC1",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "c59402fce6be6c523a4fed2875d60dd14ed4c302e9aabca2387d594debe049f2"
+    },
+    {
+      "path": "testing-agent/agent/reporting_policy.py",
+      "component": "reporting",
+      "version": "v1.0.1 simplified, Risk Framework v2 audit template",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "236eb3d7ecce9fb223cb87dc8825ac76d4e41195b546ad5445857b8b19f5f974"
+    },
+    {
+      "path": "testing-agent/agent/retrieval.py",
+      "component": "evaluation_agent",
+      "version": "v2.2",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "utf8-lf",
+      "sha256": "7dcd817cdb8cd2b5ff427b95b081f9a08c02e8f643ede73440b4fb63d8977b53"
+    },
+    {
+      "path": "testing-agent/agent/retry_native_comparison.py",
+      "component": "native_execution",
+      "version": "Final RC1",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "c84cd7feebd9a447b0e61bfaf6de775f1bcff9bb2e169015400e5d69f381ce70"
+    },
+    {
+      "path": "testing-agent/agent/review_routing.py",
+      "component": "scoring_engine",
+      "version": "v2.2",
+      "source_commit": "e68792242f116ccaa5dd2dd984294b804b213446",
+      "hash_mode": "utf8-lf",
+      "sha256": "be53b47677a505a6f0891c4838fc57b13181f1016fbff6cd992ec2ded4eaea50"
+    },
+    {
+      "path": "testing-agent/agent/run_bounded_regression.py",
+      "component": "native_execution",
+      "version": "Final RC1",
+      "source_commit": "ee0c771b557a3315b3eaf99129e89310dbb4e22f",
+      "hash_mode": "utf8-lf",
+      "sha256": "0c158c559107c1def0f64d8e78fa1824662259df1d01120ce701124fea88ea91"
+    },
+    {
+      "path": "testing-agent/agent/run_final_evaluation.py",
+      "component": "native_execution",
+      "version": "Final RC1",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "2acdd471a01c0373dd58a80cd7276ed4c4a917c0d5845a9904e8b862ee482536"
+    },
+    {
+      "path": "testing-agent/agent/run_native_evaluation.py",
+      "component": "native_execution",
+      "version": "Final RC1",
+      "source_commit": "6e033ddb2f36574b89f6384bcf08b34f19b79777",
+      "hash_mode": "utf8-lf",
+      "sha256": "f99a58f52368acf42286b954aee36682a53f68e83865aebf4505e9066c401c10"
+    },
+    {
+      "path": "testing-agent/agent/run_simplified_report.py",
+      "component": "reporting",
+      "version": "v1.0.1 simplified, Risk Framework v2 audit template",
+      "source_commit": "ee0c771b557a3315b3eaf99129e89310dbb4e22f",
+      "hash_mode": "utf8-lf",
+      "sha256": "3352efc5d6bb3cec4dcfda5f45795c6b4209860a0332fdc0f670c5b1480662ab"
+    },
+    {
+      "path": "testing-agent/agent/run_validation.py",
+      "component": "human_review_and_handoff",
+      "version": "Final RC1",
+      "source_commit": "6e033ddb2f36574b89f6384bcf08b34f19b79777",
+      "hash_mode": "utf8-lf",
+      "sha256": "9d86368c5d58c652330429374ce8c3e508dec8ff18153bb9b95c89958eb2d27d"
+    },
+    {
+      "path": "testing-agent/agent/scoring.py",
+      "component": "scoring_engine",
+      "version": "v2.2",
+      "source_commit": "e68792242f116ccaa5dd2dd984294b804b213446",
+      "hash_mode": "utf8-lf",
+      "sha256": "afddcace3021f47516aba5ced4233302e793be4a70dbcf319aa7a503757a6d44"
+    },
+    {
+      "path": "testing-agent/agent/semantic_validator_instructions.md",
+      "component": "semantic_validator",
+      "version": "v1.0 · RC1 comparison contract",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "3b8105fd35437cc0bec32c0baffbdfcef0bf93c7a58a961b62468ca4a7a9e766"
+    },
+    {
+      "path": "testing-agent/agent/source_fallback.py",
+      "component": "evaluation_agent",
+      "version": "v2.2",
+      "source_commit": "017ec7c3e444a1ba6a4acbe45eafc02aaad69783",
+      "hash_mode": "utf8-lf",
+      "sha256": "20b5c84a6e42f0af90877eccd4e42e1f123762e05fe8888c6676ce781490f20b"
+    },
+    {
+      "path": "testing-agent/agent/validation.py",
+      "component": "semantic_validator",
+      "version": "v1.0 · RC1 comparison contract",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "2618db49464bbc68ccca12265360f157a7edd343596cf392500330ad28f64dfe"
+    },
+    {
+      "path": "testing-agent/agent/validation_records.py",
+      "component": "semantic_validator",
+      "version": "v1.0 · RC1 comparison contract",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "ad8a29378861865afc069b683e4e1f37632b3b37eb0aed03584e54b29b15dd20"
+    },
+    {
+      "path": "testing-agent/agent/validation_semantic.py",
+      "component": "semantic_validator",
+      "version": "v1.0 · RC1 comparison contract",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "1fc7a801841b0401b51d07928a78d8a7499024fe48b77ff837d5596874430861"
+    },
+    {
+      "path": "testing-agent/agent/validation_structural.py",
+      "component": "structural_validator",
+      "version": "v1.0",
+      "source_commit": "932c9f0a31a99fcfdf426e14a9d8df85bf74edc0",
+      "hash_mode": "utf8-lf",
+      "sha256": "721feefdd0874658d39ed1a39d40f3e2413cfca9ed8162699f8bde54cddc5220"
+    },
+    {
+      "path": "testing-agent/agent/validation_workbook.py",
+      "component": "structural_validator",
+      "version": "v1.0",
+      "source_commit": "932c9f0a31a99fcfdf426e14a9d8df85bf74edc0",
+      "hash_mode": "utf8-lf",
+      "sha256": "a3a2bd8b3a240379decb83ed5d6463f612787b5d9c71dad97a645635b9ae2f01"
+    },
+    {
+      "path": "testing-agent/agent/xlsx_export.mjs",
+      "component": "reporting",
+      "version": "v1.0.1 simplified, Risk Framework v2 audit template",
+      "source_commit": "e68792242f116ccaa5dd2dd984294b804b213446",
+      "hash_mode": "utf8-lf",
+      "sha256": "d961bd98758d6692c9a84063fce9164df11841bb4c72697b1ad87e051aff7007"
+    },
+    {
+      "path": "testing-agent/agent/xlsx_export_batch.mjs",
+      "component": "reporting",
+      "version": "v1.0.1 simplified, Risk Framework v2 audit template",
+      "source_commit": "e68792242f116ccaa5dd2dd984294b804b213446",
+      "hash_mode": "utf8-lf",
+      "sha256": "6bf8594713e54dd268f1e6d529fe9d338feacd11a9b8284874e90826d3b514e8"
+    },
+    {
+      "path": "testing-agent/agent/xlsx_preliminary_fields.mjs",
+      "component": "reporting",
+      "version": "v1.0.1 simplified, Risk Framework v2 audit template",
+      "source_commit": "e68792242f116ccaa5dd2dd984294b804b213446",
+      "hash_mode": "utf8-lf",
+      "sha256": "5570130e0b47e1b27fc8279346953b49c2f4e0f07650f5f047745828eb4748bb"
+    },
+    {
+      "path": "testing-agent/agent/xlsx_simplified_export.mjs",
+      "component": "reporting",
+      "version": "v1.0.1 simplified, Risk Framework v2 audit template",
+      "source_commit": "6e033ddb2f36574b89f6384bcf08b34f19b79777",
+      "hash_mode": "utf8-lf",
+      "sha256": "1f7bfaba86c8321608ecb3bcc0b8ad9c934a33329aad8ea688e1a503b96cdc70"
+    },
+    {
+      "path": "testing-agent/agent/xlsx_validation_export.mjs",
+      "component": "reporting",
+      "version": "v1.0.1 simplified, Risk Framework v2 audit template",
+      "source_commit": "932c9f0a31a99fcfdf426e14a9d8df85bf74edc0",
+      "hash_mode": "utf8-lf",
+      "sha256": "72693bc374ba4abb9e7e39399c399ccb80604487afb8c4040f3936ccf62062b1"
+    },
+    {
+      "path": "testing-agent/docs/UNICC_Final_Change_Log.md",
+      "component": "human_review_and_handoff",
+      "version": "Final RC1",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "0600ef7fee5eade5eb618d257cc32b5f40f3d501b0e28885b7b8bc248edfc6c6"
+    },
+    {
+      "path": "testing-agent/docs/UNICC_Final_Evaluation_Runbook.md",
+      "component": "human_review_and_handoff",
+      "version": "Final RC1",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "3cf0b4b8d03833c6dcc2fda26a6526adb51aeadb7225b72eb2528797c1ade6d2"
+    },
+    {
+      "path": "testing-agent/docs/UNICC_Framework_Update_and_Team_Guide.docx",
+      "component": "human_review_and_handoff",
+      "version": "Final RC1",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "bytes",
+      "sha256": "e5a5681c1429325c6130751cbe8b6114f628bc2c0fd738700ab2379033e8d509"
+    },
+    {
+      "path": "testing-agent/docs/UNICC_Framework_Update_and_Team_Guide.md",
+      "component": "human_review_and_handoff",
+      "version": "Final RC1",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "9bb45493699cc9fd3598065665be2f429d9177fd69b1a86ddc44e8418131298b"
+    },
+    {
+      "path": "testing-agent/docs/evaluation_validation_process_specification.md",
+      "component": "human_review_and_handoff",
+      "version": "Final RC1",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "b05294554d19df07630b05ea91db2ba55737ef559895e152e078fef1498ce76d"
+    },
+    {
+      "path": "testing-agent/docs/evaluator_qa_rules_v2_1.md",
+      "component": "evaluation_agent",
+      "version": "v2.2",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "a3db52e87a41c95c7ddeb02413f46a85db194cede47c048174053363f39c8745"
+    },
+    {
+      "path": "testing-agent/docs/final_native_evidence_scope.json",
+      "component": "native_execution",
+      "version": "Final RC1",
+      "source_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+      "hash_mode": "utf8-lf",
+      "sha256": "eb52104f434dd8cf87cc99fe732fdee2d515881a12656c7b1ae1a18e2e120890"
+    },
+    {
+      "path": "testing-agent/docs/framework_v2_2_methodology_decisions.md",
+      "component": "framework_and_country_checklists",
+      "version": "v2.2",
+      "source_commit": "e68792242f116ccaa5dd2dd984294b804b213446",
+      "hash_mode": "utf8-lf",
+      "sha256": "5f18c89884845a7f809b93519e4c8a160015a92bd3187c40794ea97ff8f66644"
+    },
+    {
+      "path": "testing-agent/docs/risk_assessment_framework_v2.md",
+      "component": "risk_framework",
+      "version": "v2",
+      "source_commit": "e68792242f116ccaa5dd2dd984294b804b213446",
+      "hash_mode": "utf8-lf",
+      "sha256": "a33079a6f7f5ab5aaebdb1eddb46f2a3f80ed4aaedc9f54d10f540d9fd857baf"
+    }
+  ]
+}

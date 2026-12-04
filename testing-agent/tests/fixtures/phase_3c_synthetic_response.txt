@@ -1,4 +1,0 @@
-[SYNTHETIC TEST RESPONSE — NOT AI OUTPUT]
-
-This response exists solely to validate the local human-in-the-loop workflow.
-It preserves line breaks, punctuation, and Unicode: café, naïve, —, ✓.

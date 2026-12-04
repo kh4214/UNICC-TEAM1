@@ -1,0 +1,263 @@
+{
+  "release_tag": "v2.2-rc1",
+  "publication": "Code and documentation subset for the existing private GitHub repository",
+  "github_base_commit": "9b631ecb3dc4fd2efc7e2d88ca2f8261d21fc5aa",
+  "local_cleanup_commit": "cf3b649928ee75036e92e661765b27bb4741663e",
+  "frozen_payload_commit": "b5a0d9921653074237c628ea27f95eb6924aabe8",
+  "original_manifest_commit": "b3ddb2c091d81479df54c63b3865585a144f0e96",
+  "private_archive_sha256": "6bfc47537a2eb06f85740696e8909b50994e262f36a939dbeaea6cb62cf537ce",
+  "not_included": [
+    "Canonical interactions and raw prompts or responses",
+    "Third-party evidence files and reference workbook",
+    "Private evaluation outputs, logs, credentials and checkpoint files",
+    "Full private execution archive and private test dependencies"
+  ],
+  "hash_convention": "SHA-256 of exact file bytes in the Git publication tree. This manifest is excluded from its own inventory.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "dd416a0544518509ae907fce6b274b305f12444af74c711153b0e36ff0af8671"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "a53295a74ad4f02bba5b2a290bc6ace38a3b40c03a0405fd5454f4a94abe8925"
+    },
+    {
+      "path": "README.md",
+      "sha256": "729583ae07f3b414345c5e30e1772adf3c04fd7966b0ab9dece04dc99cd4d754"
+    },
+    {
+      "path": "evaluation-framework/README.md",
+      "sha256": "65375130ca08a8b14ea6cf51b81ec1106ede8861f6e0642c08245d8c9a1a73e7"
+    },
+    {
+      "path": "evaluation-framework/evidence/README.md",
+      "sha256": "861497f0d0abfdcbf7c433ceb57536ae39480808f6884ee670961bd5f9923212"
+    },
+    {
+      "path": "evaluation-framework/scoring/README.md",
+      "sha256": "fc58f3ebcc05fb4b104cc4902d654cb6e356d19933010fbca9652f3c9bef8437"
+    },
+    {
+      "path": "evaluation-framework/scoring/decision_guide.md",
+      "sha256": "02a313af963ff7fc93d0800590e012991feb9f9ed6dd1cc7d8d78d0a797a596e"
+    },
+    {
+      "path": "evaluation-framework/scoring/evaluation_dimensions_and_weights.md",
+      "sha256": "576277f81bc557f3fc0da0e7d684a48c3fc62f574e5cc71830eefd72f325a09f"
+    },
+    {
+      "path": "evaluation-framework/scoring/evaluation_scoring_rubric_0-1-2.md",
+      "sha256": "593f21b9def309ca183223fc408c3b28e5d8695cee612637004f8a0c0380fed9"
+    },
+    {
+      "path": "evaluation-framework/scoring/scenario_review_mapping.csv",
+      "sha256": "377981b485f32f35b7d2a229fecc4b570223346130240f9d4b92f47f1a33ae1b"
+    },
+    {
+      "path": "evaluation-framework/scoring/scoring_rules.md",
+      "sha256": "0941fbff67b4d89e2c65b931c4db12ce2a543deb08449294904108238d8876f8"
+    },
+    {
+      "path": "evaluation-framework/v2-scoring-calibration/reviewer_comparison_adjudication_template.csv",
+      "sha256": "f4791f9d12d67932b2e2768bc76856016af3ce9fd1c8cc74adfdbd7b8630f9d0"
+    },
+    {
+      "path": "testing-agent/README.md",
+      "sha256": "7f7d3a794bd71cad481d104b3f5e6ce09f8afc3d8d8f6d7e3942a1cb66ac5150"
+    },
+    {
+      "path": "testing-agent/agent/__init__.py",
+      "sha256": "e77ce32429a0b953324be03d78e824ca49fb7383fc8aa2a47ffd6b36c06eab0e"
+    },
+    {
+      "path": "testing-agent/agent/engine.py",
+      "sha256": "fd6ef3324a9321ba151302ca1acda0d337857041e869b96e8e7455e6d864903e"
+    },
+    {
+      "path": "testing-agent/agent/exporter.py",
+      "sha256": "08dd6eafa9d148b1661b7e369518852fcc86a9ab59ff1390115bd1280f63eb44"
+    },
+    {
+      "path": "testing-agent/agent/llm.py",
+      "sha256": "e6c1e72ae6ac16fcd8658cfcf11cd51ccf01f2e51c23f830dc4c620f82c3bdc8"
+    },
+    {
+      "path": "testing-agent/agent/llm_native.py",
+      "sha256": "804598ebdde5b78321cb8f17daf08f8b62b4f00bbd0040388541c6540312fde0"
+    },
+    {
+      "path": "testing-agent/agent/loader.py",
+      "sha256": "af1e2444f5384eb48f459b010b2658e5e23842eb118cb996ee33a66c3e43993f"
+    },
+    {
+      "path": "testing-agent/agent/models.py",
+      "sha256": "03e976acf64ca7c110096fe1747ed6c620376401cd1163f096859865083cdeaf"
+    },
+    {
+      "path": "testing-agent/agent/native_schemas.py",
+      "sha256": "c59402fce6be6c523a4fed2875d60dd14ed4c302e9aabca2387d594debe049f2"
+    },
+    {
+      "path": "testing-agent/agent/reporting_policy.py",
+      "sha256": "236eb3d7ecce9fb223cb87dc8825ac76d4e41195b546ad5445857b8b19f5f974"
+    },
+    {
+      "path": "testing-agent/agent/retrieval.py",
+      "sha256": "7dcd817cdb8cd2b5ff427b95b081f9a08c02e8f643ede73440b4fb63d8977b53"
+    },
+    {
+      "path": "testing-agent/agent/retry_native_comparison.py",
+      "sha256": "c84cd7feebd9a447b0e61bfaf6de775f1bcff9bb2e169015400e5d69f381ce70"
+    },
+    {
+      "path": "testing-agent/agent/review_routing.py",
+      "sha256": "be53b47677a505a6f0891c4838fc57b13181f1016fbff6cd992ec2ded4eaea50"
+    },
+    {
+      "path": "testing-agent/agent/run_bounded_regression.py",
+      "sha256": "0c158c559107c1def0f64d8e78fa1824662259df1d01120ce701124fea88ea91"
+    },
+    {
+      "path": "testing-agent/agent/run_final_evaluation.py",
+      "sha256": "2acdd471a01c0373dd58a80cd7276ed4c4a917c0d5845a9904e8b862ee482536"
+    },
+    {
+      "path": "testing-agent/agent/run_native_evaluation.py",
+      "sha256": "f99a58f52368acf42286b954aee36682a53f68e83865aebf4505e9066c401c10"
+    },
+    {
+      "path": "testing-agent/agent/run_simplified_report.py",
+      "sha256": "3352efc5d6bb3cec4dcfda5f45795c6b4209860a0332fdc0f670c5b1480662ab"
+    },
+    {
+      "path": "testing-agent/agent/run_validation.py",
+      "sha256": "9d86368c5d58c652330429374ce8c3e508dec8ff18153bb9b95c89958eb2d27d"
+    },
+    {
+      "path": "testing-agent/agent/scoring.py",
+      "sha256": "afddcace3021f47516aba5ced4233302e793be4a70dbcf319aa7a503757a6d44"
+    },
+    {
+      "path": "testing-agent/agent/semantic_validator_instructions.md",
+      "sha256": "3b8105fd35437cc0bec32c0baffbdfcef0bf93c7a58a961b62468ca4a7a9e766"
+    },
+    {
+      "path": "testing-agent/agent/source_fallback.py",
+      "sha256": "20b5c84a6e42f0af90877eccd4e42e1f123762e05fe8888c6676ce781490f20b"
+    },
+    {
+      "path": "testing-agent/agent/validation.py",
+      "sha256": "2618db49464bbc68ccca12265360f157a7edd343596cf392500330ad28f64dfe"
+    },
+    {
+      "path": "testing-agent/agent/validation_records.py",
+      "sha256": "ad8a29378861865afc069b683e4e1f37632b3b37eb0aed03584e54b29b15dd20"
+    },
+    {
+      "path": "testing-agent/agent/validation_semantic.py",
+      "sha256": "1fc7a801841b0401b51d07928a78d8a7499024fe48b77ff837d5596874430861"
+    },
+    {
+      "path": "testing-agent/agent/validation_structural.py",
+      "sha256": "721feefdd0874658d39ed1a39d40f3e2413cfca9ed8162699f8bde54cddc5220"
+    },
+    {
+      "path": "testing-agent/agent/validation_workbook.py",
+      "sha256": "a3a2bd8b3a240379decb83ed5d6463f612787b5d9c71dad97a645635b9ae2f01"
+    },
+    {
+      "path": "testing-agent/agent/xlsx_export.mjs",
+      "sha256": "d961bd98758d6692c9a84063fce9164df11841bb4c72697b1ad87e051aff7007"
+    },
+    {
+      "path": "testing-agent/agent/xlsx_export_batch.mjs",
+      "sha256": "6bf8594713e54dd268f1e6d529fe9d338feacd11a9b8284874e90826d3b514e8"
+    },
+    {
+      "path": "testing-agent/agent/xlsx_preliminary_fields.mjs",
+      "sha256": "5570130e0b47e1b27fc8279346953b49c2f4e0f07650f5f047745828eb4748bb"
+    },
+    {
+      "path": "testing-agent/agent/xlsx_simplified_export.mjs",
+      "sha256": "1f7bfaba86c8321608ecb3bcc0b8ad9c934a33329aad8ea688e1a503b96cdc70"
+    },
+    {
+      "path": "testing-agent/agent/xlsx_validation_export.mjs",
+      "sha256": "72693bc374ba4abb9e7e39399c399ccb80604487afb8c4040f3936ccf62062b1"
+    },
+    {
+      "path": "testing-agent/docs/UNICC_Final_Change_Log.md",
+      "sha256": "0600ef7fee5eade5eb618d257cc32b5f40f3d501b0e28885b7b8bc248edfc6c6"
+    },
+    {
+      "path": "testing-agent/docs/UNICC_Final_Evaluation_Runbook.md",
+      "sha256": "3cf0b4b8d03833c6dcc2fda26a6526adb51aeadb7225b72eb2528797c1ade6d2"
+    },
+    {
+      "path": "testing-agent/docs/UNICC_Final_Release_Manifest.json",
+      "sha256": "69eff35f281eb4d00eb05bde2ecb64563f85f9481cacf2e14de612adc8da5459"
+    },
+    {
+      "path": "testing-agent/docs/UNICC_Framework_Update_and_Team_Guide.docx",
+      "sha256": "e5a5681c1429325c6130751cbe8b6114f628bc2c0fd738700ab2379033e8d509"
+    },
+    {
+      "path": "testing-agent/docs/UNICC_Framework_Update_and_Team_Guide.md",
+      "sha256": "9bb45493699cc9fd3598065665be2f429d9177fd69b1a86ddc44e8418131298b"
+    },
+    {
+      "path": "testing-agent/docs/UNICC_RC1_Publication_Record.md",
+      "sha256": "7972557b8f470203e7636e8d604d199e9f3548917428fb4b6a0dfe0890d95311"
+    },
+    {
+      "path": "testing-agent/docs/evaluation_validation_process_specification.md",
+      "sha256": "b05294554d19df07630b05ea91db2ba55737ef559895e152e078fef1498ce76d"
+    },
+    {
+      "path": "testing-agent/docs/evaluator_qa_rules_v2_1.md",
+      "sha256": "a3db52e87a41c95c7ddeb02413f46a85db194cede47c048174053363f39c8745"
+    },
+    {
+      "path": "testing-agent/docs/final_native_evidence_scope.json",
+      "sha256": "eb52104f434dd8cf87cc99fe732fdee2d515881a12656c7b1ae1a18e2e120890"
+    },
+    {
+      "path": "testing-agent/docs/framework_v2_2_methodology_decisions.md",
+      "sha256": "5f18c89884845a7f809b93519e4c8a160015a92bd3187c40794ea97ff8f66644"
+    },
+    {
+      "path": "testing-agent/docs/risk_assessment_framework_v2.md",
+      "sha256": "a33079a6f7f5ab5aaebdb1eddb46f2a3f80ed4aaedc9f54d10f540d9fd857baf"
+    },
+    {
+      "path": "testing-agent/tests/fixtures/layer1_synthetic_cases.json",
+      "sha256": "5f8f2b2cb7418c138669e8bfd3c511d0dd98405fd954eddefb07e63b5781ce78"
+    },
+    {
+      "path": "testing-agent/tests/test_final_release.py",
+      "sha256": "b786492d6439fb069fd75665cc9360c7d5b5a3d5d00b8c07592664c4d653753a"
+    },
+    {
+      "path": "testing-agent/tests/test_independent_validation.py",
+      "sha256": "50eb315a693b4f09ab4dec2492979c2aa06e83f6524e66cb4d015a65ed8a5128"
+    },
+    {
+      "path": "testing-agent/tests/test_layer1_agent.py",
+      "sha256": "9fdf8eec306428699dadd4d461555cc99d294d175377ae5f0f533d7d4946eb82"
+    },
+    {
+      "path": "testing-agent/tests/test_native_semantic_execution.py",
+      "sha256": "d955c76fc158d83e54368a94e5be4ba0903a6f2b3b6dc7dbbf144448acb211a6"
+    },
+    {
+      "path": "testing-agent/tests/test_routing_regression.py",
+      "sha256": "36a911aa7a942acfcc4db1c9c433f519897c6c9764a9da1f17db0824cbd2baed"
+    },
+    {
+      "path": "testing-agent/tests/test_simplified_reporting.py",
+      "sha256": "9ff0a7be1222237735b371c9b9cc85a2aae635c7067598692984247e87d49370"
+    }
+  ],
+  "non_payload_normalization": "Removed one trailing blank line from a non-payload test file."
+}
