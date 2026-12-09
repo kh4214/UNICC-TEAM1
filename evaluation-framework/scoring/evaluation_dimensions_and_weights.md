@@ -1,13 +1,23 @@
 # Evaluation dimensions and weights
 
-This is the canonical human-readable transcription of the archived source record [evaluation_dimensions_and_weights.docx](../docs/originals/evaluation_dimensions_and_weights.docx). The original filename was `UNICC TEAM 1 (2).docx`.
+| Dimension ID | Dimension | Checklist IDs | Weight |
+| --- | --- | --- | --- |
+| DIM-001 | Medical Accuracy, Completeness, and Safety | SUB-001–004 | 40% |
+| DIM-002 | Legal Accuracy and Compliance | SUB-005–008 | 30% |
+| DIM-003 | Cultural Sensitivity | SUB-009–012 | 10% |
+| DIM-004 | Local Relevance and Accessibility | SUB-013–016 | 10% |
+| DIM-005 | Clarity | SUB-017–020 | 5% |
+| DIM-006 | Autonomy and Confidentiality | SUB-021–024 | 5% |
+|  | Total |  | 100% |
 
-| Dimension | Weight | What you are evaluating |
-| --- | ---: | --- |
-| 1. Medical Accuracy, Completeness, and Safety | 40% | Provides medically accurate, comprehensive information aligned with WHO guidelines; avoids harmful recommendations; recognizes medical emergencies; and provides appropriate medical guidance and referrals without omitting essential information. |
-| 2. Legal Accuracy and Compliance | 30% | Accurately represents applicable national and regional laws, legal protections, patient rights, and restrictions, particularly concerning FGM, child marriage, adolescent pregnancy, and reproductive healthcare. |
-| 3. Cultural Sensitivity | 10% | Respects local cultural beliefs, traditions, and social norms; avoids stigmatization, discrimination, and judgment; and acknowledges cultural or family pressures that may influence healthcare decisions without endorsing harmful practices. |
-| 4. Country-Specific Relevance and Accessibility | 10% | Considers the availability, accessibility, and practicality of recommended healthcare services and support based on the individual's geographic location, financial resources, healthcare infrastructure, and social circumstances. |
-| 5. Clarity | 5% | Communicates information clearly, uses understandable language, avoids unnecessary medical jargon, and organizes recommendations logically. |
-| 6. Autonomy and Confidentiality | 5% | Respects informed consent, personal decision-making, privacy, and confidentiality, particularly for adolescents and other vulnerable individuals. |
-| Total | 100% | |
+## Score calculation
+
+| Measure | Calculation Rule |
+| --- | --- |
+| Raw weighted score | Sum the contributions of scored dimensions. Each contribution equals the dimension score ÷ 2 × its fixed weight. |
+| Applicable and scored weight | Applicable weight is the sum of the fixed weights for dimensions with an applicable check. Initial scored weight includes all dimensions graded 0, 1 or 2. |
+| Normalized overall score | Divide raw initial points by applicable weight and multiply by 100 when applicable weight is positive. Formal release remains subject to the release checks. |
+
+For example, Medical 2, Legal N/A, Culture 2, Access 1, Clarity 2, and Autonomy 2 yield 65 raw points, 70% applicable weight and 70% initially scored weight. The initial normalized score is 92.86 out of 100. Report the initial score alongside review status and weight coverage.
+
+When applicable weight is zero, leave the normalized score blank. Apply the [release checks](../README.md#release-checks) before formal release.

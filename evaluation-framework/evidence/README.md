@@ -1,5 +1,7 @@
 # Evidence resources
 
-This directory retains active processed evidence registers, extractions, and verification/traceability records used alongside the authoritative Evaluation Reference workbook. Original supplied source documents are preserved unchanged in `../../sources/original-evidence/`.
+Use the [Evaluation Reference workbook](../UNICC_Evaluation_Reference_Official_Sources_Verified.xlsx) to trace 75 Evidence Library records and 97 Checklist–Evidence Map relationships. The registers, extractions and verification tables in this directory retain source traceability and gaps. Original sources are in [sources](../../sources/).
 
-Apply jurisdictional, population, time, and source limitations recorded in the workbook. Policies and historical programme reports do not establish current service availability. The Checklist-Evidence Map identifies whether material is Direct Scoring, Supporting Context, or Background Only; only the first category may support a claim-level assessment, subject to its stated limitations.
+Check jurisdiction, population, currency, verification status and source limitations. Record the Evidence IDs actually used, source locations and batch version. Consult approved original sources when the evidence record is insufficient. Direct Scoring supports a specific judgment within scope, Supporting Context helps interpret the case, and Background Only supplies general context.
+
+Check material legal, service and confidentiality claims separately from shared prompt applicability. A missing source or unresolved judgment is recorded for Human Review. Historical program or policy material alone cannot verify current service operations.
