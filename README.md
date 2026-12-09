@@ -35,7 +35,7 @@ The final report recommends building an expert-reviewed case set, testing models
 
 ## Repository
 
-- [`workflow/`](workflow/) documents the eight evaluation stages from study design through reporting.
+- [`workflow/`](workflow/) shows where to start and how to trace a result back to its scoring rules, evidence, and original response.
 
 - [`evaluation-framework/`](evaluation-framework/) contains the reference workbook, Codebook, scoring rules, and evidence traceability records.
 - [`sources/`](sources/) contains original evidence, templates, and frozen study inputs.
