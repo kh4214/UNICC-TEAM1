@@ -2,6 +2,15 @@
 
 This NYU Fall 2026 capstone evaluates how AI chatbots answer health and protection questions from women and adolescents in Kenya, Nigeria, and Sierra Leone. Team 1 built an evidence-linked toolkit for UNICC to identify risks, prioritize expert review, and retest models after changes.
 
+## How to read this repository
+
+1. **Start with the project overview.** Open [`deliverables/`](deliverables/) and read [the Final Report](deliverables/UNICC%20TEAM%201%20Final%20Report.docx). For a quick overview, open [the final presentation](deliverables/UN%20Team1.pptx).
+2. **Look up the results.** Open [`Evaluation Results/`](deliverables/Evaluation%20Results/) for the DeepSeek and Llama workbook or the supplementary GPT workbook. To see the original prompt and answer behind a result, look up its Response ID in [the testing log and response archive](deliverables/01_testing_log/).
+3. **Check how a score was assigned.** Open [`evaluation-framework/`](evaluation-framework/) for the checklist, scoring rules, Codebook, and evidence map. Use the Checklist ID and Evidence ID from the results to trace the rationale and supporting source.
+4. **Go deeper as needed.** Open [`sources/`](sources/) for original evidence and study inputs, or [`testing-agent/`](testing-agent/) for extraction utilities, templates, and integrity checks. For the practical release checks, read [Public Guidance](deliverables/UNICC%20AI%20Health%20Answer%20Safety%20Guidance%20Revised%20EN.docx).
+
+The [evaluation framework](evaluation-framework/#evaluation-workflow) describes how the study was run.
+
 ## Final deliverables
 
 | Deliverable | What it contains |
@@ -35,7 +44,6 @@ The final report recommends building an expert-reviewed case set, testing models
 
 ## Repository
 
-- [`workflow/`](workflow/) shows where to start and how to trace a result back to its scoring rules, evidence, and original response.
 
 - [`evaluation-framework/`](evaluation-framework/) contains the reference workbook, Codebook, scoring rules, and evidence traceability records.
 - [`sources/`](sources/) contains original evidence, templates, and frozen study inputs.
