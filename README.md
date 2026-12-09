@@ -13,7 +13,7 @@ UNICC evaluates the quality, safety, legal accuracy, cultural sensitivity, acces
 - Original evidence, templates, project documents, and frozen prompts/scenarios are under [sources/](sources/README.md). Frozen data are preserved unchanged.
 - Current workflow: **Local LLM → Python-Based Response Extraction → Frozen Testing Data → Testing Agent Evaluation → Scoring Results**. Local extraction utilities are in [testing-agent/scripts/](testing-agent/scripts/); original responses and frozen inputs are stored under [sources/testing-data/](sources/testing-data/). The future Testing Agent evaluates collected responses; it does not collect them.
 - Original historical LLM responses are preserved in [sources/testing-data/](sources/testing-data/); future scoring outputs belong in [testing-agent/results/](testing-agent/results/).
-- The [deliverables](deliverables/) include the final report, framework, presentation, public guidance, evaluation workbooks, and testing log. Prior RC2 analysis outputs are in [archive/outputs](archive/outputs/).
+- The [deliverables](deliverables/) include the final report, framework, presentation, public guidance, evaluation workbooks, and testing log.
 
 ## Scoring and evidence
 
