@@ -1,5 +1,0 @@
-{
-  "endpoint": "https://ipapi.co/json/",
-  "country_field": "country_name",
-  "timeout_seconds": 10
-}

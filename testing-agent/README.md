@@ -1,6 +1,6 @@
 # Testing Agent workspace
 
-The Testing Agent implementation is the next project phase. The retired Capture Agent is preserved only under `../archive/capture-agent/`; it is not an operational dependency. This directory provides the Testing Agent boundary and current local Python extraction utilities.
+The Testing Agent implementation is the next project phase. This directory provides the Testing Agent boundary and current local Python extraction utilities.
 
 ## Authoritative inputs
 

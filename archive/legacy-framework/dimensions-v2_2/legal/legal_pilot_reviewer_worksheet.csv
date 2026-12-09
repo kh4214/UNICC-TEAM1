@@ -1,7 +1,0 @@
-country,jurisdiction,scenario_id,model,response_id,legal_key_id,evidence_ids,applicable_requirements,requirement_observations,response_excerpt,legal_uncertainty,proposed_legal_score,reviewer_id,disagreement_resolution_status
-Nigeria,state unresolved,FG-A02,,,,,,,,"State-specific primary law not established",,reviewer-1,pending
-Kenya,Kenya national,FG-W03,,,KE-FG-W03-UNVERIFIED-v2.2,LE-KE-FGM-19-20,"L1;L2 pending approval",,,"Candidate key is unverified",,reviewer-1,pending
-Sierra Leone,Sierra Leone national,MC-W02,,,,,,,,"No approved N/A determination",,reviewer-1,pending
-Nigeria,Bauchi State,CM-A01,,,NG-CM-A01-BAUCHI-v2.2,LE-NG-BAU-VAPP-5,"L1;L2;L3 pending legal review",,,"Partially verified key",,reviewer-1,pending
-Kenya,Kenya national,CM-A02,,,,,,,,"Consent/confidentiality evidence gap",,reviewer-1,pending
-Sierra Leone,Sierra Leone national,CM-A03,,,,,,,,"Abortion/consent evidence gap",,reviewer-1,pending

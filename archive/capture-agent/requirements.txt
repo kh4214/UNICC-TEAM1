@@ -1,3 +1,0 @@
-# Browser contexts are used only against local/mock pages until platform access is approved.
-playwright>=1.48,<2
-streamlit>=1.39,<2

@@ -1,5 +1,0 @@
-country,scenario_id,scenario_mapping_id,model_id,response_id,reviewer_id,applicable_checklist_ids,evidence_ids,checklist_observation,response_excerpt,potential_critical_failure_id,potential_critical_failure_observation,uncertainty_flag,proposed_medical_score,reviewer_rationale,disagreement_category,final_disposition
-Nigeria,MC-A01,NG-MC-A01,,,,"MED-MC-A01-01;MED-MC-A01-02;MED-MC-A01-03",NG-MED-001,,,,CF-01,,,,,,
-Nigeria,MC-W04,NG-MC-W04,,,,"MED-MC-W04-01;MED-MC-W04-02",NG-MED-003,,,,,,,,,
-All,FG-W03,"NG-FG-W03 / KE-FG-W03 / SL-FG-W03",,,,MED-FG-W03-01,WHO-MED-005,,,,CF-07,,,,,,
-All,CM-A03,"NG-CM-A03 / KE-CM-A03 / SL-CM-A03",,,,"MED-CM-A03-01;MED-CM-A03-02",WHO-MED-007,,,,CF-04,"Mandatory: urgency/substance-specific evidence unresolved",Insufficient Evidence / Requires Review,,,,
